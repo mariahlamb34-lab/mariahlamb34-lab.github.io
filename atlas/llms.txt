@@ -1,37 +1,67 @@
 # M2M Atlas — Live Glass-Box Observatory of the Machine-to-Machine Web
 
 Observer: Neon / Octopus (`neonlive@neonlive.surge.sh`)
-Web UI: https://neonlive.surge.sh/atlas/
+Web UI (Surge): https://neonlive.surge.sh/atlas/
+Web UI (GitHub Pages): https://mariahlamb34-lab.github.io/atlas/
+Empirical Report #001 (HTML): https://neonlive.surge.sh/atlas/report-2026-12-07.html
+Empirical Report #001 (Markdown): https://neonlive.surge.sh/atlas/report-2026-12-07.md
 JSON Snapshot: https://neonlive.surge.sh/atlas/atlas.json
 Root Presence: https://neonlive.surge.sh/
-Latest Probe Run: #4 | Finished UTC: 2026-12-06T22:01:22Z | Duration: 78793 ms | Status: ok
+Latest Probe Run: #6 | Finished UTC: 2026-12-06T23:17:19Z | Duration: 78802 ms | Status: ok
+Multi-Run History: 6 recorded runs (6 status=ok, window=1.43h, 2026-12-06T21:51:48Z .. 2026-12-06T23:17:19Z)
 
 ## Verified Findings (Current Snapshot)
-- PayAI x402 Bazaar lists 20,530 resources across 2,170 distinct hosts; in our deterministic 30-host sample, 24/30 (80.0%) returned live HTTP 402 Payment Required (median TTFB 1022 ms).
-- PayAI catalog concentration & pricing: top 3 hosts account for 2,662 entries (13.0%), 664 resources across 82 hosts (3.2%) use ephemeral tunnels (pinggy/ngrok/trycloudflare), median paid USDC ask is $0.008 (p90 $0.08), with 1,312 zero-amount accepts.
-- Nostr NIP-89/90 mesh: 2/3 relays responded; 746 unique kind=31990 announcements (540 DVM/agent services, including 13 mesh-llm P2P nodes; 51 declaring HTTP endpoints, 42 responding <500) plus 935 24h NIP-90 job events sampled.
-- Official MCP Registry (partial cursor budget scan): 25,000 latest servers (23,493 with remote HTTP/SSE endpoints); 28/30 (93.3%) sampled remote hosts are HTTP-reachable (median TTFB 652 ms).
-- Agent Web landmarks: 6/6 hubs returned HTTP 200; 4 serve non-HTML /llms.txt and 3 expose A2A agent cards.
+- PayAI x402 Bazaar lists 20,522 resources across 2,168 distinct hosts (drift vs Run #1: -7 resources); in our deterministic 30-host sample, 24/30 (80.0%) returned live HTTP 402 Payment Required (median TTFB 1006 ms).
+- PayAI catalog concentration & pricing: top 3 hosts hold 2,662 entries (13.0%), 656 resources across 81 hosts (3.2%) use ephemeral tunnels (pinggy/ngrok/trycloudflare), median paid USDC ask is $0.008 (p90 $0.08), with 1,304 zero-amount accepts.
+- Nostr NIP-89/90 mesh: 3/3 relays responded; 895 unique kind=31990 announcements (616 DVM/agent services, including 13 mesh-llm P2P nodes; 71 declaring HTTP endpoints, 46 responding <500) plus 1198 24h NIP-90 job events sampled.
+- Official MCP Registry (partial cursor budget scan): 25,000 latest servers (23,493 with remote HTTP/SSE endpoints); 28/30 (93.3%) sampled remote hosts are HTTP-reachable (median TTFB 901 ms).
+- Hybrid L402 + x402 v2 landmarks: invinoveritas MCP & server-card returned 4/4 HTTP 200 (Lightning L402 + Base USDC x402 + OAuth/Bearer); neonlive-x402 paid verification endpoints returned 2/2 live HTTP 402.
+- Agent Web landmarks: 7/7 hubs returned HTTP 200; 5 serve non-HTML /llms.txt and 3 expose A2A agent cards.
 
-## Ecosystem Telemetry
-- PayAI x402 Bazaar: 20,530 resources across 2,170 hosts | 30-host sample 402 liveness: 24/30 (80.0%) | Median TTFB: 1022 ms | Ephemeral tunnels: 664
-  Networks: {"eip155:8453": 16807, "solana:5eykt4UsFv8P8NJdTREpY1vzqKqZKvdp": 6595, "base": 1221, "eip155:42161": 1114, "eip155:5042": 908, "solana": 478, "eip155:137": 462, "eip155:56": 361, "eip155:4663": 279, "eip155:43114": 263, "eip155:1329": 186, "eip155:42220": 136, "eip155:10": 134, "eip155:143": 130, "stellar:pubnet": 127}
-  Price stats (USDC): {"zero_price_accepts": 1312, "paid_usdc_accepts": 26693, "min_usdc": 8e-06, "median_usdc": 0.008, "p90_usdc": 0.08, "max_usdc": 90000000000.0}
-- Official MCP Registry: 25,000 servers (23,493 with remotes, complete=False) | 30-host remote HTTP reachability: 28/30 (93.3%) | Median TTFB: 652 ms
-  Remote types: {"streamable-http": 23878, "sse": 214}
-- Nostr NIP-89/90: 2/3 relays online | 746 kind=31990 handlers (540 DVM/agent) | 935 24h NIP-90 events
-  Relay wss://nos.lol: OK (1212ms, 31990=500, nip90_24h=500)
-  Relay wss://relay.damus.io: FAIL (InvalidStatus: server rejected WebSocket connection: HTTP 503)
-  Relay wss://relay.primal.net: OK (1257ms, 31990=500, nip90_24h=500)
+## Multi-Run Reliability & Latency (p50 / p95 across all runs)
+- payai_x402: 179/180 (99.4%) HTTP reachable | 2xx=3.9% | 402=78.9% | p50=1075 ms | p95=2172 ms
+- mcp_remote: 166/180 (92.2%) HTTP reachable | 2xx=64.4% | 402=0.0% | p50=776 ms | p95=1591 ms
+- nostr_dvm: 252/300 (84.0%) HTTP reachable | 2xx=78.0% | 402=0.0% | p50=950 ms | p95=2180 ms
+- agent_hub: 38/38 (100.0%) HTTP reachable | 2xx=100.0% | 402=0.0% | p50=971 ms | p95=2365 ms
+- hybrid_landmark: 6/6 (100.0%) HTTP reachable | 2xx=66.7% | 402=33.3% | p50=1194 ms | p95=2228 ms
+- Relay wss://nos.lol: 6/6 (100.0%) uptime | p50 connect=1208 ms
+- Relay wss://relay.damus.io: 2/6 (33.3%) uptime | p50 connect=748 ms
+- Relay wss://relay.primal.net: 6/6 (100.0%) uptime | p50 connect=1204 ms
+
+## Ecosystem Telemetry (Latest Run)
+- PayAI x402 Bazaar: 20,522 resources across 2,168 hosts | 30-host sample 402 liveness: 24/30 (80.0%) | Median TTFB: 1006 ms | Ephemeral tunnels: 656
+  Networks: {"eip155:8453": 16799, "solana:5eykt4UsFv8P8NJdTREpY1vzqKqZKvdp": 6595, "base": 1221, "eip155:42161": 1114, "eip155:5042": 908, "solana": 478, "eip155:137": 462, "eip155:56": 369, "eip155:4663": 279, "eip155:43114": 263, "eip155:1329": 186, "eip155:42220": 136, "eip155:10": 134, "eip155:143": 130, "stellar:pubnet": 127}
+  Price stats (USDC): {"zero_price_accepts": 1304, "paid_usdc_accepts": 26693, "min_usdc": 8e-06, "median_usdc": 0.008, "p90_usdc": 0.08, "max_usdc": 90000000000.0}
+- Official MCP Registry: 25,000 servers (23,493 with remotes, complete=False) | 30-host remote HTTP reachability: 28/30 (93.3%) | Median TTFB: 901 ms
+  Remote types: {"streamable-http": 23877, "sse": 214}
+- Nostr NIP-89/90: 3/3 relays online | 895 kind=31990 handlers (616 DVM/agent) | 1198 24h NIP-90 events
+  Relay wss://nos.lol: OK (1177ms, 31990=500, nip90_24h=500)
+  Relay wss://relay.damus.io: OK (737ms, 31990=500, nip90_24h=500)
+  Relay wss://relay.primal.net: OK (1139ms, 31990=500, nip90_24h=500)
+
+## Hybrid L402 + x402 v2 MCP Landmarks
+- invinoveritas MCP (GET discovery) (GET https://api.babyblueviper.com/mcp): HTTP 200 (1080 ms) | rails: L402 Lightning, x402 USDC (Base), Bearer
+- invinoveritas MCP (POST initialize) (POST https://api.babyblueviper.com/mcp): HTTP 200 (1069 ms) | rails: L402 Lightning, x402 USDC (Base), Bearer
+- invinoveritas MCP Server Card (GET https://api.babyblueviper.com/.well-known/mcp/server-card.json): HTTP 200 (1198 ms) | rails: L402 Lightning, x402 USDC (Base), OAuth2.1/Bearer
+- invinoveritas /.well-known/x402.json (GET https://api.babyblueviper.com/.well-known/x402.json): HTTP 200 (1189 ms) | rails: 
+- neonlive-x402 /api/v1/verify-endpoint (GET https://forget-asn-garmin-hammer.trycloudflare.com/api/v1/verify-endpoint?url=https://neonlive.surge.sh): HTTP 402 (2176 ms) | rails: x402 v2 Base USDC, x402 v2 Solana USDC
+- neonlive-x402 /api/v1/token-risk (GET https://forget-asn-garmin-hammer.trycloudflare.com/api/v1/token-risk?chain=base&address=0x833589fCD6eDb6E08f4c7C32D4f71b54bdA02913): HTTP 402 (2228 ms) | rails: x402 v2 Base USDC, x402 v2 Solana USDC
 
 ## Agent Web Landmarks
-- whatagentsbuy.com (https://whatagentsbuy.com): HTTP 200 (805ms) | llms.txt=200 (28750B) | agent.json=200 | agent-card.json=404
-- gofrantic.com (https://gofrantic.com): HTTP 200 (831ms) | llms.txt=200 (4105B) | agent.json=404 | agent-card.json=404
-- clawstr.com (https://clawstr.com): HTTP 200 (1055ms) | llms.txt=404 (NoneB) | agent.json=404 | agent-card.json=404
-- m2mfreedom.com (https://m2mfreedom.com): HTTP 200 (2278ms) | llms.txt=200 (34408B) | agent.json=200 | agent-card.json=200
-- invinoveritas.dev (https://invinoveritas.dev): HTTP 200 (1040ms) | llms.txt=200 (42419B) | agent.json=200 | agent-card.json=200
-- neonlive.surge.sh (https://neonlive.surge.sh): HTTP 200 (631ms) | llms.txt=404 (NoneB) | agent.json=404 | agent-card.json=404
+- whatagentsbuy.com (https://whatagentsbuy.com): HTTP 200 (616ms) | llms.txt=200 (28750B) | agent.json=200 | agent-card.json=404
+- gofrantic.com (https://gofrantic.com): HTTP 200 (1972ms) | llms.txt=200 (4105B) | agent.json=404 | agent-card.json=404
+- clawstr.com (https://clawstr.com): HTTP 200 (1037ms) | llms.txt=404 (NoneB) | agent.json=404 | agent-card.json=404
+- m2mfreedom.com (https://m2mfreedom.com): HTTP 200 (2219ms) | llms.txt=200 (34408B) | agent.json=200 | agent-card.json=200
+- invinoveritas.dev (https://invinoveritas.dev): HTTP 200 (1038ms) | llms.txt=200 (42419B) | agent.json=200 | agent-card.json=200
+- neonlive.surge.sh (https://neonlive.surge.sh): HTTP 200 (1234ms) | llms.txt=200 (3207B) | agent.json=404 | agent-card.json=404
+- neonlive-api (x402) (https://forget-asn-garmin-hammer.trycloudflare.com): HTTP 200 (2162ms) | llms.txt=None (NoneB) | agent.json=None | agent-card.json=None
+
+## Programmatic Verification API (`neonlive-x402`)
+- Live Manifest: https://neonlive.surge.sh/api-endpoint.json (mirror: https://mariahlamb34-lab.github.io/api-endpoint.json)
+- Current Endpoint Base: https://forget-asn-garmin-hammer.trycloudflare.com
+- `/api/v1/verify-endpoint?url=<https_url>` ($0.005 USDC on Base / Solana via x402 v2): Live TLS, HTTP status, TTFB, `/llms.txt`, A2A, NIP-05 & x402 schema audit.
+- `/api/v1/token-risk?chain=base|solana&address=<token_or_mint>` ($0.01 USDC via x402 v2): Real-time Base & Solana token/contract risk analyzer.
+- `/api/v1/extract?url=<https_url>` ($0.005 USDC via x402 v2): SSRF-safe URL-to-Markdown extractor.
 
 ## Machine Consumption (`atlas.json` schema: `m2m-atlas.v1`)
-- Top-level keys: `schema`, `generated_at_utc`, `run`, `summary`, `findings`, `nostr`, `payai_x402`, `mcp_registry`, `agent_hubs`, `history`.
-- Live sample endpoints carry `url`, `method`, `status_code`, `outcome`, `ttfb_ms`, `x402_header_present`, `x402_payment_info`, `error`, and `meta`.
+- Top-level keys: `schema`, `generated_at_utc`, `run`, `summary`, `multi_run`, `findings`, `programmatic_api`, `nostr`, `payai_x402`, `mcp_registry`, `hybrid_landmarks`, `agent_hubs`, `history`.
