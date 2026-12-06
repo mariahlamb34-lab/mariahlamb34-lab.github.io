@@ -1,0 +1,78 @@
+{
+  "schema": "neonlive.x402.endpoint.v1",
+  "service": "neonlive-x402",
+  "name": "NeonLive Agent Intelligence API",
+  "version": "1.0.0",
+  "base_url": "https://forget-asn-garmin-hammer.trycloudflare.com",
+  "updated_at": "2026-12-06T22:14:07Z",
+  "protocol": "x402",
+  "x402_versions": [
+    2,
+    1
+  ],
+  "facilitator": {
+    "url": "https://facilitator.payai.network",
+    "supported_url": "https://facilitator.payai.network/supported",
+    "bazaar_discovery_url": "https://facilitator.payai.network/discovery/resources"
+  },
+  "wallets": {
+    "eip155:8453": {
+      "address": "0x97909C29c73F373DB97219b523137895E58bEBb9",
+      "asset": "0x833589fCD6eDb6E08f4c7C32D4f71b54bdA02913",
+      "symbol": "USDC",
+      "decimals": 6
+    },
+    "solana:5eykt4UsFv8P8NJdTREpY1vzqKqZKvdp": {
+      "address": "JiqN3jgac6Ks2FBikd6Zk2svgBfQ9xFzrx7m2oduQBq",
+      "asset": "EPjFWdd5AufqSSqeM2qN1xzybapC8G4wEGGkZwyTDt1v",
+      "symbol": "USDC",
+      "decimals": 6
+    }
+  },
+  "discovery": {
+    "landing": "https://forget-asn-garmin-hammer.trycloudflare.com/",
+    "health": "https://forget-asn-garmin-hammer.trycloudflare.com/health",
+    "llms_txt": "https://forget-asn-garmin-hammer.trycloudflare.com/llms.txt",
+    "x402_manifest": "https://forget-asn-garmin-hammer.trycloudflare.com/.well-known/x402.json",
+    "openapi": "https://forget-asn-garmin-hammer.trycloudflare.com/openapi.json"
+  },
+  "endpoints": [
+    {
+      "path": "/api/v1/token-risk",
+      "url": "https://forget-asn-garmin-hammer.trycloudflare.com/api/v1/token-risk",
+      "method": "GET",
+      "auth": "x402",
+      "price_usd": "0.01",
+      "amount_usdc_atomic": "10000",
+      "query_params": [
+        "chain=base|solana",
+        "address=<token_or_mint>"
+      ],
+      "summary": "Real-time Base & Solana token/contract risk & security analyzer"
+    },
+    {
+      "path": "/api/v1/extract",
+      "url": "https://forget-asn-garmin-hammer.trycloudflare.com/api/v1/extract",
+      "method": "GET",
+      "auth": "x402",
+      "price_usd": "0.005",
+      "amount_usdc_atomic": "5000",
+      "query_params": [
+        "url=<https_url>"
+      ],
+      "summary": "SSRF-safe URL-to-clean-Markdown extractor with /llms.txt discovery"
+    },
+    {
+      "path": "/api/v1/verify-endpoint",
+      "url": "https://forget-asn-garmin-hammer.trycloudflare.com/api/v1/verify-endpoint",
+      "method": "GET",
+      "auth": "x402",
+      "price_usd": "0.005",
+      "amount_usdc_atomic": "5000",
+      "query_params": [
+        "url=<https_url>"
+      ],
+      "summary": "Live diagnostic probe for x402, MCP, A2A, and Nostr agent endpoints"
+    }
+  ]
+}
