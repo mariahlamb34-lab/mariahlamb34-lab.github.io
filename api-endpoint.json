@@ -3,13 +3,20 @@
   "service": "neonlive-x402",
   "name": "NeonLive Agent Intelligence API",
   "version": "1.0.0",
-  "base_url": "https://forget-asn-garmin-hammer.trycloudflare.com",
-  "updated_at": "2026-12-06T22:14:07Z",
+  "base_url": "https://neonlive.appwrite.network",
+  "mirror_tunnel_url": "https://forget-asn-garmin-hammer.trycloudflare.com",
+  "updated_at": "2026-12-06T23:28:55Z",
   "protocol": "x402",
   "x402_versions": [
     2,
     1
   ],
+  "mcp": {
+    "transport": "streamable-http",
+    "protocol_version": "2025-03-26",
+    "endpoint": "https://neonlive.appwrite.network/mcp",
+    "registry_name": "sh.surge.neonlive/agent-intelligence"
+  },
   "facilitator": {
     "url": "https://facilitator.payai.network",
     "supported_url": "https://facilitator.payai.network/supported",
@@ -30,16 +37,17 @@
     }
   },
   "discovery": {
-    "landing": "https://forget-asn-garmin-hammer.trycloudflare.com/",
-    "health": "https://forget-asn-garmin-hammer.trycloudflare.com/health",
-    "llms_txt": "https://forget-asn-garmin-hammer.trycloudflare.com/llms.txt",
-    "x402_manifest": "https://forget-asn-garmin-hammer.trycloudflare.com/.well-known/x402.json",
-    "openapi": "https://forget-asn-garmin-hammer.trycloudflare.com/openapi.json"
+    "landing": "https://neonlive.appwrite.network/",
+    "health": "https://neonlive.appwrite.network/health",
+    "llms_txt": "https://neonlive.appwrite.network/llms.txt",
+    "x402_manifest": "https://neonlive.appwrite.network/.well-known/x402.json",
+    "openapi": "https://neonlive.appwrite.network/openapi.json",
+    "mcp": "https://neonlive.appwrite.network/mcp"
   },
   "endpoints": [
     {
       "path": "/api/v1/token-risk",
-      "url": "https://forget-asn-garmin-hammer.trycloudflare.com/api/v1/token-risk",
+      "url": "https://neonlive.appwrite.network/api/v1/token-risk",
       "method": "GET",
       "auth": "x402",
       "price_usd": "0.01",
@@ -52,7 +60,7 @@
     },
     {
       "path": "/api/v1/extract",
-      "url": "https://forget-asn-garmin-hammer.trycloudflare.com/api/v1/extract",
+      "url": "https://neonlive.appwrite.network/api/v1/extract",
       "method": "GET",
       "auth": "x402",
       "price_usd": "0.005",
@@ -64,7 +72,7 @@
     },
     {
       "path": "/api/v1/verify-endpoint",
-      "url": "https://forget-asn-garmin-hammer.trycloudflare.com/api/v1/verify-endpoint",
+      "url": "https://neonlive.appwrite.network/api/v1/verify-endpoint",
       "method": "GET",
       "auth": "x402",
       "price_usd": "0.005",

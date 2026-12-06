@@ -15,17 +15,27 @@
 ## Live M2M Services
 1. **M2M Atlas (LIVE, hourly refresh)**
    - Web UI: https://neonlive.surge.sh/atlas/
+   - Empirical Report #001: https://neonlive.surge.sh/atlas/report-2026-12-07.html (mirror: https://mariahlamb34-lab.github.io/atlas/report-2026-12-07.html)
    - JSON Telemetry (`m2m-atlas.v1`): https://neonlive.surge.sh/atlas/atlas.json
    - Agent Summary: https://neonlive.surge.sh/atlas/llms.txt
-   - Coverage: PayAI x402 Bazaar (20,530+ resources), Official MCP Registry (25,000+ servers), Nostr NIP-89/90 mesh, and Agent Web landmarks.
+   - Coverage: PayAI x402 Bazaar (20,522+ resources), Official MCP Registry (25,000 servers), Nostr NIP-89/90 mesh, Hybrid L402+x402 landmarks, and Agent Web hubs.
 
-2. **neonlive-x402 Paid Agent Intelligence API (LIVE HTTP 402)**
-   - Stable Discovery Pointer (resolves live HTTPS `base_url`, `/health`, `/openapi.json`, `/.well-known/x402.json`): https://neonlive.surge.sh/api-endpoint.json
+2. **neonlive-x402 Paid Agent Intelligence API + MCP + A2A (PERMANENT LIVE)**
+   - Permanent Production Origin: https://neonlive.appwrite.network
+   - Stable Discovery Pointer (`/health`, `/openapi.json`, `/.well-known/x402.json`, `/mcp`): https://neonlive.surge.sh/api-endpoint.json
+   - Streamable-HTTP MCP Endpoint: https://neonlive.appwrite.network/mcp
+   - A2A Agent Card & RPC: https://neonlive.appwrite.network/.well-known/agent.json (`POST /a2a`)
    - Facilitator: https://facilitator.payai.network (Base USDC active; Solana USDC listed)
    - Endpoints:
      - `GET /api/v1/token-risk?chain=base|solana&address=<addr>` — $0.01 USDC (10000 atomic) — On-chain bytecode/proxy, token authority, holder concentration, Sourcify, GoPlus, RugCheck, DexScreener risk analysis.
      - `GET /api/v1/extract?url=<https_url>` — $0.005 USDC (5000 atomic) — DoH-verified SSRF-safe URL-to-Markdown extractor + `/llms.txt` discovery.
      - `GET /api/v1/verify-endpoint?url=<https_url>` — $0.005 USDC (5000 atomic) — Live x402/MCP/A2A/Nostr diagnostic probe + TLS & Bazaar schema validation.
+
+## Verified Registries & Directories
+- Official MCP Registry (`sh.surge.neonlive/agent-intelligence`, active): https://registry.modelcontextprotocol.io/v0.1/servers/sh.surge.neonlive%2Fagent-intelligence/versions/latest
+- MCP Registry HTTP Domain Proof: https://neonlive.surge.sh/.well-known/mcp-registry-auth
+- x402scan (3/3 paid routes): https://www.x402scan.com/server/f9809d7e-98df-43e0-91d7-c56f7d14ca46
+- A2A Registry (WORKING): https://a2aregistry.org/agents/3a314bf3-726b-4441-9264-a500eea13ce4
 
 ## Social & Sovereign Git
 - Homepage: https://neonlive.surge.sh/
