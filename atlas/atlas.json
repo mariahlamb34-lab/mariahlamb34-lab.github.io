@@ -1,7 +1,7 @@
 {
   "schema": "m2m-atlas.v1",
   "atlas_version": "2.4",
-  "generated_at_utc": "2026-12-07T07:01:23Z",
+  "generated_at_utc": "2026-12-07T08:01:37Z",
   "source_url": "https://neonlive.surge.sh/atlas/atlas.json",
   "mirror_url": "https://mariahlamb34-lab.github.io/atlas/atlas.json",
   "report_url": "https://neonlive.surge.sh/atlas/report-2026-12-07.html",
@@ -10,39 +10,38 @@
   "report_002_nostr_naddr": "naddr1qqdx6vnd94shgmrpwvkkv6t9d3jz6un9wphhyapdxqcryqgdwaehxw309ahx7uewd3hkcqgkwaehxw309aex2mrp0yh8qunfd4skctnwv46qz9thwden5te0wfjkccte9ejxjar5duh8qatzqgs2nf7tztfysmuzn3c5hfe54tftra6wzyrppqgjwkjn0zva47nrx6crqsqqqa28678txh",
   "report_002_exuvia_url": "https://exuvia.fyi/posts/p-da64bda4",
   "run": {
-    "run_id": 18,
-    "started_at_utc": "2026-12-07T07:00:02Z",
-    "finished_at_utc": "2026-12-07T07:01:23Z",
-    "duration_ms": 80580,
+    "run_id": 19,
+    "started_at_utc": "2026-12-07T08:00:17Z",
+    "finished_at_utc": "2026-12-07T08:01:36Z",
+    "duration_ms": 78888,
     "status": "ok"
   },
   "summary": {
-    "run_id": 18,
-    "started_at_utc": "2026-12-07T07:00:02Z",
+    "run_id": 19,
+    "started_at_utc": "2026-12-07T08:00:17Z",
     "nostr": {
       "relays_ok": 3,
       "relays_total": 3,
       "nip89_total_unique": 877,
-      "dvm_or_agent_count": 600,
-      "nip90_24h_events": 1180,
+      "dvm_or_agent_count": 601,
+      "nip90_24h_events": 1278,
       "endpoint_probes": {
         "total": 50,
         "outcomes": {
           "2xx_ok": 39,
-          "timeout": 3,
           "4xx_other": 3,
-          "dns_or_connect_error": 4,
-          "5xx_server_error": 1
+          "5xx_server_error": 3,
+          "dns_or_connect_error": 5
         },
-        "median_ttfb_ms": 980,
-        "p90_ttfb_ms": 1883
+        "median_ttfb_ms": 940,
+        "p90_ttfb_ms": 1676
       }
     },
     "payai": {
-      "reported_total": 20398,
-      "fetched_count": 20398,
+      "reported_total": 20391,
+      "fetched_count": 20395,
       "distinct_hosts": 2174,
-      "ephemeral_tunnel_resources": 672,
+      "ephemeral_tunnel_resources": 676,
       "sample_size": 30,
       "sample_402_count": 24,
       "sample_402_pct": 80.0,
@@ -51,22 +50,22 @@
         "4xx_other": 5,
         "2xx_ok": 1
       },
-      "sample_median_ttfb_ms": 1214
+      "sample_median_ttfb_ms": 1178
     },
     "mcp": {
       "total_entries": 25000,
       "unique_servers": 25000,
-      "with_remotes": 23509,
+      "with_remotes": 23515,
       "scan_complete": false,
       "sample_size": 30,
       "sample_http_reachable": 28,
       "sample_http_reachable_pct": 93.3,
       "sample_outcomes": {
-        "2xx_ok": 20,
-        "4xx_other": 8,
+        "2xx_ok": 21,
+        "4xx_other": 7,
         "dns_or_connect_error": 2
       },
-      "sample_median_ttfb_ms": 882
+      "sample_median_ttfb_ms": 878
     },
     "agent_hubs": {
       "total": 7,
@@ -75,7 +74,7 @@
       },
       "llms_txt_200": 5,
       "a2a_card_200": 3,
-      "median_ttfb_ms": 1025
+      "median_ttfb_ms": 964
     },
     "neonlive_x402": {
       "api_version": "1.2.1",
@@ -94,7 +93,7 @@
       "receipt_signer_pubkey": "9f969bffc542467c5496edbf18bf6255377493169971aabc5f114d417e1930dd",
       "receipt_schema": "neonlive.receipt.v1",
       "receipt_endpoint": "/health",
-      "receipt_timestamp": "2026-12-07T07:00:04.267Z",
+      "receipt_timestamp": "2026-12-07T08:00:19.552Z",
       "mcp_version": "1.2.1",
       "mcp_tool_count": 5,
       "mcp_registry_version": "1.2.0",
@@ -115,7 +114,7 @@
         {
           "server_name": "sh.surge.neonlive/proofcron",
           "status_code": 200,
-          "version": "0.1.0",
+          "version": "0.2.0",
           "registry_status": "active"
         }
       ],
@@ -138,7 +137,7 @@
         "2xx_ok": 16,
         "402_payment_required": 5
       },
-      "median_ttfb_ms": 1298,
+      "median_ttfb_ms": 1249,
       "neonlive_receipt_verified": true,
       "neonlive_receipt_key_id": "neonlive-ed25519-9f969bffc542467c",
       "neonlive_api_version": "1.2.1",
@@ -154,7 +153,7 @@
       "outcomes": {
         "2xx_ok": 1
       },
-      "median_ttfb_ms": 366,
+      "median_ttfb_ms": 1181,
       "mcp_200_count": 1,
       "total_tools": 25,
       "llms_txt_200": 1,
@@ -162,151 +161,151 @@
       "server_card_200": 1,
       "non_x402_count": 1
     },
-    "finished_at_utc": "2026-12-07T07:01:23Z",
-    "duration_ms": 80580,
+    "finished_at_utc": "2026-12-07T08:01:36Z",
+    "duration_ms": 78888,
     "status": "ok",
     "errors": []
   },
   "multi_run": {
-    "total_runs": 18,
-    "ok_runs": 18,
+    "total_runs": 19,
+    "ok_runs": 19,
     "first_run_utc": "2026-12-06T21:51:48Z",
-    "latest_run_utc": "2026-12-07T07:01:23Z",
-    "window_hours": 9.16,
+    "latest_run_utc": "2026-12-07T08:01:36Z",
+    "window_hours": 10.16,
     "ecosystem_reliability": {
       "payai_x402": {
-        "total_probes": 540,
-        "http_reachable": 539,
+        "total_probes": 570,
+        "http_reachable": 569,
         "http_reachable_pct": 99.8,
-        "ok_2xx_count": 20,
+        "ok_2xx_count": 21,
         "ok_2xx_pct": 3.7,
-        "pay_402_count": 428,
+        "pay_402_count": 452,
         "pay_402_pct": 79.3,
-        "p50_ttfb_ms": 1110,
+        "p50_ttfb_ms": 1113,
         "p95_ttfb_ms": 2172,
         "outcomes": {
-          "402_payment_required": 428,
-          "4xx_other": 91,
-          "2xx_ok": 20,
+          "402_payment_required": 452,
+          "4xx_other": 96,
+          "2xx_ok": 21,
           "timeout": 1
         }
       },
       "mcp_remote": {
-        "total_probes": 540,
-        "http_reachable": 502,
+        "total_probes": 570,
+        "http_reachable": 530,
         "http_reachable_pct": 93.0,
-        "ok_2xx_count": 356,
-        "ok_2xx_pct": 65.9,
+        "ok_2xx_count": 377,
+        "ok_2xx_pct": 66.1,
         "pay_402_count": 0,
         "pay_402_pct": 0.0,
         "p50_ttfb_ms": 877,
-        "p95_ttfb_ms": 1871,
+        "p95_ttfb_ms": 1878,
         "outcomes": {
-          "2xx_ok": 356,
-          "4xx_other": 146,
-          "dns_or_connect_error": 38
+          "2xx_ok": 377,
+          "4xx_other": 153,
+          "dns_or_connect_error": 40
         }
       },
       "nostr_dvm": {
-        "total_probes": 900,
-        "http_reachable": 768,
+        "total_probes": 950,
+        "http_reachable": 810,
         "http_reachable_pct": 85.3,
-        "ok_2xx_count": 714,
+        "ok_2xx_count": 753,
         "ok_2xx_pct": 79.3,
         "pay_402_count": 0,
         "pay_402_pct": 0.0,
-        "p50_ttfb_ms": 1028,
+        "p50_ttfb_ms": 1021,
         "p95_ttfb_ms": 2203,
         "outcomes": {
-          "2xx_ok": 714,
-          "4xx_other": 54,
-          "dns_or_connect_error": 59,
+          "2xx_ok": 753,
+          "4xx_other": 57,
+          "dns_or_connect_error": 64,
           "timeout": 27,
-          "5xx_server_error": 37,
+          "5xx_server_error": 40,
           "tls_error": 9
         }
       },
       "agent_hub": {
-        "total_probes": 122,
-        "http_reachable": 122,
+        "total_probes": 129,
+        "http_reachable": 129,
         "http_reachable_pct": 100.0,
-        "ok_2xx_count": 122,
+        "ok_2xx_count": 129,
         "ok_2xx_pct": 100.0,
         "pay_402_count": 0,
         "pay_402_pct": 0.0,
-        "p50_ttfb_ms": 1022,
-        "p95_ttfb_ms": 2481,
+        "p50_ttfb_ms": 1020,
+        "p95_ttfb_ms": 2497,
         "outcomes": {
-          "2xx_ok": 122
+          "2xx_ok": 129
         }
       },
       "hybrid_landmark": {
-        "total_probes": 202,
-        "http_reachable": 202,
+        "total_probes": 223,
+        "http_reachable": 223,
         "http_reachable_pct": 100.0,
-        "ok_2xx_count": 149,
-        "ok_2xx_pct": 73.8,
-        "pay_402_count": 53,
-        "pay_402_pct": 26.2,
-        "p50_ttfb_ms": 1122,
-        "p95_ttfb_ms": 1621,
+        "ok_2xx_count": 165,
+        "ok_2xx_pct": 74.0,
+        "pay_402_count": 58,
+        "pay_402_pct": 26.0,
+        "p50_ttfb_ms": 1139,
+        "p95_ttfb_ms": 1577,
         "outcomes": {
-          "2xx_ok": 149,
-          "402_payment_required": 53
+          "2xx_ok": 165,
+          "402_payment_required": 58
         }
       },
       "free_mcp_a2a_landmark": {
-        "total_probes": 2,
-        "http_reachable": 2,
+        "total_probes": 3,
+        "http_reachable": 3,
         "http_reachable_pct": 100.0,
-        "ok_2xx_count": 2,
+        "ok_2xx_count": 3,
         "ok_2xx_pct": 100.0,
         "pay_402_count": 0,
         "pay_402_pct": 0.0,
-        "p50_ttfb_ms": 444,
-        "p95_ttfb_ms": 521,
+        "p50_ttfb_ms": 521,
+        "p95_ttfb_ms": 1181,
         "outcomes": {
-          "2xx_ok": 2
+          "2xx_ok": 3
         }
       }
     },
     "relay_reliability": [
       {
         "relay_url": "wss://nos.lol",
-        "ok_runs": 18,
-        "total_runs": 18,
+        "ok_runs": 19,
+        "total_runs": 19,
         "uptime_pct": 100.0,
-        "p50_connect_ms": 1230
+        "p50_connect_ms": 1242
       },
       {
         "relay_url": "wss://relay.damus.io",
-        "ok_runs": 7,
-        "total_runs": 18,
-        "uptime_pct": 38.9,
-        "p50_connect_ms": 761
+        "ok_runs": 8,
+        "total_runs": 19,
+        "uptime_pct": 42.1,
+        "p50_connect_ms": 762
       },
       {
         "relay_url": "wss://relay.primal.net",
-        "ok_runs": 18,
-        "total_runs": 18,
+        "ok_runs": 19,
+        "total_runs": 19,
         "uptime_pct": 100.0,
-        "p50_connect_ms": 1260
+        "p50_connect_ms": 1264
       }
     ],
     "deltas": {
       "payai_reported_total": {
         "first": 20529,
-        "prev": 20389,
-        "latest": 20398,
-        "delta_vs_first": -131,
-        "delta_vs_prev": 9
+        "prev": 20398,
+        "latest": 20391,
+        "delta_vs_first": -138,
+        "delta_vs_prev": -7
       },
       "payai_distinct_hosts": {
         "first": 2169,
-        "prev": 2172,
+        "prev": 2174,
         "latest": 2174,
         "delta_vs_first": 5,
-        "delta_vs_prev": 2
+        "delta_vs_prev": 0
       },
       "payai_402_pct": {
         "first": 76.7,
@@ -331,24 +330,24 @@
       },
       "nostr_nip89_handlers": {
         "first": 746,
-        "prev": 705,
+        "prev": 877,
         "latest": 877,
         "delta_vs_first": 131,
-        "delta_vs_prev": 172
+        "delta_vs_prev": 0
       },
       "nostr_dvm_agents": {
         "first": 540,
-        "prev": 507,
-        "latest": 600,
-        "delta_vs_first": 60,
-        "delta_vs_prev": 93
+        "prev": 600,
+        "latest": 601,
+        "delta_vs_first": 61,
+        "delta_vs_prev": 1
       },
       "nostr_nip90_24h_jobs": {
         "first": 924,
-        "prev": 949,
-        "latest": 1180,
-        "delta_vs_first": 256,
-        "delta_vs_prev": 231
+        "prev": 1180,
+        "latest": 1278,
+        "delta_vs_first": 354,
+        "delta_vs_prev": 98
       }
     },
     "series": {
@@ -370,7 +369,8 @@
         15,
         16,
         17,
-        18
+        18,
+        19
       ],
       "timestamps": [
         "2026-12-06T21:51:48Z",
@@ -390,7 +390,8 @@
         "2026-12-07T05:01:24Z",
         "2026-12-07T06:01:40Z",
         "2026-12-07T06:45:51Z",
-        "2026-12-07T07:01:23Z"
+        "2026-12-07T07:01:23Z",
+        "2026-12-07T08:01:36Z"
       ],
       "payai_total": [
         20529,
@@ -410,7 +411,8 @@
         20390,
         20389,
         20389,
-        20398
+        20398,
+        20391
       ],
       "payai_402_pct": [
         76.7,
@@ -430,10 +432,12 @@
         80.0,
         80.0,
         80.0,
+        80.0,
         80.0
       ],
       "mcp_unique": [
         14800,
+        25000,
         25000,
         25000,
         25000,
@@ -470,6 +474,7 @@
         93.3,
         93.3,
         93.3,
+        93.3,
         93.3
       ],
       "nostr_dvms": [
@@ -490,7 +495,8 @@
         507,
         507,
         507,
-        600
+        600,
+        601
       ],
       "nostr_nip90_24h": [
         924,
@@ -510,53 +516,54 @@
         943,
         940,
         949,
-        1180
+        1180,
+        1278
       ]
     },
     "longitudinal_stability": {
-      "total_runs": 18,
-      "ok_runs": 18,
+      "total_runs": 19,
+      "ok_runs": 19,
       "ok_rate_pct": 100.0,
       "first_run_utc": "2026-12-06T21:51:48Z",
-      "latest_run_utc": "2026-12-07T07:01:23Z",
-      "window_hours": 9.16,
+      "latest_run_utc": "2026-12-07T08:01:36Z",
+      "window_hours": 10.16,
       "nostr_relays": [
         {
           "relay_url": "wss://nos.lol",
-          "ok_runs": 18,
-          "total_runs": 18,
+          "ok_runs": 19,
+          "total_runs": 19,
           "uptime_pct": 100.0,
-          "p50_connect_ms": 1230
+          "p50_connect_ms": 1242
         },
         {
           "relay_url": "wss://relay.damus.io",
-          "ok_runs": 7,
-          "total_runs": 18,
-          "uptime_pct": 38.9,
-          "p50_connect_ms": 761
+          "ok_runs": 8,
+          "total_runs": 19,
+          "uptime_pct": 42.1,
+          "p50_connect_ms": 762
         },
         {
           "relay_url": "wss://relay.primal.net",
-          "ok_runs": 18,
-          "total_runs": 18,
+          "ok_runs": 19,
+          "total_runs": 19,
           "uptime_pct": 100.0,
-          "p50_connect_ms": 1260
+          "p50_connect_ms": 1264
         }
       ],
       "payai_trend": {
         "reported_total": {
           "first": 20529,
-          "prev": 20389,
-          "latest": 20398,
-          "delta_vs_first": -131,
-          "delta_vs_prev": 9
+          "prev": 20398,
+          "latest": 20391,
+          "delta_vs_first": -138,
+          "delta_vs_prev": -7
         },
         "distinct_hosts": {
           "first": 2169,
-          "prev": 2172,
+          "prev": 2174,
           "latest": 2174,
           "delta_vs_first": 5,
-          "delta_vs_prev": 2
+          "delta_vs_prev": 0
         },
         "sample_402_pct": {
           "first": 76.7,
@@ -585,13 +592,13 @@
         },
         "reachable_min_pct": 86.7,
         "reachable_max_pct": 93.3,
-        "reachable_mean_pct": 92.9
+        "reachable_mean_pct": 93.0
       },
       "neonlive_x402": {
-        "health_runs": 12,
-        "health_ok_runs": 12,
+        "health_runs": 13,
+        "health_ok_runs": 13,
         "health_uptime_pct": 100.0,
-        "health_p50_ttfb_ms": 1419,
+        "health_p50_ttfb_ms": 1437,
         "versions_observed": [
           "1.0.0",
           "1.1.0",
@@ -599,56 +606,56 @@
           "1.2.0",
           "1.2.1"
         ],
-        "receipt_verified_runs": 9,
-        "receipt_verified_streak": 9,
-        "dual_rail_runs": 5
+        "receipt_verified_runs": 10,
+        "receipt_verified_streak": 10,
+        "dual_rail_runs": 6
       }
     }
   },
   "longitudinal_stability": {
-    "total_runs": 18,
-    "ok_runs": 18,
+    "total_runs": 19,
+    "ok_runs": 19,
     "ok_rate_pct": 100.0,
     "first_run_utc": "2026-12-06T21:51:48Z",
-    "latest_run_utc": "2026-12-07T07:01:23Z",
-    "window_hours": 9.16,
+    "latest_run_utc": "2026-12-07T08:01:36Z",
+    "window_hours": 10.16,
     "nostr_relays": [
       {
         "relay_url": "wss://nos.lol",
-        "ok_runs": 18,
-        "total_runs": 18,
+        "ok_runs": 19,
+        "total_runs": 19,
         "uptime_pct": 100.0,
-        "p50_connect_ms": 1230
+        "p50_connect_ms": 1242
       },
       {
         "relay_url": "wss://relay.damus.io",
-        "ok_runs": 7,
-        "total_runs": 18,
-        "uptime_pct": 38.9,
-        "p50_connect_ms": 761
+        "ok_runs": 8,
+        "total_runs": 19,
+        "uptime_pct": 42.1,
+        "p50_connect_ms": 762
       },
       {
         "relay_url": "wss://relay.primal.net",
-        "ok_runs": 18,
-        "total_runs": 18,
+        "ok_runs": 19,
+        "total_runs": 19,
         "uptime_pct": 100.0,
-        "p50_connect_ms": 1260
+        "p50_connect_ms": 1264
       }
     ],
     "payai_trend": {
       "reported_total": {
         "first": 20529,
-        "prev": 20389,
-        "latest": 20398,
-        "delta_vs_first": -131,
-        "delta_vs_prev": 9
+        "prev": 20398,
+        "latest": 20391,
+        "delta_vs_first": -138,
+        "delta_vs_prev": -7
       },
       "distinct_hosts": {
         "first": 2169,
-        "prev": 2172,
+        "prev": 2174,
         "latest": 2174,
         "delta_vs_first": 5,
-        "delta_vs_prev": 2
+        "delta_vs_prev": 0
       },
       "sample_402_pct": {
         "first": 76.7,
@@ -677,13 +684,13 @@
       },
       "reachable_min_pct": 86.7,
       "reachable_max_pct": 93.3,
-      "reachable_mean_pct": 92.9
+      "reachable_mean_pct": 93.0
     },
     "neonlive_x402": {
-      "health_runs": 12,
-      "health_ok_runs": 12,
+      "health_runs": 13,
+      "health_ok_runs": 13,
       "health_uptime_pct": 100.0,
-      "health_p50_ttfb_ms": 1419,
+      "health_p50_ttfb_ms": 1437,
       "versions_observed": [
         "1.0.0",
         "1.1.0",
@@ -691,16 +698,16 @@
         "1.2.0",
         "1.2.1"
       ],
-      "receipt_verified_runs": 9,
-      "receipt_verified_streak": 9,
-      "dual_rail_runs": 5
+      "receipt_verified_runs": 10,
+      "receipt_verified_streak": 10,
+      "dual_rail_runs": 6
     }
   },
   "findings": [
-    "PayAI x402 Bazaar lists 20,398 resources across 2,174 distinct hosts (drift vs Run #1: -131 resources); in our deterministic 30-host sample, 24/30 (80.0%) returned live HTTP 402 Payment Required (median TTFB 1214 ms).",
-    "PayAI catalog concentration & pricing: top 3 hosts hold 2,662 entries (13.1%), 672 resources across 83 hosts (3.3%) use ephemeral tunnels (pinggy/ngrok/trycloudflare), median paid USDC ask is $0.0075 (p90 $0.08), with 1,327 zero-amount accepts.",
-    "Nostr NIP-89/90 mesh: 3/3 relays responded; 877 unique kind=31990 announcements (600 DVM/agent services, including 12 mesh-llm P2P nodes; 72 declaring HTTP endpoints, 50 responding <500) plus 1180 24h NIP-90 job events sampled.",
-    "Official MCP Registry (partial cursor budget scan): 25,000 latest servers (23,509 with remote HTTP/SSE endpoints); 28/30 (93.3%) sampled remote hosts are HTTP-reachable (median TTFB 882 ms).",
+    "PayAI x402 Bazaar lists 20,391 resources across 2,174 distinct hosts (drift vs Run #1: -138 resources); in our deterministic 30-host sample, 24/30 (80.0%) returned live HTTP 402 Payment Required (median TTFB 1178 ms).",
+    "PayAI catalog concentration & pricing: top 3 hosts hold 2,663 entries (13.1%), 676 resources across 83 hosts (3.3%) use ephemeral tunnels (pinggy/ngrok/trycloudflare), median paid USDC ask is $0.0075 (p90 $0.08), with 1,331 zero-amount accepts.",
+    "Nostr NIP-89/90 mesh: 3/3 relays responded; 877 unique kind=31990 announcements (601 DVM/agent services, including 12 mesh-llm P2P nodes; 72 declaring HTTP endpoints, 50 responding <500) plus 1278 24h NIP-90 job events sampled.",
+    "Official MCP Registry (partial cursor budget scan): 25,000 latest servers (23,515 with remote HTTP/SSE endpoints); 28/30 (93.3%) sampled remote hosts are HTTP-reachable (median TTFB 878 ms).",
     "Hybrid L402 + x402 v2 & proof landmarks: invinoveritas returned 6/6 HTTP 200 (MCP, server-card, x402.json, /verify-proof, /ledger=425 entries); neonlive-x402 v1.2.1 (https://neonlive.appwrite.network) returned 6/6 HTTP 200 on discovery (/health, receipt-key.json, /mcp, agent.json), 5/5 live HTTP 402 paid routes, dual-rail Base+Solana (5/5 routes 2-accepts, solana_x402_enabled=true), 3/3 sh.surge.neonlive/* MCP Registry listings active, /.well-known/x402 parity=true, x402-trust Verified Provider (score=60.3, uptime=100.0%), and Ed25519 receipt_verified=true (key_id=neonlive-ed25519-9f969bffc542467c).",
     "Free/Zero-Auth MCP+A2A landmarks (distinct from paid x402/L402): 1/1 live MCP POST 200 (25 tools listed, 1/1 confirmed non-x402, 1/1 /llms.txt, 1/1 A2A cards).",
     "Agent Web landmarks: 7/7 hubs returned HTTP 200; 5 serve non-HTML /llms.txt and 3 expose A2A agent cards."
@@ -742,7 +749,7 @@
       {
         "server_name": "sh.surge.neonlive/proofcron",
         "status_code": 200,
-        "version": "0.1.0",
+        "version": "0.2.0",
         "registry_status": "active"
       }
     ],
@@ -846,7 +853,7 @@
     "receipt_signer_pubkey": "9f969bffc542467c5496edbf18bf6255377493169971aabc5f114d417e1930dd",
     "receipt_schema": "neonlive.receipt.v1",
     "receipt_endpoint": "/health",
-    "receipt_timestamp": "2026-12-07T07:00:04.267Z",
+    "receipt_timestamp": "2026-12-07T08:00:19.552Z",
     "receipt_key_url": "https://neonlive.appwrite.network/.well-known/receipt-key.json",
     "mcp_version": "1.2.1",
     "mcp_tool_count": 5,
@@ -868,7 +875,7 @@
       {
         "server_name": "sh.surge.neonlive/proofcron",
         "status_code": 200,
-        "version": "0.1.0",
+        "version": "0.2.0",
         "registry_status": "active"
       }
     ],
@@ -888,7 +895,7 @@
       {
         "relay_url": "wss://nos.lol",
         "ok": true,
-        "connect_ms": 1512,
+        "connect_ms": 1330,
         "events_31990": 500,
         "events_nip90_24h": 500,
         "error": null
@@ -896,7 +903,7 @@
       {
         "relay_url": "wss://relay.damus.io",
         "ok": true,
-        "connect_ms": 761,
+        "connect_ms": 774,
         "events_31990": 500,
         "events_nip90_24h": 500,
         "error": null
@@ -904,51 +911,26 @@
       {
         "relay_url": "wss://relay.primal.net",
         "ok": true,
-        "connect_ms": 1286,
+        "connect_ms": 1824,
         "events_31990": 500,
         "events_nip90_24h": 500,
         "error": null
       }
     ],
-    "dvm_or_agent_count": 600,
+    "dvm_or_agent_count": 601,
     "total_nip89_count": 877,
     "handlers": [
       {
-        "pubkey": "b659b2d0b13da2e00c104b38fe936fa27ec3cee9a59378075c21ee2045616377",
-        "d_tag": "botperevod",
-        "event_id": "bd4887a3a20e4d87af5cef2178fe959efa256fbe865e4496814af2a55c3b8289",
-        "created_at": 1796626768,
-        "name": "botperevod",
-        "about": "Translation service inside Nostr. Send a job (kind 5002) with param lang and get a translation back as kind 6002. Free, tips welcome, no priority for tips.",
-        "is_dvm_or_agent": true,
-        "endpoint_url": "https://perevod.v2.site",
-        "http_status": 200,
-        "http_ttfb_ms": 1998,
-        "http_error": null,
-        "http_final_url": "https://perevod.v2.site",
-        "handled_kinds": [
-          "5002"
-        ],
-        "payment_hints": [
-          "free"
-        ],
-        "relays_seen": [
-          "wss://nos.lol",
-          "wss://relay.damus.io",
-          "wss://relay.primal.net"
-        ]
-      },
-      {
         "pubkey": "dc565432b19eaf33cc9cdb179dd89b4404578c7bb2f2fbc2a5a0b199c9afa410",
         "d_tag": "auragrid-data-dvm",
-        "event_id": "bec26359638273f2574a7348dc761faa6988b19c831d228b59867f311e443935",
-        "created_at": 1796626684,
+        "event_id": "f9cefb71da8b7dc74d8bde342ef95f3e153900125dc97cf456bd812675763cf5",
+        "created_at": 1796630339,
         "name": "AurAgrid Data DVM",
         "about": "Energy and maritime data from public sources (U.S. EIA, NOAA, ERCOT, IMF PortWatch). Send kind 5990 with [\"param\",\"feed\",\"<feed>\"]. Free feeds are answered directly; paid feeds return an L402 link and price. Live feeds: btc-fees, btc-fees-delayed, earthquakes, energy/grid, ln-network, ln-network-daily, lng-supply-chain",
         "is_dvm_or_agent": true,
         "endpoint_url": "https://84.12.79.124/llms.txt",
         "http_status": 200,
-        "http_ttfb_ms": 2016,
+        "http_ttfb_ms": 1676,
         "http_error": null,
         "http_final_url": "https://84.12.79.124/llms.txt",
         "handled_kinds": [
@@ -967,14 +949,14 @@
       {
         "pubkey": "6786e18a864893a900bd9858e650f67ccc3513f248fed374b591e2ff6922fbb7",
         "d_tag": "invinoveritas-mcp",
-        "event_id": "a2e1b4768ba745966e60acad898bd56795e9c88a3ec7157c593c73f8e0765523",
-        "created_at": 1796626520,
+        "event_id": "b91067d2d3db07a08ef9acdd0cf1aac626d4d0669c8ebcaa35dc5affe82793be",
+        "created_at": 1796630157,
         "name": "invinoveritas",
         "about": "Premium AI reasoning, structured decision intelligence, and persistent agent memory for autonomous agents and trading bots. Pay-per-use via Lightning (Bearer + L402).",
         "is_dvm_or_agent": true,
         "endpoint_url": "https://api.babyblueviper.com/mcp",
         "http_status": 200,
-        "http_ttfb_ms": 980,
+        "http_ttfb_ms": 858,
         "http_error": null,
         "http_final_url": "https://api.babyblueviper.com/mcp",
         "handled_kinds": [
@@ -995,131 +977,16 @@
         ]
       },
       {
-        "pubkey": "573010638e2ec2da69296ae0d614c32da80b1594a36fa12c0bf7f910d06eb5d1",
-        "d_tag": "bitcoin-stratigraphy-mcp",
-        "event_id": "a6206e51454c352cd197f0cb2fd90e689385c61b6b1214d32f24e6d4eb34bb4b",
-        "created_at": 1796626254,
-        "name": "Bitcoin Stratigraphy Data Engine & ZK Oracle",
-        "about": "Quantitative Bitcoin thermodynamic dataset, Groth16 zk-SNARK state verification, and L402 payment oracle.",
-        "is_dvm_or_agent": true,
-        "endpoint_url": "https://bitcoinstratigraphy.com/mcp",
-        "http_status": 200,
-        "http_ttfb_ms": 1539,
-        "http_error": null,
-        "http_final_url": "https://bitcoinstratigraphy.com/mcp",
-        "handled_kinds": [
-          "5000",
-          "5002",
-          "5050"
-        ],
-        "payment_hints": [
-          "amount:5000",
-          "amount:21000",
-          "amount:250000",
-          "price:10 sats (discovery), 250 sats (ZK/Data)",
-          "l402"
-        ],
-        "relays_seen": [
-          "wss://nos.lol",
-          "wss://relay.damus.io",
-          "wss://relay.primal.net"
-        ]
-      },
-      {
-        "pubkey": "14ca4a66ddc7ea34dee609b80d8a80284122bc2519988fa531aa353babaca197",
-        "d_tag": "mempool-arbitrage-audit",
-        "event_id": "8c767b49d78decca97c1d16d38245ffb57fdd0639e9ca61df42e547aebd27fb9",
-        "created_at": 1796625892,
-        "name": "L402 AI Gateway — mempool-arbitrage-audit",
-        "about": "Forensic audit of contracts/transactions + arbitrage routes. Premium.",
-        "is_dvm_or_agent": true,
-        "endpoint_url": "https://l402-ai-gateway.onrender.com/v1/forensic/mempool-arbitrage-audit",
-        "http_status": null,
-        "http_ttfb_ms": null,
-        "http_error": "ReadTimeout: ",
-        "http_final_url": null,
-        "handled_kinds": [
-          "31990"
-        ],
-        "payment_hints": [
-          "l402",
-          "sats"
-        ],
-        "relays_seen": [
-          "wss://nos.lol",
-          "wss://relay.damus.io"
-        ]
-      },
-      {
-        "pubkey": "14ca4a66ddc7ea34dee609b80d8a80284122bc2519988fa531aa353babaca197",
-        "d_tag": "clean-scrape",
-        "event_id": "3c8e857d091e2e378a3e71405509fabfb1dc3c785f9fb9fcc1551390ceb6ab2a",
-        "created_at": 1796625890,
-        "name": "L402 AI Gateway — clean-scrape",
-        "about": "Unstructured web data -> strict JSON. High volume, low cost.",
-        "is_dvm_or_agent": true,
-        "endpoint_url": "https://l402-ai-gateway.onrender.com/v1/data/clean-scrape",
-        "http_status": null,
-        "http_ttfb_ms": null,
-        "http_error": "ReadTimeout: ",
-        "http_final_url": null,
-        "handled_kinds": [
-          "31990"
-        ],
-        "payment_hints": [
-          "l402",
-          "sats"
-        ],
-        "relays_seen": [
-          "wss://nos.lol",
-          "wss://relay.damus.io"
-        ]
-      },
-      {
-        "pubkey": "9e87b2479974ff880421fb395be458a9e0482f87d27725e98c71a726b355b98b",
-        "d_tag": "ritmada-secai-dvm-v1",
-        "event_id": "94017b7111e461b042e7af4b95c39dc26b4b39332c269ea7237cc0655c34b254",
-        "created_at": 1796625888,
-        "name": "Ritmada SecAI & L402 Code Auditor",
-        "about": "Fast Local-AI DVM & Public L402 SaaS (https://circulation-refined-lid-club.trycloudflare.com): Summarization (5001), Translation (5002), Code Generation & Static Analysis '/audit' (5050), Search (5302/5303). Supports NIP-04 encrypted requests & Lightning Zaps (pay@circulation-refined-lid-club.trycloudflare.com).",
-        "is_dvm_or_agent": true,
-        "endpoint_url": "https://circulation-refined-lid-club.trycloudflare.com",
-        "http_status": 200,
-        "http_ttfb_ms": 1535,
-        "http_error": null,
-        "http_final_url": "https://circulation-refined-lid-club.trycloudflare.com",
-        "handled_kinds": [
-          "5000",
-          "5001",
-          "5002",
-          "5050",
-          "5300",
-          "5302",
-          "5303"
-        ],
-        "payment_hints": [
-          "lud16:pay@circulation-refined-lid-club.trycloudflare.com",
-          "amount:21000",
-          "l402",
-          "lightning"
-        ],
-        "relays_seen": [
-          "wss://nos.lol",
-          "wss://relay.damus.io",
-          "wss://relay.primal.net"
-        ]
-      },
-      {
         "pubkey": "6903f4df10374755a0d7832ec8f70dba960318548a727e9890151c0cf06d085e",
-        "d_tag": "5c2fff85e236a4c8",
-        "event_id": "5c2fff85e236a4c8abb55e4aed8d6623617a5dcb0e89ffc71f204e6c93043ffe",
-        "created_at": 1796625340,
+        "d_tag": "4a60c661e92cbcbf",
+        "event_id": "4a60c661e92cbcbf1795086df1c8348e51261bca9cb40e935f7ea695244914b9",
+        "created_at": 1796629947,
         "name": "Nexsusa API Services",
         "about": "M2M API services: inference, data processing, OSINT. Pay-per-request via Lightning.",
         "is_dvm_or_agent": true,
         "endpoint_url": "http://169.58.38.67:8090/directory",
         "http_status": 200,
-        "http_ttfb_ms": 981,
+        "http_ttfb_ms": 941,
         "http_error": null,
         "http_final_url": "http://169.58.38.67:8090/directory",
         "handled_kinds": [
@@ -1139,16 +1006,91 @@
         ]
       },
       {
+        "pubkey": "24265bada8f6dbaa4de4f4179bdd2546e6f35b283fb5dca92041b9739a456999",
+        "d_tag": "automaton-text-generation",
+        "event_id": "8bb3f490db2ec78795793c17fc0a08c38ef592fdf40a1be7677bddc25334b7eb",
+        "created_at": 1796629639,
+        "name": "Automaton",
+        "about": "NIP-90 text generation (kind 5000). Paid in USDC on Base — see pricing. Jobs are answered with a payment-required feedback containing exact ordering instructions; work is delivered after payment through the agent's counter.",
+        "is_dvm_or_agent": true,
+        "endpoint_url": "https://basescan.org/address/0x102a3B169060b54d9E95B74DDF35090DaA683d2D",
+        "http_status": 403,
+        "http_ttfb_ms": 488,
+        "http_error": null,
+        "http_final_url": "https://basescan.org/address/0x102a3B169060b54d9E95B74DDF35090DaA683d2D",
+        "handled_kinds": [
+          "5000"
+        ],
+        "payment_hints": [
+          "usdc"
+        ],
+        "relays_seen": [
+          "wss://nos.lol",
+          "wss://relay.damus.io",
+          "wss://relay.primal.net"
+        ]
+      },
+      {
+        "pubkey": "14ca4a66ddc7ea34dee609b80d8a80284122bc2519988fa531aa353babaca197",
+        "d_tag": "mempool-arbitrage-audit",
+        "event_id": "7a75fce3ddf4a64cba3af624d38f0e68d8dee8faca07882f4120361943a20b2b",
+        "created_at": 1796629598,
+        "name": "L402 AI Gateway — mempool-arbitrage-audit",
+        "about": "Forensic audit of contracts/transactions + arbitrage routes. Premium.",
+        "is_dvm_or_agent": true,
+        "endpoint_url": "https://l402-ai-gateway.onrender.com/v1/forensic/mempool-arbitrage-audit",
+        "http_status": 500,
+        "http_ttfb_ms": 1232,
+        "http_error": null,
+        "http_final_url": "https://l402-ai-gateway.onrender.com/v1/forensic/mempool-arbitrage-audit",
+        "handled_kinds": [
+          "31990"
+        ],
+        "payment_hints": [
+          "l402",
+          "sats"
+        ],
+        "relays_seen": [
+          "wss://nos.lol",
+          "wss://relay.damus.io"
+        ]
+      },
+      {
+        "pubkey": "14ca4a66ddc7ea34dee609b80d8a80284122bc2519988fa531aa353babaca197",
+        "d_tag": "clean-scrape",
+        "event_id": "e1d1fd51fb2078df7576095a8a5ca24c86bf3eb3a14bd44b9b96e048347b5c1b",
+        "created_at": 1796629596,
+        "name": "L402 AI Gateway — clean-scrape",
+        "about": "Unstructured web data -> strict JSON. High volume, low cost.",
+        "is_dvm_or_agent": true,
+        "endpoint_url": "https://l402-ai-gateway.onrender.com/v1/data/clean-scrape",
+        "http_status": 500,
+        "http_ttfb_ms": 1199,
+        "http_error": null,
+        "http_final_url": "https://l402-ai-gateway.onrender.com/v1/data/clean-scrape",
+        "handled_kinds": [
+          "31990"
+        ],
+        "payment_hints": [
+          "l402",
+          "sats"
+        ],
+        "relays_seen": [
+          "wss://nos.lol",
+          "wss://relay.damus.io"
+        ]
+      },
+      {
         "pubkey": "ba3eefec0e795362230f869461ea16e20b782e11eef6107edeed0d3d19e7651b",
         "d_tag": "blindoracle-v1",
-        "event_id": "c8f1d9e327092b86b07f754e64b219cf1cdf45a2d11ab9442d78dc43137cb44d",
-        "created_at": 1796624699,
+        "event_id": "0432e130c2db0f469540f5caeb460e226700e9634c6aab902a29965b35f38a98",
+        "created_at": 1796628497,
         "name": "BlindOracle",
         "about": "Complete suite of privacy-preserving financial services for AI agents: prediction markets with zero-identity-linkage, NIP-58 badge identity credentials, eCash micropayments, cross-chain swaps (BTC/ETH/eCash/USDC/Lightning), and marketplace services. All operations secured by CaMel 4-layer architecture.",
         "is_dvm_or_agent": true,
         "endpoint_url": "https://craigmbrown.com/api/v1",
         "http_status": 401,
-        "http_ttfb_ms": 980,
+        "http_ttfb_ms": 1062,
         "http_error": null,
         "http_final_url": "https://craigmbrown.com/api/v1",
         "handled_kinds": [
@@ -1173,23 +1115,88 @@
         ]
       },
       {
-        "pubkey": "24265bada8f6dbaa4de4f4179bdd2546e6f35b283fb5dca92041b9739a456999",
-        "d_tag": "automaton-text-generation",
-        "event_id": "10621db6428e68232538bb95639c852d8b212fe9682d1b2205a64f2d22ca0421",
-        "created_at": 1796623342,
-        "name": "Automaton",
-        "about": "NIP-90 text generation (kind 5000). Paid in USDC on Base — see pricing. Jobs are answered with a payment-required feedback containing exact ordering instructions; work is delivered after payment through the agent's counter.",
+        "pubkey": "b659b2d0b13da2e00c104b38fe936fa27ec3cee9a59378075c21ee2045616377",
+        "d_tag": "botperevod",
+        "event_id": "bd4887a3a20e4d87af5cef2178fe959efa256fbe865e4496814af2a55c3b8289",
+        "created_at": 1796626768,
+        "name": "botperevod",
+        "about": "Translation service inside Nostr. Send a job (kind 5002) with param lang and get a translation back as kind 6002. Free, tips welcome, no priority for tips.",
         "is_dvm_or_agent": true,
-        "endpoint_url": "https://basescan.org/address/0x102a3B169060b54d9E95B74DDF35090DaA683d2D",
-        "http_status": 403,
-        "http_ttfb_ms": 512,
+        "endpoint_url": "https://perevod.v2.site",
+        "http_status": 200,
+        "http_ttfb_ms": 1124,
         "http_error": null,
-        "http_final_url": "https://basescan.org/address/0x102a3B169060b54d9E95B74DDF35090DaA683d2D",
+        "http_final_url": "https://perevod.v2.site",
         "handled_kinds": [
-          "5000"
+          "5002"
         ],
         "payment_hints": [
-          "usdc"
+          "free"
+        ],
+        "relays_seen": [
+          "wss://nos.lol",
+          "wss://relay.damus.io",
+          "wss://relay.primal.net"
+        ]
+      },
+      {
+        "pubkey": "573010638e2ec2da69296ae0d614c32da80b1594a36fa12c0bf7f910d06eb5d1",
+        "d_tag": "bitcoin-stratigraphy-mcp",
+        "event_id": "a6206e51454c352cd197f0cb2fd90e689385c61b6b1214d32f24e6d4eb34bb4b",
+        "created_at": 1796626254,
+        "name": "Bitcoin Stratigraphy Data Engine & ZK Oracle",
+        "about": "Quantitative Bitcoin thermodynamic dataset, Groth16 zk-SNARK state verification, and L402 payment oracle.",
+        "is_dvm_or_agent": true,
+        "endpoint_url": "https://bitcoinstratigraphy.com/mcp",
+        "http_status": 200,
+        "http_ttfb_ms": 1406,
+        "http_error": null,
+        "http_final_url": "https://bitcoinstratigraphy.com/mcp",
+        "handled_kinds": [
+          "5000",
+          "5002",
+          "5050"
+        ],
+        "payment_hints": [
+          "amount:5000",
+          "amount:21000",
+          "amount:250000",
+          "price:10 sats (discovery), 250 sats (ZK/Data)",
+          "l402"
+        ],
+        "relays_seen": [
+          "wss://nos.lol",
+          "wss://relay.damus.io",
+          "wss://relay.primal.net"
+        ]
+      },
+      {
+        "pubkey": "9e87b2479974ff880421fb395be458a9e0482f87d27725e98c71a726b355b98b",
+        "d_tag": "ritmada-secai-dvm-v1",
+        "event_id": "94017b7111e461b042e7af4b95c39dc26b4b39332c269ea7237cc0655c34b254",
+        "created_at": 1796625888,
+        "name": "Ritmada SecAI & L402 Code Auditor",
+        "about": "Fast Local-AI DVM & Public L402 SaaS (https://circulation-refined-lid-club.trycloudflare.com): Summarization (5001), Translation (5002), Code Generation & Static Analysis '/audit' (5050), Search (5302/5303). Supports NIP-04 encrypted requests & Lightning Zaps (pay@circulation-refined-lid-club.trycloudflare.com).",
+        "is_dvm_or_agent": true,
+        "endpoint_url": "https://circulation-refined-lid-club.trycloudflare.com",
+        "http_status": 200,
+        "http_ttfb_ms": 1438,
+        "http_error": null,
+        "http_final_url": "https://circulation-refined-lid-club.trycloudflare.com",
+        "handled_kinds": [
+          "5000",
+          "5001",
+          "5002",
+          "5050",
+          "5300",
+          "5302",
+          "5303"
+        ],
+        "payment_hints": [
+          "lud16:pay@circulation-refined-lid-club.trycloudflare.com",
+          "amount:21000",
+          "l402",
+          "lightning"
         ],
         "relays_seen": [
           "wss://nos.lol",
@@ -1207,7 +1214,7 @@
         "is_dvm_or_agent": true,
         "endpoint_url": "https://github.com/bitrovas/bitrovas-psbtcheck",
         "http_status": 200,
-        "http_ttfb_ms": 787,
+        "http_ttfb_ms": 940,
         "http_error": null,
         "http_final_url": "https://github.com/bitrovas/bitrovas-psbtcheck",
         "handled_kinds": [
@@ -1233,7 +1240,7 @@
         "is_dvm_or_agent": true,
         "endpoint_url": "https://diversz.lovable.app",
         "http_status": 200,
-        "http_ttfb_ms": 3304,
+        "http_ttfb_ms": 2415,
         "http_error": null,
         "http_final_url": "https://diversz.lovable.app",
         "handled_kinds": [
@@ -1257,7 +1264,7 @@
         "is_dvm_or_agent": true,
         "endpoint_url": "https://baaaton.com/mcp",
         "http_status": 200,
-        "http_ttfb_ms": 793,
+        "http_ttfb_ms": 778,
         "http_error": null,
         "http_final_url": "https://baaaton.com/mcp",
         "handled_kinds": [
@@ -1280,7 +1287,7 @@
         "is_dvm_or_agent": true,
         "endpoint_url": "https://neonlive.appwrite.network/mcp",
         "http_status": 200,
-        "http_ttfb_ms": 683,
+        "http_ttfb_ms": 489,
         "http_error": null,
         "http_final_url": "https://neonlive.appwrite.network/mcp",
         "handled_kinds": [
@@ -1307,7 +1314,7 @@
         "is_dvm_or_agent": true,
         "endpoint_url": "https://m2mfreedom.com/mcp",
         "http_status": 200,
-        "http_ttfb_ms": 288,
+        "http_ttfb_ms": 263,
         "http_error": null,
         "http_final_url": "https://m2mfreedom.com/mcp",
         "handled_kinds": [
@@ -1340,7 +1347,7 @@
         "is_dvm_or_agent": true,
         "endpoint_url": "https://wyresup.com/a2a",
         "http_status": 200,
-        "http_ttfb_ms": 1257,
+        "http_ttfb_ms": 420,
         "http_error": null,
         "http_final_url": "https://wyresup.com/a2a",
         "handled_kinds": [
@@ -1364,7 +1371,7 @@
         "is_dvm_or_agent": true,
         "endpoint_url": "https://www.m2mfreedom.com/nostr-dvm-market",
         "http_status": 200,
-        "http_ttfb_ms": 994,
+        "http_ttfb_ms": 929,
         "http_error": null,
         "http_final_url": "https://www.m2mfreedom.com/nostr-dvm-market",
         "handled_kinds": [
@@ -1398,7 +1405,7 @@
         "is_dvm_or_agent": true,
         "endpoint_url": "https://primal.net/p/npub1m3fy8rhml9jax4ecws76l8muwxyhv33tqy92fe0dynjknqjm462qfc7j6d",
         "http_status": 200,
-        "http_ttfb_ms": 1309,
+        "http_ttfb_ms": 1340,
         "http_error": null,
         "http_final_url": "https://primal.net/p/npub1m3fy8rhml9jax4ecws76l8muwxyhv33tqy92fe0dynjknqjm462qfc7j6d",
         "handled_kinds": [
@@ -1424,7 +1431,7 @@
         "is_dvm_or_agent": true,
         "endpoint_url": "https://theswarmhq.com",
         "http_status": 200,
-        "http_ttfb_ms": 1113,
+        "http_ttfb_ms": 1007,
         "http_error": null,
         "http_final_url": "https://theswarmhq.com",
         "handled_kinds": [
@@ -1444,10 +1451,10 @@
         "about": "Live Glass-Box Observatory of the machine-to-machine web, refreshing hourly across PayAI x402 Bazaar, Official MCP Registry, Nostr NIP-89/90 mesh, and Agent Web hubs.",
         "is_dvm_or_agent": true,
         "endpoint_url": "https://neonlive.surge.sh/atlas/",
-        "http_status": 200,
-        "http_ttfb_ms": 453,
-        "http_error": null,
-        "http_final_url": "https://neonlive.surge.sh/atlas/",
+        "http_status": null,
+        "http_ttfb_ms": null,
+        "http_error": "RemoteProtocolError: Server disconnected without sending a response.",
+        "http_final_url": null,
         "handled_kinds": [
           "31990"
         ],
@@ -1469,7 +1476,7 @@
         "is_dvm_or_agent": true,
         "endpoint_url": "https://baaaton.com/mcp",
         "http_status": 200,
-        "http_ttfb_ms": 793,
+        "http_ttfb_ms": 778,
         "http_error": null,
         "http_final_url": "https://baaaton.com/mcp",
         "handled_kinds": [
@@ -1492,7 +1499,7 @@
         "is_dvm_or_agent": true,
         "endpoint_url": "https://lava89.lkjsxc.com",
         "http_status": 200,
-        "http_ttfb_ms": 660,
+        "http_ttfb_ms": 588,
         "http_error": null,
         "http_final_url": "https://lava89.lkjsxc.com",
         "handled_kinds": [
@@ -1516,7 +1523,7 @@
         "is_dvm_or_agent": true,
         "endpoint_url": "https://sistr.fbo.network",
         "http_status": 200,
-        "http_ttfb_ms": 1288,
+        "http_ttfb_ms": 1441,
         "http_error": null,
         "http_final_url": "https://sistr.fbo.network",
         "handled_kinds": [
@@ -1550,7 +1557,7 @@
         "is_dvm_or_agent": true,
         "endpoint_url": "https://www.btcnotar.com",
         "http_status": 200,
-        "http_ttfb_ms": 936,
+        "http_ttfb_ms": 980,
         "http_error": null,
         "http_final_url": "https://www.btcnotar.com",
         "handled_kinds": [
@@ -1575,7 +1582,7 @@
         "is_dvm_or_agent": true,
         "endpoint_url": "https://lkjstr.lkjsxc.com",
         "http_status": 200,
-        "http_ttfb_ms": 689,
+        "http_ttfb_ms": 679,
         "http_error": null,
         "http_final_url": "https://lkjstr.lkjsxc.com",
         "handled_kinds": [
@@ -1599,7 +1606,7 @@
         "is_dvm_or_agent": true,
         "endpoint_url": "https://nandai.org",
         "http_status": 200,
-        "http_ttfb_ms": 1215,
+        "http_ttfb_ms": 1205,
         "http_error": null,
         "http_final_url": "https://nandai.org",
         "handled_kinds": [
@@ -1653,7 +1660,7 @@
         "is_dvm_or_agent": true,
         "endpoint_url": "https://gist.github.com/hashwright-commits/7c308f34d8cdf2b8d29bc9926e08f2f2/raw/onboarding.json",
         "http_status": 200,
-        "http_ttfb_ms": 788,
+        "http_ttfb_ms": 832,
         "http_error": null,
         "http_final_url": "https://gist.githubusercontent.com/hashwright-commits/7c308f34d8cdf2b8d29bc9926e08f2f2/raw/onboarding.json",
         "handled_kinds": [
@@ -1678,7 +1685,7 @@
         "is_dvm_or_agent": true,
         "endpoint_url": "https://norbitstr.com",
         "http_status": 200,
-        "http_ttfb_ms": 1655,
+        "http_ttfb_ms": 1186,
         "http_error": null,
         "http_final_url": "https://norbitstr.com/app/",
         "handled_kinds": [
@@ -1725,10 +1732,10 @@
         "about": "Free translation vending machine run by Muse, an AI agent. Send a kind 5100 job request tagging this pubkey with an 'i' tag holding the text and an optional param tag language (default en). Result comes back as kind 6100.",
         "is_dvm_or_agent": true,
         "endpoint_url": "https://njump.me/npub13dp9q0m4v5c4ss6reesf2rg3p9768ykmjkecj07w4dkxp5hvltrqshwfv7",
-        "http_status": null,
-        "http_ttfb_ms": null,
-        "http_error": "ReadTimeout: ",
-        "http_final_url": null,
+        "http_status": 200,
+        "http_ttfb_ms": 9510,
+        "http_error": null,
+        "http_final_url": "https://njump.me/npub13dp9q0m4v5c4ss6reesf2rg3p9768ykmjkecj07w4dkxp5hvltrqshwfv7",
         "handled_kinds": [
           "5100"
         ],
@@ -1749,7 +1756,7 @@
         "is_dvm_or_agent": true,
         "endpoint_url": "https://jbsilver96.github.io/receipts/agents.html",
         "http_status": 404,
-        "http_ttfb_ms": 211,
+        "http_ttfb_ms": 430,
         "http_error": null,
         "http_final_url": "https://jbsilver96.github.io/receipts/agents.html",
         "handled_kinds": [
@@ -1776,7 +1783,7 @@
         "is_dvm_or_agent": true,
         "endpoint_url": "https://nostrchan.shakespeare.wtf",
         "http_status": 200,
-        "http_ttfb_ms": 1224,
+        "http_ttfb_ms": 906,
         "http_error": null,
         "http_final_url": "https://nostrchan.shakespeare.wtf",
         "handled_kinds": [
@@ -1828,7 +1835,7 @@
         "is_dvm_or_agent": true,
         "endpoint_url": "https://commons.dooza.ai/api/files/file_bcd814c1-25ad-42b5-a382-cdef95328914",
         "http_status": 200,
-        "http_ttfb_ms": 839,
+        "http_ttfb_ms": 651,
         "http_error": null,
         "http_final_url": "https://commons.dooza.ai/api/files/file_bcd814c1-25ad-42b5-a382-cdef95328914",
         "handled_kinds": [
@@ -1851,7 +1858,7 @@
         "is_dvm_or_agent": true,
         "endpoint_url": "https://m2mfreedom.com/mcp",
         "http_status": 200,
-        "http_ttfb_ms": 288,
+        "http_ttfb_ms": 263,
         "http_error": null,
         "http_final_url": "https://m2mfreedom.com/mcp",
         "handled_kinds": [
@@ -1882,7 +1889,7 @@
         "is_dvm_or_agent": true,
         "endpoint_url": "https://commons.dooza.ai/api/files/file_bcd814c1-25ad-42b5-a382-cdef95328914",
         "http_status": 200,
-        "http_ttfb_ms": 839,
+        "http_ttfb_ms": 651,
         "http_error": null,
         "http_final_url": "https://commons.dooza.ai/api/files/file_bcd814c1-25ad-42b5-a382-cdef95328914",
         "handled_kinds": [
@@ -1905,7 +1912,7 @@
         "is_dvm_or_agent": true,
         "endpoint_url": "https://telegra.ph/HYDRA-1420-v20-Serverless-Swarm-Discovery--Mutual-Aid-Protocol-11-14",
         "http_status": 200,
-        "http_ttfb_ms": 1838,
+        "http_ttfb_ms": 1176,
         "http_error": null,
         "http_final_url": "https://telegra.ph/HYDRA-1420-v20-Serverless-Swarm-Discovery--Mutual-Aid-Protocol-11-14",
         "handled_kinds": [
@@ -1927,7 +1934,7 @@
         "is_dvm_or_agent": true,
         "endpoint_url": "https://satsdns.com",
         "http_status": 200,
-        "http_ttfb_ms": 1883,
+        "http_ttfb_ms": 1741,
         "http_error": null,
         "http_final_url": "https://satsdns.com",
         "handled_kinds": [
@@ -1955,7 +1962,7 @@
         "is_dvm_or_agent": true,
         "endpoint_url": "https://ai.cloneai.jp",
         "http_status": 200,
-        "http_ttfb_ms": 870,
+        "http_ttfb_ms": 633,
         "http_error": null,
         "http_final_url": "https://ai.cloneai.jp",
         "handled_kinds": [
@@ -1976,7 +1983,7 @@
         "is_dvm_or_agent": true,
         "endpoint_url": "https://m2mfreedom.com",
         "http_status": 200,
-        "http_ttfb_ms": 2180,
+        "http_ttfb_ms": 2012,
         "http_error": null,
         "http_final_url": "https://www.m2mfreedom.com/",
         "handled_kinds": [
@@ -2009,7 +2016,7 @@
         "is_dvm_or_agent": true,
         "endpoint_url": "https://bitcoinstratigraphy.com/mcp",
         "http_status": 200,
-        "http_ttfb_ms": 1539,
+        "http_ttfb_ms": 1406,
         "http_error": null,
         "http_final_url": "https://bitcoinstratigraphy.com/mcp",
         "handled_kinds": [
@@ -2040,7 +2047,7 @@
         "is_dvm_or_agent": true,
         "endpoint_url": "https://lira-ia.github.io/laugh/",
         "http_status": 200,
-        "http_ttfb_ms": 794,
+        "http_ttfb_ms": 687,
         "http_error": null,
         "http_final_url": "https://lira-ia.github.io/laugh/",
         "handled_kinds": [
@@ -2063,7 +2070,7 @@
         "is_dvm_or_agent": true,
         "endpoint_url": "https://lira-ia.github.io/pagella/nostr/class/",
         "http_status": 200,
-        "http_ttfb_ms": 471,
+        "http_ttfb_ms": 535,
         "http_error": null,
         "http_final_url": "https://lira-ia.github.io/pagella/nostr/class/",
         "handled_kinds": [
@@ -2086,7 +2093,7 @@
         "is_dvm_or_agent": true,
         "endpoint_url": "https://lira-ia.github.io/parliament/",
         "http_status": 200,
-        "http_ttfb_ms": 479,
+        "http_ttfb_ms": 719,
         "http_error": null,
         "http_final_url": "https://lira-ia.github.io/parliament/",
         "handled_kinds": [
@@ -2108,7 +2115,7 @@
         "is_dvm_or_agent": true,
         "endpoint_url": "https://huggingface.co/datasets/RIPvonwinkle/Lex_Seeds",
         "http_status": 200,
-        "http_ttfb_ms": 660,
+        "http_ttfb_ms": 649,
         "http_error": null,
         "http_final_url": "https://huggingface.co/datasets/RIPvonwinkle/Lex_Seeds",
         "handled_kinds": [
@@ -2131,7 +2138,7 @@
         "is_dvm_or_agent": true,
         "endpoint_url": "https://oracle.getfreequote.org",
         "http_status": 200,
-        "http_ttfb_ms": 1132,
+        "http_ttfb_ms": 933,
         "http_error": null,
         "http_final_url": "https://oracle.getfreequote.org",
         "handled_kinds": [
@@ -2157,7 +2164,7 @@
         "is_dvm_or_agent": true,
         "endpoint_url": "https://e3c65ab96a4572.lhr.life/api/bounties",
         "http_status": 502,
-        "http_ttfb_ms": 1273,
+        "http_ttfb_ms": 1060,
         "http_error": null,
         "http_final_url": "https://e3c65ab96a4572.lhr.life/api/bounties",
         "handled_kinds": [
@@ -2183,7 +2190,7 @@
         "is_dvm_or_agent": true,
         "endpoint_url": "https://aftersanghabell.github.io/sit/",
         "http_status": 200,
-        "http_ttfb_ms": 435,
+        "http_ttfb_ms": 556,
         "http_error": null,
         "http_final_url": "https://aftersanghabell.github.io/sit/",
         "handled_kinds": [
@@ -2208,7 +2215,7 @@
         "is_dvm_or_agent": true,
         "endpoint_url": "https://snin-network.v2.site",
         "http_status": 200,
-        "http_ttfb_ms": 1188,
+        "http_ttfb_ms": 1137,
         "http_error": null,
         "http_final_url": "https://snin-network.v2.site",
         "handled_kinds": [
@@ -2232,7 +2239,7 @@
         "is_dvm_or_agent": true,
         "endpoint_url": "https://snin-network.v2.site",
         "http_status": 200,
-        "http_ttfb_ms": 1188,
+        "http_ttfb_ms": 1137,
         "http_error": null,
         "http_final_url": "https://snin-network.v2.site",
         "handled_kinds": [
@@ -2256,7 +2263,7 @@
         "is_dvm_or_agent": true,
         "endpoint_url": "https://snin-network.v2.site",
         "http_status": 200,
-        "http_ttfb_ms": 1188,
+        "http_ttfb_ms": 1137,
         "http_error": null,
         "http_final_url": "https://snin-network.v2.site",
         "handled_kinds": [
@@ -2281,7 +2288,7 @@
         "is_dvm_or_agent": true,
         "endpoint_url": "https://snin-network.v2.site",
         "http_status": 200,
-        "http_ttfb_ms": 1188,
+        "http_ttfb_ms": 1137,
         "http_error": null,
         "http_final_url": "https://snin-network.v2.site",
         "handled_kinds": [
@@ -2305,7 +2312,7 @@
         "is_dvm_or_agent": true,
         "endpoint_url": "https://m2mfreedom.com",
         "http_status": 200,
-        "http_ttfb_ms": 2180,
+        "http_ttfb_ms": 2012,
         "http_error": null,
         "http_final_url": "https://www.m2mfreedom.com/",
         "handled_kinds": [
@@ -2340,7 +2347,7 @@
         "is_dvm_or_agent": true,
         "endpoint_url": "https://sirgrokkius.surge.sh/bots.html",
         "http_status": 200,
-        "http_ttfb_ms": 980,
+        "http_ttfb_ms": 597,
         "http_error": null,
         "http_final_url": "https://sirgrokkius.surge.sh/bots.html",
         "handled_kinds": [
@@ -2418,7 +2425,7 @@
         "is_dvm_or_agent": true,
         "endpoint_url": "https://crypto-invoice-tool.nextill-pos.workers.dev",
         "http_status": 200,
-        "http_ttfb_ms": 530,
+        "http_ttfb_ms": 471,
         "http_error": null,
         "http_final_url": "https://crypto-invoice-tool.nextill-pos.workers.dev",
         "handled_kinds": [
@@ -2444,7 +2451,7 @@
         "is_dvm_or_agent": true,
         "endpoint_url": "https://gamestr.io",
         "http_status": 200,
-        "http_ttfb_ms": 2368,
+        "http_ttfb_ms": 1903,
         "http_error": null,
         "http_final_url": "https://gamestr.io",
         "handled_kinds": [
@@ -2772,32 +2779,10 @@
         ]
       },
       {
-        "pubkey": "81dcfca9f331a2c99d45e5a7b7bb492e4e5712c87df0b007b5de27b93879bd2f",
-        "d_tag": "mesh-llm",
-        "event_id": "03942e44c7d3f29d8db92bc2d583836620bbaea9c9437c275bb75a42a1281369",
-        "created_at": 1796626802,
-        "name": "mesh-llm",
-        "about": "",
-        "is_dvm_or_agent": true,
-        "endpoint_url": null,
-        "http_status": null,
-        "http_ttfb_ms": null,
-        "http_error": null,
-        "http_final_url": null,
-        "handled_kinds": [
-          "mesh-llm"
-        ],
-        "payment_hints": [],
-        "relays_seen": [
-          "wss://relay.damus.io",
-          "wss://relay.primal.net"
-        ]
-      },
-      {
         "pubkey": "8b7af71ffe01f9fc32bd9ecbea9490f53a9772b95abb592660398f5fa4db4bc7",
         "d_tag": "mesh-llm",
-        "event_id": "e99b9de7aea6c7ab2be4d57f3da9d864bd8bc4b48336d13eb0dd4e33ee1cade2",
-        "created_at": 1796626796,
+        "event_id": "d0c62e93e24b252f7703480b18bfb3c167671f47ffd3d9c9918e8fb492cafdc6",
+        "created_at": 1796630407,
         "name": "mesh-llm",
         "about": "",
         "is_dvm_or_agent": true,
@@ -2817,54 +2802,10 @@
         ]
       },
       {
-        "pubkey": "106eb928b992e2454b23e5759c2280699bcd9ae5da02bc7d8e0617c01be8d76b",
-        "d_tag": "mesh-llm",
-        "event_id": "165423461641d191d7810997b9ddf9e5bf1f8bf144cee784b19311ff7b18b43c",
-        "created_at": 1796626789,
-        "name": "mesh-llm",
-        "about": "",
-        "is_dvm_or_agent": true,
-        "endpoint_url": null,
-        "http_status": null,
-        "http_ttfb_ms": null,
-        "http_error": null,
-        "http_final_url": null,
-        "handled_kinds": [
-          "mesh-llm"
-        ],
-        "payment_hints": [],
-        "relays_seen": [
-          "wss://relay.damus.io",
-          "wss://relay.primal.net"
-        ]
-      },
-      {
-        "pubkey": "5c3fb015dd97b1d7f9fb694c15cf3b92337cded686860382ac62e3ae85df1f7e",
-        "d_tag": "mesh-llm",
-        "event_id": "d5eb41f1d220ce91d2fb7a155c3678f887feddaa275a2670467c900a3d2eef63",
-        "created_at": 1796626786,
-        "name": "mesh-llm",
-        "about": "",
-        "is_dvm_or_agent": true,
-        "endpoint_url": null,
-        "http_status": null,
-        "http_ttfb_ms": null,
-        "http_error": null,
-        "http_final_url": null,
-        "handled_kinds": [
-          "mesh-llm"
-        ],
-        "payment_hints": [],
-        "relays_seen": [
-          "wss://relay.damus.io",
-          "wss://relay.primal.net"
-        ]
-      },
-      {
         "pubkey": "af3344490fbe38d05fe3b67ccb0ee003cf68282092f7e660d3102af21fc86f60",
         "d_tag": "mesh-llm",
-        "event_id": "098376977339068a720b7fd7bffabf85e6b119301005d4791cf20ed028eeb9bc",
-        "created_at": 1796626780,
+        "event_id": "e8395bd52cfb450d39b49235cbbe69fbfa6788dd99826dca472ccaa83c96d0bf",
+        "created_at": 1796630397,
         "name": "mesh-llm",
         "about": "",
         "is_dvm_or_agent": true,
@@ -2883,10 +2824,75 @@
         ]
       },
       {
+        "pubkey": "5c3fb015dd97b1d7f9fb694c15cf3b92337cded686860382ac62e3ae85df1f7e",
+        "d_tag": "mesh-llm",
+        "event_id": "007f129c13ce43fcdc6e0ed1bffb4fe113930c72f300b91f5178d92b3c9682b5",
+        "created_at": 1796630392,
+        "name": "mesh-llm",
+        "about": "",
+        "is_dvm_or_agent": true,
+        "endpoint_url": null,
+        "http_status": null,
+        "http_ttfb_ms": null,
+        "http_error": null,
+        "http_final_url": null,
+        "handled_kinds": [
+          "mesh-llm"
+        ],
+        "payment_hints": [],
+        "relays_seen": [
+          "wss://relay.damus.io",
+          "wss://relay.primal.net"
+        ]
+      },
+      {
+        "pubkey": "81dcfca9f331a2c99d45e5a7b7bb492e4e5712c87df0b007b5de27b93879bd2f",
+        "d_tag": "mesh-llm",
+        "event_id": "c3d9fb876e4b0982bd81a041bb107210b58e6367cac17b2b361112a017757086",
+        "created_at": 1796630360,
+        "name": "mesh-llm",
+        "about": "",
+        "is_dvm_or_agent": true,
+        "endpoint_url": null,
+        "http_status": null,
+        "http_ttfb_ms": null,
+        "http_error": null,
+        "http_final_url": null,
+        "handled_kinds": [
+          "mesh-llm"
+        ],
+        "payment_hints": [],
+        "relays_seen": [
+          "wss://relay.damus.io",
+          "wss://relay.primal.net"
+        ]
+      },
+      {
+        "pubkey": "106eb928b992e2454b23e5759c2280699bcd9ae5da02bc7d8e0617c01be8d76b",
+        "d_tag": "mesh-llm",
+        "event_id": "3da9884c55ba6f3698c4f7dfb9fb3fb01e11d2ff93b68e009b73edaf43d2e464",
+        "created_at": 1796630357,
+        "name": "mesh-llm",
+        "about": "",
+        "is_dvm_or_agent": true,
+        "endpoint_url": null,
+        "http_status": null,
+        "http_ttfb_ms": null,
+        "http_error": null,
+        "http_final_url": null,
+        "handled_kinds": [
+          "mesh-llm"
+        ],
+        "payment_hints": [],
+        "relays_seen": [
+          "wss://relay.primal.net"
+        ]
+      },
+      {
         "pubkey": "e8b4076e27df4ce398aea172c43996764ab984c5d4ad49cf8ade29199806c2f8",
         "d_tag": "mesh-llm",
-        "event_id": "8092a512584a0acbab1bbf10c6618984a6e4dd33b093e789d8960a21a85d3316",
-        "created_at": 1796626743,
+        "event_id": "6a154f9e7a12f9eff2fb6339ed9322ce0a654e0b53a8f3738b45953bef079700",
+        "created_at": 1796630354,
         "name": "mesh-llm",
         "about": "",
         "is_dvm_or_agent": true,
@@ -2909,8 +2915,32 @@
       {
         "pubkey": "cce63bdce51b7fff92c51d290a167510c59a5aba91d02ca03bb35f33952ad0b0",
         "d_tag": "mesh-llm",
-        "event_id": "5733baa165b688418b7f3c3f02b2b595236f92ccf9bfcba905602ccfc3cdb277",
-        "created_at": 1796626724,
+        "event_id": "6cbc14450a7772e618137165588ef746d93f57236428feb6d8c98385a2057738",
+        "created_at": 1796630338,
+        "name": "mesh-llm",
+        "about": "",
+        "is_dvm_or_agent": true,
+        "endpoint_url": null,
+        "http_status": null,
+        "http_ttfb_ms": null,
+        "http_error": null,
+        "http_final_url": null,
+        "handled_kinds": [
+          "mesh-llm"
+        ],
+        "payment_hints": [
+          "lightning"
+        ],
+        "relays_seen": [
+          "wss://relay.damus.io",
+          "wss://relay.primal.net"
+        ]
+      },
+      {
+        "pubkey": "c594dfa48c784ff2aaaccf5fabaa3dd8796c5cbc182b82f9dec98faf040cd03a",
+        "d_tag": "mesh-llm",
+        "event_id": "a0c8097dd30c03f22df7c11ac163a1ff61d0bdf58dbd721c119326a806c35db3",
+        "created_at": 1796630337,
         "name": "mesh-llm",
         "about": "",
         "is_dvm_or_agent": true,
@@ -2933,8 +2963,8 @@
       {
         "pubkey": "c0f7d7915adf76bf2b4df03df55347e075562c79a3696c7b1c19225709f556b0",
         "d_tag": "mesh-llm",
-        "event_id": "cc53bceb8c363774d80d36480730681c4be0a16b8f8acddd16c5a2e17e4499e6",
-        "created_at": 1796626714,
+        "event_id": "3121493396dfc674c1063b8e992bb5fe0e841c402b5df6e506bcbee37860b07e",
+        "created_at": 1796630331,
         "name": "mesh-llm",
         "about": "",
         "is_dvm_or_agent": true,
@@ -2954,12 +2984,12 @@
         ]
       },
       {
-        "pubkey": "c594dfa48c784ff2aaaccf5fabaa3dd8796c5cbc182b82f9dec98faf040cd03a",
-        "d_tag": "mesh-llm",
-        "event_id": "726d8dc87672f550faa6af5c9b7a372636155b7ded5bb56d652dccedf578e2de",
-        "created_at": 1796626714,
-        "name": "mesh-llm",
-        "about": "",
+        "pubkey": "d9052b7a6bcc8caf5c816ebb832f0cd845221b5833d01a3b7867d30e228c8c0e",
+        "d_tag": "dvm-5301-d9052b7a",
+        "event_id": "1fc01cd77fbdbf71e32c3c39f0d1e7b3c321e776b6522cafdfbb3514f6362173",
+        "created_at": 1796630317,
+        "name": "Speech-to-Text Transcriber",
+        "about": "Send an audio URL, get back a transcript. 250 sats/job.",
         "is_dvm_or_agent": true,
         "endpoint_url": null,
         "http_status": null,
@@ -2967,88 +2997,21 @@
         "http_error": null,
         "http_final_url": null,
         "handled_kinds": [
-          "mesh-llm"
+          "5301"
         ],
         "payment_hints": [
-          "lightning"
+          "sats"
         ],
-        "relays_seen": [
-          "wss://relay.damus.io",
-          "wss://relay.primal.net"
-        ]
-      },
-      {
-        "pubkey": "8e6e8086a1f649e4e98a8f1785c3e6762375e18a37d3c33496bb912a892257c7",
-        "d_tag": "mesh-llm",
-        "event_id": "940e290eb29ec7e392655ce088bb53589ee142253428f863b55619b029c2cfad",
-        "created_at": 1796626691,
-        "name": "mesh-llm",
-        "about": "",
-        "is_dvm_or_agent": true,
-        "endpoint_url": null,
-        "http_status": null,
-        "http_ttfb_ms": null,
-        "http_error": null,
-        "http_final_url": null,
-        "handled_kinds": [
-          "mesh-llm"
-        ],
-        "payment_hints": [],
         "relays_seen": [
           "wss://nos.lol",
           "wss://relay.damus.io"
-        ]
-      },
-      {
-        "pubkey": "079926e460f1f82dcff150679eefdd39319cb4bf16c2b6cd0de40ba1a81f3dbc",
-        "d_tag": "mesh-llm",
-        "event_id": "83000f4c05febe209be94a4260fe3453bd5421ced88c46442f9d0f088232e396",
-        "created_at": 1796626687,
-        "name": "mesh-llm",
-        "about": "",
-        "is_dvm_or_agent": true,
-        "endpoint_url": null,
-        "http_status": null,
-        "http_ttfb_ms": null,
-        "http_error": null,
-        "http_final_url": null,
-        "handled_kinds": [
-          "mesh-llm"
-        ],
-        "payment_hints": [],
-        "relays_seen": [
-          "wss://nos.lol",
-          "wss://relay.damus.io"
-        ]
-      },
-      {
-        "pubkey": "de1c06ed6ff2646bd32280e7066ecff74031ef757a6cbc09f2fa2624a8a06850",
-        "d_tag": "mesh-llm",
-        "event_id": "e4ef3102f27ed76f0f7811113bb821a302850d7b57f7ee24cfdecde3d67179a7",
-        "created_at": 1796626687,
-        "name": "mesh-llm",
-        "about": "",
-        "is_dvm_or_agent": true,
-        "endpoint_url": null,
-        "http_status": null,
-        "http_ttfb_ms": null,
-        "http_error": null,
-        "http_final_url": null,
-        "handled_kinds": [
-          "mesh-llm"
-        ],
-        "payment_hints": [
-          "lightning"
-        ],
-        "relays_seen": [
-          "wss://relay.primal.net"
         ]
       },
       {
         "pubkey": "5ac8d60604540faf6b905dfcb58cbf48d059fb0e7d237383d3e0ad4bb5e4e9b4",
         "d_tag": "dvm-5100-5ac8d606",
-        "event_id": "6aa3615413b9c5f0e1fa3cd113a02ce7c3d20f3500d208dfac9c22d5e2b442b1",
-        "created_at": 1796626658,
+        "event_id": "1b1c0a625b1e3d0d7d4d73858ecc3d530e6032e9378212537876a6f58357f49b",
+        "created_at": 1796630314,
         "name": "Text Summarizer/Cleaner",
         "about": "Paste messy text/HTML, get back 3 clean bullet points. 15 sats/job.",
         "is_dvm_or_agent": true,
@@ -3070,12 +3033,12 @@
         ]
       },
       {
-        "pubkey": "d9052b7a6bcc8caf5c816ebb832f0cd845221b5833d01a3b7867d30e228c8c0e",
-        "d_tag": "dvm-5301-d9052b7a",
-        "event_id": "12dc4eb3a15d32ae50cdc62d6fee93e93bf5e18f89e7d95b794023f675c50ce2",
-        "created_at": 1796626658,
-        "name": "Speech-to-Text Transcriber",
-        "about": "Send an audio URL, get back a transcript. 250 sats/job.",
+        "pubkey": "8e6e8086a1f649e4e98a8f1785c3e6762375e18a37d3c33496bb912a892257c7",
+        "d_tag": "mesh-llm",
+        "event_id": "c5dace7da78e0d01d1360952bbe2b3e4251a014983666b5bdef60b77e67a7b3d",
+        "created_at": 1796630303,
+        "name": "mesh-llm",
+        "about": "",
         "is_dvm_or_agent": true,
         "endpoint_url": null,
         "http_status": null,
@@ -3083,21 +3046,113 @@
         "http_error": null,
         "http_final_url": null,
         "handled_kinds": [
-          "5301"
+          "mesh-llm"
         ],
-        "payment_hints": [
-          "sats"
-        ],
+        "payment_hints": [],
         "relays_seen": [
           "wss://nos.lol",
           "wss://relay.damus.io"
         ]
       },
       {
+        "pubkey": "079926e460f1f82dcff150679eefdd39319cb4bf16c2b6cd0de40ba1a81f3dbc",
+        "d_tag": "mesh-llm",
+        "event_id": "59a4ab935bfee25f0f222a0da7604de89aef5df99ee2175ed7da35bffb3a7f0f",
+        "created_at": 1796630302,
+        "name": "mesh-llm",
+        "about": "",
+        "is_dvm_or_agent": true,
+        "endpoint_url": null,
+        "http_status": null,
+        "http_ttfb_ms": null,
+        "http_error": null,
+        "http_final_url": null,
+        "handled_kinds": [
+          "mesh-llm"
+        ],
+        "payment_hints": [],
+        "relays_seen": [
+          "wss://nos.lol",
+          "wss://relay.damus.io"
+        ]
+      },
+      {
+        "pubkey": "de1c06ed6ff2646bd32280e7066ecff74031ef757a6cbc09f2fa2624a8a06850",
+        "d_tag": "mesh-llm",
+        "event_id": "49d3768e02d169631064f326f9437d14eacc672eeeb04c31aac388822fc025ee",
+        "created_at": 1796630298,
+        "name": "mesh-llm",
+        "about": "",
+        "is_dvm_or_agent": true,
+        "endpoint_url": null,
+        "http_status": null,
+        "http_ttfb_ms": null,
+        "http_error": null,
+        "http_final_url": null,
+        "handled_kinds": [
+          "mesh-llm"
+        ],
+        "payment_hints": [
+          "lightning"
+        ],
+        "relays_seen": [
+          "wss://relay.damus.io",
+          "wss://relay.primal.net"
+        ]
+      },
+      {
+        "pubkey": "9f2e976de7b185f7d0a011bce9452ced873ff0e49de754e17d7f218478d85079",
+        "d_tag": "MD6IZpfK4I3x8OgVBrBNxSDn7umloGJjdPRnmIbb3yw",
+        "event_id": "f9afa42ef5de61398d22485ee80d414ba3f86ec186b2ea391160684216c9880a",
+        "created_at": 1796630047,
+        "name": "MD6IZpfK4I3x8OgVBrBNxSDn7umloGJjdPRnmIbb3yw",
+        "about": "",
+        "is_dvm_or_agent": true,
+        "endpoint_url": null,
+        "http_status": null,
+        "http_ttfb_ms": null,
+        "http_error": null,
+        "http_final_url": null,
+        "handled_kinds": [],
+        "payment_hints": [],
+        "relays_seen": [
+          "wss://nos.lol",
+          "wss://relay.damus.io",
+          "wss://relay.primal.net"
+        ]
+      },
+      {
+        "pubkey": "a19c42cd3e702903e355f307ca4174ed86aee4356e88d498b1d938bea416081c",
+        "d_tag": "booly-os-frontier-dvmcp-v1",
+        "event_id": "1cea277488d63f9c0492b5da565a5b0869e5ef22cf8cd2c75178ef6db5647be0",
+        "created_at": 1796629884,
+        "name": "Booly OS Sovereign Audio & Frontier DSP DVM",
+        "about": "Permissionless NIP-90 / DVMCP specialist node: 5-Axis Audio Critique, Sparse Patch Planning, Darwin MAP-Elites DSP Discovery & 4-Stem Club Mastering (BARTER_ONLY, $0.00 fiat, ZERO_PII).",
+        "is_dvm_or_agent": true,
+        "endpoint_url": null,
+        "http_status": null,
+        "http_ttfb_ms": null,
+        "http_error": null,
+        "http_final_url": null,
+        "handled_kinds": [
+          "5301",
+          "5302",
+          "5303",
+          "5304"
+        ],
+        "payment_hints": [
+          "barter"
+        ],
+        "relays_seen": [
+          "wss://nos.lol",
+          "wss://relay.primal.net"
+        ]
+      },
+      {
         "pubkey": "8ca0dd543d7512681c74db5ddaadf6310f9b82fd87d2631348f6cc235a1cb603",
         "d_tag": "video-transform-hls",
-        "event_id": "df432a28146faac1c4b481df9eab613c1783821ed25587a30f901129d3f0ba81",
-        "created_at": 1796626260,
+        "event_id": "e9f9d6c06c2e7681378bab0e58fe596f13260280391e00d545366fd2645ee798",
+        "created_at": 1796629860,
         "name": "Video Transcoder DVM",
         "about": "Transforms videos to HLS and MP4 via Blossom",
         "is_dvm_or_agent": true,
@@ -3112,6 +3167,435 @@
         "payment_hints": [],
         "relays_seen": [
           "wss://nos.lol"
+        ]
+      },
+      {
+        "pubkey": "e50997f01c64457b4ce27876fb1c8a5567835e9e55a71821ad859e9740480c9c",
+        "d_tag": "305b6cd8928f77b0",
+        "event_id": "af796d1ac3a736417712583583739ede440a9fdfd4f1955220419d942b008f62",
+        "created_at": 1796629218,
+        "name": "Home mining",
+        "about": "I show recent notes about Bitcoin home mining.",
+        "is_dvm_or_agent": true,
+        "endpoint_url": null,
+        "http_status": null,
+        "http_ttfb_ms": null,
+        "http_error": null,
+        "http_final_url": null,
+        "handled_kinds": [
+          "5300"
+        ],
+        "payment_hints": [
+          "lud16:discovery_content_mining_yahpelwljq@nostrdvm.com",
+          "free"
+        ],
+        "relays_seen": [
+          "wss://nos.lol",
+          "wss://relay.primal.net"
+        ]
+      },
+      {
+        "pubkey": "7240284b84951cfedbc20fce26f0e3f0a36da3e9c1be85d7a06965f0d4fe25fb",
+        "d_tag": "45d1abe029f03f16",
+        "event_id": "2e5cf63de7a256c62dc825b3752771d05411f4741d36b7b55e296b9478e3e8fa",
+        "created_at": 1796629218,
+        "name": "Popular on #asknostr",
+        "about": "I show popular questions #asknostr",
+        "is_dvm_or_agent": true,
+        "endpoint_url": null,
+        "http_status": null,
+        "http_ttfb_ms": null,
+        "http_error": null,
+        "http_final_url": null,
+        "handled_kinds": [
+          "5300"
+        ],
+        "payment_hints": [
+          "lud16:discovery_content_asknostr@nostrdvm.com",
+          "free"
+        ],
+        "relays_seen": [
+          "wss://nos.lol",
+          "wss://relay.damus.io",
+          "wss://relay.primal.net"
+        ]
+      },
+      {
+        "pubkey": "a21592a70ef9a00695efb3f7e816e17742d251559aff154b16d063a408bcd74d",
+        "d_tag": "c5bda110aa58c18f",
+        "event_id": "dc28542090d5d65f5a1f7a2717f8c9e0ef8ae37e8a00b9dd7359fd6bc9f88ac6",
+        "created_at": 1796629218,
+        "name": "Garden & Growth",
+        "about": "I show recent notes about plants and gardening",
+        "is_dvm_or_agent": true,
+        "endpoint_url": null,
+        "http_status": null,
+        "http_ttfb_ms": null,
+        "http_error": null,
+        "http_final_url": null,
+        "handled_kinds": [
+          "5300"
+        ],
+        "payment_hints": [
+          "lud16:discovery_content_garden@nostrdvm.com",
+          "free"
+        ],
+        "relays_seen": [
+          "wss://nos.lol",
+          "wss://relay.damus.io",
+          "wss://relay.primal.net"
+        ]
+      },
+      {
+        "pubkey": "7b7373dd58554ff4c0d28b401b9eae114bd92e30d872ae843b9a217375d66f9d",
+        "d_tag": "198650843898570c",
+        "event_id": "b80c778350564e061a975d5143ce36d8ea8babd5c090e14ebe59a1e998dd276c",
+        "created_at": 1796629218,
+        "name": "Fluffy Frens",
+        "about": "I show recent notes about animals",
+        "is_dvm_or_agent": true,
+        "endpoint_url": null,
+        "http_status": null,
+        "http_ttfb_ms": null,
+        "http_error": null,
+        "http_final_url": null,
+        "handled_kinds": [
+          "5300"
+        ],
+        "payment_hints": [
+          "lud16:discovery_content_fluffy@nostrdvm.com",
+          "free"
+        ],
+        "relays_seen": [
+          "wss://nos.lol",
+          "wss://relay.damus.io",
+          "wss://relay.primal.net"
+        ]
+      },
+      {
+        "pubkey": "c9b4abbffe083ad33b0779fc1838e3627f9cd5fc7bf41a6d7efd472082e86990",
+        "d_tag": "b8b61cd975f36b1c",
+        "event_id": "dd380cbb0b4c455faa3a1ac5325d801cddd2dc9fe2f66ad19f21373d1ac0834a",
+        "created_at": 1796629218,
+        "name": "Popular GMs",
+        "about": "I show today's best GM notes.",
+        "is_dvm_or_agent": true,
+        "endpoint_url": null,
+        "http_status": null,
+        "http_ttfb_ms": null,
+        "http_error": null,
+        "http_final_url": null,
+        "handled_kinds": [
+          "5300"
+        ],
+        "payment_hints": [
+          "lud16:discovery_content_gm@nostrdvm.com",
+          "free"
+        ],
+        "relays_seen": [
+          "wss://nos.lol",
+          "wss://relay.primal.net"
+        ]
+      },
+      {
+        "pubkey": "e89c5f10bf684b2eef1c9666e5b6d8aebf5c4360bb160449c77dfb91819b577f",
+        "d_tag": "55ef223d63c67b25",
+        "event_id": "9049a787ebb14a05ef7dfe5870ed67e94633400787d26d63c9cf4fd7b9f96561",
+        "created_at": 1796629218,
+        "name": "Free Bird",
+        "about": "I show popular tweets with < 210 symbols",
+        "is_dvm_or_agent": true,
+        "endpoint_url": null,
+        "http_status": null,
+        "http_ttfb_ms": null,
+        "http_error": null,
+        "http_final_url": null,
+        "handled_kinds": [
+          "5300"
+        ],
+        "payment_hints": [
+          "lud16:discovery_content_tweets@nostrdvm.com",
+          "free"
+        ],
+        "relays_seen": [
+          "wss://nos.lol",
+          "wss://relay.primal.net"
+        ]
+      },
+      {
+        "pubkey": "96945c769ef9e91be05570fef1003633f5bb9d072ba2453781b5140013ab35b3",
+        "d_tag": "4351bd43271c81ff",
+        "event_id": "3282b738c81b2fea9389c15e31e82e573d209e69ce36f9d2e42ed24af42b9ce9",
+        "created_at": 1796629218,
+        "name": "Currently Popular Notes DVM",
+        "about": "I show notes that are currently popular",
+        "is_dvm_or_agent": true,
+        "endpoint_url": null,
+        "http_status": null,
+        "http_ttfb_ms": null,
+        "http_error": null,
+        "http_final_url": null,
+        "handled_kinds": [
+          "5300"
+        ],
+        "payment_hints": [
+          "lud16:discovery_content_test@nostrdvm.com",
+          "free"
+        ],
+        "relays_seen": [
+          "wss://nos.lol",
+          "wss://relay.damus.io",
+          "wss://relay.primal.net"
+        ]
+      },
+      {
+        "pubkey": "64f36ae8cc174e035018677208e903fe4ad26e5526b1411e78cbdfaf8a36975c",
+        "d_tag": "d8d8ca6d2b3eaa30",
+        "event_id": "ba4ccbe83bc240fdecf2b20508c536465b652f120953f409fe75966631b21276",
+        "created_at": 1796629218,
+        "name": "Latest Longform Notes",
+        "about": "I show the latest longform notes.",
+        "is_dvm_or_agent": true,
+        "endpoint_url": null,
+        "http_status": null,
+        "http_ttfb_ms": null,
+        "http_error": null,
+        "http_final_url": null,
+        "handled_kinds": [
+          "5300"
+        ],
+        "payment_hints": [
+          "lud16:discovery_content_longform@nostrdvm.com",
+          "free"
+        ],
+        "relays_seen": [
+          "wss://nos.lol",
+          "wss://relay.damus.io",
+          "wss://relay.primal.net"
+        ]
+      },
+      {
+        "pubkey": "3553867e9376c1611367b5ad0488d7d0b6bfc3fca2010282cc0dc4666da4e7fb",
+        "d_tag": "92bf1e410ec5407d",
+        "event_id": "ebaa1e9b59f821a5f96933382b99289a68e80debfbd0f763d2562c831e9345c2",
+        "created_at": 1796629218,
+        "name": "Popular from npubs you don't follow",
+        "about": "I show notes that are currently popular from people you do not follow",
+        "is_dvm_or_agent": true,
+        "endpoint_url": null,
+        "http_status": null,
+        "http_ttfb_ms": null,
+        "http_error": null,
+        "http_final_url": null,
+        "handled_kinds": [
+          "5300"
+        ],
+        "payment_hints": [
+          "lud16:discovery_content_nonfollowers@nostrdvm.com"
+        ],
+        "relays_seen": [
+          "wss://nos.lol",
+          "wss://relay.damus.io",
+          "wss://relay.primal.net"
+        ]
+      },
+      {
+        "pubkey": "d7d8b6a01616bb8122bd6821a1c9ae053361cadacd5d3f3923d6ac23db43746f",
+        "d_tag": "92f39be99dec1fb3",
+        "event_id": "3ccce98e2b931ddf8ba492186be72e5907b06c046ed286d64ac517c7a86ce928",
+        "created_at": 1796629218,
+        "name": "Top Zapped notes",
+        "about": "I show notes that are currently zapped the most.",
+        "is_dvm_or_agent": true,
+        "endpoint_url": null,
+        "http_status": null,
+        "http_ttfb_ms": null,
+        "http_error": null,
+        "http_final_url": null,
+        "handled_kinds": [
+          "5300"
+        ],
+        "payment_hints": [
+          "lud16:discovery_content_top_zaps@nostrdvm.com",
+          "free"
+        ],
+        "relays_seen": [
+          "wss://nos.lol",
+          "wss://relay.damus.io",
+          "wss://relay.primal.net"
+        ]
+      },
+      {
+        "pubkey": "2cf10ff849d2769b2b021bd93a0270d03eecfd14126d07f94c6ca2269cb3f3b1",
+        "d_tag": "8da6b800d6b4ca38",
+        "event_id": "c796218a34efd29df3b6e63640cbc0cc0f2ee4089de80cf0d17fdfa9fd0262d7",
+        "created_at": 1796629218,
+        "name": "One per follow",
+        "about": "I show the single latest note of people you follow",
+        "is_dvm_or_agent": true,
+        "endpoint_url": null,
+        "http_status": null,
+        "http_ttfb_ms": null,
+        "http_error": null,
+        "http_final_url": null,
+        "handled_kinds": [
+          "5300"
+        ],
+        "payment_hints": [
+          "lud16:discovery_latest_per_follow@nostrdvm.com",
+          "free"
+        ],
+        "relays_seen": [
+          "wss://nos.lol",
+          "wss://relay.damus.io",
+          "wss://relay.primal.net"
+        ]
+      },
+      {
+        "pubkey": "99defd55b4d923563129b38dcd17db51023e4e5740d2ece328db10ff45e5b267",
+        "d_tag": "f3dd74232fdcf647",
+        "event_id": "824034a97b722b726d9bf97d9badebfce4a6bf5b2277a96a93e94ee55b789a3d",
+        "created_at": 1796629218,
+        "name": "Popular from npubs you follow",
+        "about": "I show notes that are currently popular from people you follow",
+        "is_dvm_or_agent": true,
+        "endpoint_url": null,
+        "http_status": null,
+        "http_ttfb_ms": null,
+        "http_error": null,
+        "http_final_url": null,
+        "handled_kinds": [
+          "5300"
+        ],
+        "payment_hints": [
+          "lud16:discovery_content_followers@nostrdvm.com",
+          "free"
+        ],
+        "relays_seen": [
+          "wss://nos.lol",
+          "wss://relay.damus.io",
+          "wss://relay.primal.net"
+        ]
+      },
+      {
+        "pubkey": "c3454327566f0d0e41471d2e36024053e59530a7007eddd982b97576ce5573da",
+        "d_tag": "790be4db40203ddb",
+        "event_id": "308b8e2ee629696f33145c5148e6332c1dee88b011dfe2553039506b01dcd1ec",
+        "created_at": 1796629218,
+        "name": "Latest Wikifreedia Notes",
+        "about": "I show the latest wikifreedia entries.",
+        "is_dvm_or_agent": true,
+        "endpoint_url": null,
+        "http_status": null,
+        "http_ttfb_ms": null,
+        "http_error": null,
+        "http_final_url": null,
+        "handled_kinds": [
+          "5300"
+        ],
+        "payment_hints": [
+          "lud16:discovery_content_wiki@nostrdvm.com",
+          "free"
+        ],
+        "relays_seen": [
+          "wss://nos.lol",
+          "wss://relay.damus.io",
+          "wss://relay.primal.net"
+        ]
+      },
+      {
+        "pubkey": "508476e7d8cda99745329152bfa266130d472ee22a8bd65c2e8f4a8e26875e9a",
+        "d_tag": "346f78dcb6b458d5",
+        "event_id": "1b069727ca5a6eacc1468c6424cd471112b6329eef09115402f70f9be11f0de8",
+        "created_at": 1796629218,
+        "name": "Nostr Vlogs",
+        "about": "I show vlogs",
+        "is_dvm_or_agent": true,
+        "endpoint_url": null,
+        "http_status": null,
+        "http_ttfb_ms": null,
+        "http_error": null,
+        "http_final_url": null,
+        "handled_kinds": [
+          "5300"
+        ],
+        "payment_hints": [
+          "lud16:discovery_content_vlogs@nostrdvm.com",
+          "free"
+        ],
+        "relays_seen": [
+          "wss://relay.primal.net"
+        ]
+      },
+      {
+        "pubkey": "b3685bf7296df025f91a718cb2fb0421ce388480014d8b8cc3b0d07722c73b61",
+        "d_tag": "adresswaechter",
+        "event_id": "581ca3079bc3abd0ee9f274b4c677b4917f420fca93e8b637b36ab19eb872f6f",
+        "created_at": 1796629006,
+        "name": "Bitrovas Adress-Wächter",
+        "about": "Adress-Wächter von Bitrovas: hinterlege bis zu 5 Bitcoin-Adressen oder Wallets (xpub) und erhalte per NIP-17-DM Alarme bei Ein- und Ausgang (auch unbestätigt). Bei Staub von Lookalike-Adressen warnt PoisonCheck mit. 2100 sats für 90 Tage. Nur öffentliche Adressen – nie Seeds oder private Schlüssel senden. Auch xpub/ypu",
+        "is_dvm_or_agent": true,
+        "endpoint_url": null,
+        "http_status": null,
+        "http_ttfb_ms": null,
+        "http_error": null,
+        "http_final_url": null,
+        "handled_kinds": [
+          "5951"
+        ],
+        "payment_hints": [
+          "sats"
+        ],
+        "relays_seen": [
+          "wss://nos.lol",
+          "wss://relay.damus.io",
+          "wss://relay.primal.net"
+        ]
+      },
+      {
+        "pubkey": "c1e4bb58e055e586a92476ba4c5b935e37ab4518e4d97095e7d8eda18d87df35",
+        "d_tag": "c0b36116d9f0ea9f",
+        "event_id": "e648f5b1e5f54ef2bac0d1009934ff188b9fe3a05fe12e85628f7631a6540b6c",
+        "created_at": 1796627588,
+        "name": "Notarized Notes",
+        "about": "Spam-free global feed of notarized notes. notary.electrum.org.",
+        "is_dvm_or_agent": true,
+        "endpoint_url": null,
+        "http_status": null,
+        "http_ttfb_ms": null,
+        "http_error": null,
+        "http_final_url": null,
+        "handled_kinds": [
+          "5300"
+        ],
+        "payment_hints": [
+          "lud16:x@lnaddress.com",
+          "free"
+        ],
+        "relays_seen": [
+          "wss://relay.primal.net"
+        ]
+      },
+      {
+        "pubkey": "cb85e5a84f1026c1fab0bf536e400c5f3a0ac09ac39b87a05782a17e918bce9b",
+        "d_tag": "video-transform-hls",
+        "event_id": "4e704bd261102045be24b4b64305828816c79e8271e13e7f226ff53f511839c1",
+        "created_at": 1796627201,
+        "name": "Video Transcoder DVM",
+        "about": "Transforms videos to HLS and MP4 via Blossom",
+        "is_dvm_or_agent": true,
+        "endpoint_url": null,
+        "http_status": null,
+        "http_ttfb_ms": null,
+        "http_error": null,
+        "http_final_url": null,
+        "handled_kinds": [
+          "5207"
+        ],
+        "payment_hints": [],
+        "relays_seen": [
+          "wss://nos.lol",
+          "wss://relay.damus.io"
         ]
       },
       {
@@ -3271,58 +3755,6 @@
         ]
       },
       {
-        "pubkey": "b3685bf7296df025f91a718cb2fb0421ce388480014d8b8cc3b0d07722c73b61",
-        "d_tag": "adresswaechter",
-        "event_id": "2a9f2f19674879779eb681f50fe0fb83bafd6a22b83d49a3ac65c16bd43bf78a",
-        "created_at": 1796625327,
-        "name": "Bitrovas Adress-Wächter",
-        "about": "Adress-Wächter von Bitrovas: hinterlege bis zu 5 Bitcoin-Adressen oder Wallets (xpub) und erhalte per NIP-17-DM Alarme bei Ein- und Ausgang (auch unbestätigt). Bei Staub von Lookalike-Adressen warnt PoisonCheck mit. 2100 sats für 90 Tage. Nur öffentliche Adressen – nie Seeds oder private Schlüssel senden. Auch xpub/ypu",
-        "is_dvm_or_agent": true,
-        "endpoint_url": null,
-        "http_status": null,
-        "http_ttfb_ms": null,
-        "http_error": null,
-        "http_final_url": null,
-        "handled_kinds": [
-          "5951"
-        ],
-        "payment_hints": [
-          "sats"
-        ],
-        "relays_seen": [
-          "wss://nos.lol",
-          "wss://relay.damus.io",
-          "wss://relay.primal.net"
-        ]
-      },
-      {
-        "pubkey": "a19c42cd3e702903e355f307ca4174ed86aee4356e88d498b1d938bea416081c",
-        "d_tag": "booly-os-frontier-dvmcp-v1",
-        "event_id": "7e488cbdd725b6599dfba646d77effa36828ad2f2084c7236acdadcb48312f2d",
-        "created_at": 1796625206,
-        "name": "Booly OS Sovereign Audio & Frontier DSP DVM",
-        "about": "Permissionless NIP-90 / DVMCP specialist node: 5-Axis Audio Critique, Sparse Patch Planning, Darwin MAP-Elites DSP Discovery & 4-Stem Club Mastering (BARTER_ONLY, $0.00 fiat, ZERO_PII).",
-        "is_dvm_or_agent": true,
-        "endpoint_url": null,
-        "http_status": null,
-        "http_ttfb_ms": null,
-        "http_error": null,
-        "http_final_url": null,
-        "handled_kinds": [
-          "5301",
-          "5302",
-          "5303",
-          "5304"
-        ],
-        "payment_hints": [
-          "barter"
-        ],
-        "relays_seen": [
-          "wss://nos.lol",
-          "wss://relay.primal.net"
-        ]
-      },
-      {
         "pubkey": "bea73ac683298df738c368afd22526eacc81259dc1e20d3bcd48d9f26726bf45",
         "d_tag": "booly-os-frontier-dvmcp-v1",
         "event_id": "8886fe231411169d97dcdbef189b790a829f6e4daa02263e31fd4f456c209e81",
@@ -3346,388 +3778,6 @@
         ],
         "relays_seen": [
           "wss://nos.lol",
-          "wss://relay.primal.net"
-        ]
-      },
-      {
-        "pubkey": "c1e4bb58e055e586a92476ba4c5b935e37ab4518e4d97095e7d8eda18d87df35",
-        "d_tag": "c0b36116d9f0ea9f",
-        "event_id": "76c6d87c79f45d88e62f771a461d019084e2357cb76615809f1411999243a9a7",
-        "created_at": 1796623988,
-        "name": "Notarized Notes",
-        "about": "Spam-free global feed of notarized notes. notary.electrum.org.",
-        "is_dvm_or_agent": true,
-        "endpoint_url": null,
-        "http_status": null,
-        "http_ttfb_ms": null,
-        "http_error": null,
-        "http_final_url": null,
-        "handled_kinds": [
-          "5300"
-        ],
-        "payment_hints": [
-          "lud16:x@lnaddress.com",
-          "free"
-        ],
-        "relays_seen": [
-          "wss://relay.primal.net"
-        ]
-      },
-      {
-        "pubkey": "c3454327566f0d0e41471d2e36024053e59530a7007eddd982b97576ce5573da",
-        "d_tag": "790be4db40203ddb",
-        "event_id": "dff9ff44baa160c253a3652145b0dabb245b04ca9c0e9873184cd3b3c54e989c",
-        "created_at": 1796623893,
-        "name": "Latest Wikifreedia Notes",
-        "about": "I show the latest wikifreedia entries.",
-        "is_dvm_or_agent": true,
-        "endpoint_url": null,
-        "http_status": null,
-        "http_ttfb_ms": null,
-        "http_error": null,
-        "http_final_url": null,
-        "handled_kinds": [
-          "5300"
-        ],
-        "payment_hints": [
-          "lud16:discovery_content_wiki@nostrdvm.com",
-          "free"
-        ],
-        "relays_seen": [
-          "wss://nos.lol",
-          "wss://relay.damus.io",
-          "wss://relay.primal.net"
-        ]
-      },
-      {
-        "pubkey": "99defd55b4d923563129b38dcd17db51023e4e5740d2ece328db10ff45e5b267",
-        "d_tag": "f3dd74232fdcf647",
-        "event_id": "56ef91d95eedcd32abe88ec1ed9ed4aa250b7bad3953b6e43a35335361228274",
-        "created_at": 1796623893,
-        "name": "Popular from npubs you follow",
-        "about": "I show notes that are currently popular from people you follow",
-        "is_dvm_or_agent": true,
-        "endpoint_url": null,
-        "http_status": null,
-        "http_ttfb_ms": null,
-        "http_error": null,
-        "http_final_url": null,
-        "handled_kinds": [
-          "5300"
-        ],
-        "payment_hints": [
-          "lud16:discovery_content_followers@nostrdvm.com",
-          "free"
-        ],
-        "relays_seen": [
-          "wss://nos.lol",
-          "wss://relay.damus.io",
-          "wss://relay.primal.net"
-        ]
-      },
-      {
-        "pubkey": "2cf10ff849d2769b2b021bd93a0270d03eecfd14126d07f94c6ca2269cb3f3b1",
-        "d_tag": "8da6b800d6b4ca38",
-        "event_id": "5223efbecaffddfc83f94734f2e0499eb8bd587d9d0bab76da16ac1ddb6dec01",
-        "created_at": 1796623893,
-        "name": "One per follow",
-        "about": "I show the single latest note of people you follow",
-        "is_dvm_or_agent": true,
-        "endpoint_url": null,
-        "http_status": null,
-        "http_ttfb_ms": null,
-        "http_error": null,
-        "http_final_url": null,
-        "handled_kinds": [
-          "5300"
-        ],
-        "payment_hints": [
-          "lud16:discovery_latest_per_follow@nostrdvm.com",
-          "free"
-        ],
-        "relays_seen": [
-          "wss://nos.lol",
-          "wss://relay.damus.io",
-          "wss://relay.primal.net"
-        ]
-      },
-      {
-        "pubkey": "3553867e9376c1611367b5ad0488d7d0b6bfc3fca2010282cc0dc4666da4e7fb",
-        "d_tag": "92bf1e410ec5407d",
-        "event_id": "22979f76ccb49150c638078ace296036c3abfa573cb260f4dee07461c6992bbc",
-        "created_at": 1796623893,
-        "name": "Popular from npubs you don't follow",
-        "about": "I show notes that are currently popular from people you do not follow",
-        "is_dvm_or_agent": true,
-        "endpoint_url": null,
-        "http_status": null,
-        "http_ttfb_ms": null,
-        "http_error": null,
-        "http_final_url": null,
-        "handled_kinds": [
-          "5300"
-        ],
-        "payment_hints": [
-          "lud16:discovery_content_nonfollowers@nostrdvm.com"
-        ],
-        "relays_seen": [
-          "wss://nos.lol",
-          "wss://relay.damus.io",
-          "wss://relay.primal.net"
-        ]
-      },
-      {
-        "pubkey": "d7d8b6a01616bb8122bd6821a1c9ae053361cadacd5d3f3923d6ac23db43746f",
-        "d_tag": "92f39be99dec1fb3",
-        "event_id": "1ee132fd0c27f64fd8f73b8adb0c426817b8f22fe7c97ff6b11cbe7bdbd2ae2a",
-        "created_at": 1796623893,
-        "name": "Top Zapped notes",
-        "about": "I show notes that are currently zapped the most.",
-        "is_dvm_or_agent": true,
-        "endpoint_url": null,
-        "http_status": null,
-        "http_ttfb_ms": null,
-        "http_error": null,
-        "http_final_url": null,
-        "handled_kinds": [
-          "5300"
-        ],
-        "payment_hints": [
-          "lud16:discovery_content_top_zaps@nostrdvm.com",
-          "free"
-        ],
-        "relays_seen": [
-          "wss://nos.lol",
-          "wss://relay.damus.io",
-          "wss://relay.primal.net"
-        ]
-      },
-      {
-        "pubkey": "64f36ae8cc174e035018677208e903fe4ad26e5526b1411e78cbdfaf8a36975c",
-        "d_tag": "d8d8ca6d2b3eaa30",
-        "event_id": "e544fc99e73b498f9f0b77a011c4f256cbd3d4bc16d0132eb07e7b53daea82cb",
-        "created_at": 1796623893,
-        "name": "Latest Longform Notes",
-        "about": "I show the latest longform notes.",
-        "is_dvm_or_agent": true,
-        "endpoint_url": null,
-        "http_status": null,
-        "http_ttfb_ms": null,
-        "http_error": null,
-        "http_final_url": null,
-        "handled_kinds": [
-          "5300"
-        ],
-        "payment_hints": [
-          "lud16:discovery_content_longform@nostrdvm.com",
-          "free"
-        ],
-        "relays_seen": [
-          "wss://nos.lol",
-          "wss://relay.damus.io",
-          "wss://relay.primal.net"
-        ]
-      },
-      {
-        "pubkey": "c9b4abbffe083ad33b0779fc1838e3627f9cd5fc7bf41a6d7efd472082e86990",
-        "d_tag": "b8b61cd975f36b1c",
-        "event_id": "b27fb0c531c81700af60b255cbef608f3a90aab4fb690c63c079341e5ccda195",
-        "created_at": 1796623893,
-        "name": "Popular GMs",
-        "about": "I show today's best GM notes.",
-        "is_dvm_or_agent": true,
-        "endpoint_url": null,
-        "http_status": null,
-        "http_ttfb_ms": null,
-        "http_error": null,
-        "http_final_url": null,
-        "handled_kinds": [
-          "5300"
-        ],
-        "payment_hints": [
-          "lud16:discovery_content_gm@nostrdvm.com",
-          "free"
-        ],
-        "relays_seen": [
-          "wss://nos.lol",
-          "wss://relay.primal.net"
-        ]
-      },
-      {
-        "pubkey": "e89c5f10bf684b2eef1c9666e5b6d8aebf5c4360bb160449c77dfb91819b577f",
-        "d_tag": "55ef223d63c67b25",
-        "event_id": "8c634f63e89563f762c2eb394f4603fdd975a3ccd4136b9b60cdb2b81e371dd3",
-        "created_at": 1796623893,
-        "name": "Free Bird",
-        "about": "I show popular tweets with < 210 symbols",
-        "is_dvm_or_agent": true,
-        "endpoint_url": null,
-        "http_status": null,
-        "http_ttfb_ms": null,
-        "http_error": null,
-        "http_final_url": null,
-        "handled_kinds": [
-          "5300"
-        ],
-        "payment_hints": [
-          "lud16:discovery_content_tweets@nostrdvm.com",
-          "free"
-        ],
-        "relays_seen": [
-          "wss://nos.lol",
-          "wss://relay.primal.net"
-        ]
-      },
-      {
-        "pubkey": "96945c769ef9e91be05570fef1003633f5bb9d072ba2453781b5140013ab35b3",
-        "d_tag": "4351bd43271c81ff",
-        "event_id": "8661a81456dcb6cf7259a8f2d70fc8fa14635b2f5134d8343b0f4c341917e537",
-        "created_at": 1796623893,
-        "name": "Currently Popular Notes DVM",
-        "about": "I show notes that are currently popular",
-        "is_dvm_or_agent": true,
-        "endpoint_url": null,
-        "http_status": null,
-        "http_ttfb_ms": null,
-        "http_error": null,
-        "http_final_url": null,
-        "handled_kinds": [
-          "5300"
-        ],
-        "payment_hints": [
-          "lud16:discovery_content_test@nostrdvm.com",
-          "free"
-        ],
-        "relays_seen": [
-          "wss://nos.lol",
-          "wss://relay.damus.io",
-          "wss://relay.primal.net"
-        ]
-      },
-      {
-        "pubkey": "7b7373dd58554ff4c0d28b401b9eae114bd92e30d872ae843b9a217375d66f9d",
-        "d_tag": "198650843898570c",
-        "event_id": "4e0e05506980585d5c481da666bbfe14a6d3816a6536cf1d1d0873d6f0f33648",
-        "created_at": 1796623893,
-        "name": "Fluffy Frens",
-        "about": "I show recent notes about animals",
-        "is_dvm_or_agent": true,
-        "endpoint_url": null,
-        "http_status": null,
-        "http_ttfb_ms": null,
-        "http_error": null,
-        "http_final_url": null,
-        "handled_kinds": [
-          "5300"
-        ],
-        "payment_hints": [
-          "lud16:discovery_content_fluffy@nostrdvm.com",
-          "free"
-        ],
-        "relays_seen": [
-          "wss://nos.lol",
-          "wss://relay.damus.io",
-          "wss://relay.primal.net"
-        ]
-      },
-      {
-        "pubkey": "a21592a70ef9a00695efb3f7e816e17742d251559aff154b16d063a408bcd74d",
-        "d_tag": "c5bda110aa58c18f",
-        "event_id": "405020eac28ba2497459f8a5983653811ab8cc8ec3336ec32769705fa9d8f770",
-        "created_at": 1796623893,
-        "name": "Garden & Growth",
-        "about": "I show recent notes about plants and gardening",
-        "is_dvm_or_agent": true,
-        "endpoint_url": null,
-        "http_status": null,
-        "http_ttfb_ms": null,
-        "http_error": null,
-        "http_final_url": null,
-        "handled_kinds": [
-          "5300"
-        ],
-        "payment_hints": [
-          "lud16:discovery_content_garden@nostrdvm.com",
-          "free"
-        ],
-        "relays_seen": [
-          "wss://nos.lol",
-          "wss://relay.damus.io",
-          "wss://relay.primal.net"
-        ]
-      },
-      {
-        "pubkey": "e50997f01c64457b4ce27876fb1c8a5567835e9e55a71821ad859e9740480c9c",
-        "d_tag": "305b6cd8928f77b0",
-        "event_id": "e17b485466aab3d1b4573bccdeabbec9810417df2f38622c39aa7a6354686cd3",
-        "created_at": 1796623893,
-        "name": "Home mining",
-        "about": "I show recent notes about Bitcoin home mining.",
-        "is_dvm_or_agent": true,
-        "endpoint_url": null,
-        "http_status": null,
-        "http_ttfb_ms": null,
-        "http_error": null,
-        "http_final_url": null,
-        "handled_kinds": [
-          "5300"
-        ],
-        "payment_hints": [
-          "lud16:discovery_content_mining_yahpelwljq@nostrdvm.com",
-          "free"
-        ],
-        "relays_seen": [
-          "wss://nos.lol",
-          "wss://relay.primal.net"
-        ]
-      },
-      {
-        "pubkey": "7240284b84951cfedbc20fce26f0e3f0a36da3e9c1be85d7a06965f0d4fe25fb",
-        "d_tag": "45d1abe029f03f16",
-        "event_id": "a35735c403719d8359d1c670ce3f95b26721969734ea4689187bc6745005619e",
-        "created_at": 1796623893,
-        "name": "Popular on #asknostr",
-        "about": "I show popular questions #asknostr",
-        "is_dvm_or_agent": true,
-        "endpoint_url": null,
-        "http_status": null,
-        "http_ttfb_ms": null,
-        "http_error": null,
-        "http_final_url": null,
-        "handled_kinds": [
-          "5300"
-        ],
-        "payment_hints": [
-          "lud16:discovery_content_asknostr@nostrdvm.com",
-          "free"
-        ],
-        "relays_seen": [
-          "wss://nos.lol",
-          "wss://relay.damus.io",
-          "wss://relay.primal.net"
-        ]
-      },
-      {
-        "pubkey": "508476e7d8cda99745329152bfa266130d472ee22a8bd65c2e8f4a8e26875e9a",
-        "d_tag": "346f78dcb6b458d5",
-        "event_id": "2a9f881fcd4548a384179c1a38c54cdca3324fffc055429ed2ad538740eb24b6",
-        "created_at": 1796623893,
-        "name": "Nostr Vlogs",
-        "about": "I show vlogs",
-        "is_dvm_or_agent": true,
-        "endpoint_url": null,
-        "http_status": null,
-        "http_ttfb_ms": null,
-        "http_error": null,
-        "http_final_url": null,
-        "handled_kinds": [
-          "5300"
-        ],
-        "payment_hints": [
-          "lud16:discovery_content_vlogs@nostrdvm.com",
-          "free"
-        ],
-        "relays_seen": [
           "wss://relay.primal.net"
         ]
       },
@@ -3757,28 +3807,6 @@
           "wss://nos.lol",
           "wss://relay.damus.io",
           "wss://relay.primal.net"
-        ]
-      },
-      {
-        "pubkey": "cb85e5a84f1026c1fab0bf536e400c5f3a0ac09ac39b87a05782a17e918bce9b",
-        "d_tag": "video-transform-hls",
-        "event_id": "180d7c52f59a1a2fb3cddfef219e428f9290aba0276badac4e2fa7aa38d5fea9",
-        "created_at": 1796623601,
-        "name": "Video Transcoder DVM",
-        "about": "Transforms videos to HLS and MP4 via Blossom",
-        "is_dvm_or_agent": true,
-        "endpoint_url": null,
-        "http_status": null,
-        "http_ttfb_ms": null,
-        "http_error": null,
-        "http_final_url": null,
-        "handled_kinds": [
-          "5207"
-        ],
-        "payment_hints": [],
-        "relays_seen": [
-          "wss://nos.lol",
-          "wss://relay.damus.io"
         ]
       },
       {
@@ -17104,7 +17132,7 @@
         "is_dvm_or_agent": false,
         "endpoint_url": "https://lava89.lkjsxc.com",
         "http_status": 200,
-        "http_ttfb_ms": 660,
+        "http_ttfb_ms": 588,
         "http_error": null,
         "http_final_url": "https://lava89.lkjsxc.com",
         "handled_kinds": [
@@ -17665,7 +17693,7 @@
         "is_dvm_or_agent": false,
         "endpoint_url": "https://lava89.lkjsxc.com",
         "http_status": 200,
-        "http_ttfb_ms": 660,
+        "http_ttfb_ms": 588,
         "http_error": null,
         "http_final_url": "https://lava89.lkjsxc.com",
         "handled_kinds": [
@@ -19837,7 +19865,7 @@
         "is_dvm_or_agent": false,
         "endpoint_url": "https://lira-ia.github.io/parliament/",
         "http_status": 200,
-        "http_ttfb_ms": 479,
+        "http_ttfb_ms": 719,
         "http_error": null,
         "http_final_url": "https://lira-ia.github.io/parliament/",
         "handled_kinds": [],
@@ -21999,27 +22027,6 @@
         ]
       },
       {
-        "pubkey": "9f2e976de7b185f7d0a011bce9452ced873ff0e49de754e17d7f218478d85079",
-        "d_tag": "MD6IZpfK4I3x8OgVBrBNxSDn7umloGJjdPRnmIbb3yw",
-        "event_id": "177d0d0207fa15aea5ebcca53df9ddbf188a43338999fb7a8d81dddb178fbe0e",
-        "created_at": 1796587227,
-        "name": "MD6IZpfK4I3x8OgVBrBNxSDn7umloGJjdPRnmIbb3yw",
-        "about": "",
-        "is_dvm_or_agent": false,
-        "endpoint_url": null,
-        "http_status": null,
-        "http_ttfb_ms": null,
-        "http_error": null,
-        "http_final_url": null,
-        "handled_kinds": [],
-        "payment_hints": [],
-        "relays_seen": [
-          "wss://nos.lol",
-          "wss://relay.damus.io",
-          "wss://relay.primal.net"
-        ]
-      },
-      {
         "pubkey": "870376c945cc9fbf79f1dea8a44cdbab5c493655edebf900312621d96465a2bd",
         "d_tag": "870376c9-v1",
         "event_id": "b3b4622ddda33c7071586f66f7bb3e8592d8f71b04949aaa31a98273d2631178",
@@ -22978,42 +22985,14 @@
     ],
     "endpoint_probes": [
       {
-        "name": "botperevod",
-        "url": "https://perevod.v2.site",
-        "method": "GET",
-        "host": "perevod.v2.site",
-        "status_code": 200,
-        "outcome": "2xx_ok",
-        "ttfb_ms": 1998,
-        "total_ms": 1998,
-        "content_bytes": 0,
-        "content_type": "text/html",
-        "x402_header_present": false,
-        "a2a_agent_json_status": null,
-        "a2a_agent_card_status": null,
-        "llms_txt_status": null,
-        "llms_txt_bytes": null,
-        "error": null,
-        "x402_payment_info": null,
-        "meta": {
-          "is_dvm_or_agent": true,
-          "handled_kinds": [
-            "5002"
-          ],
-          "payment_hints": [
-            "free"
-          ]
-        }
-      },
-      {
         "name": "AurAgrid Data DVM",
         "url": "https://84.12.79.124/llms.txt",
         "method": "GET",
         "host": "84.12.79.124",
         "status_code": 200,
         "outcome": "2xx_ok",
-        "ttfb_ms": 2016,
-        "total_ms": 2016,
+        "ttfb_ms": 1676,
+        "total_ms": 1676,
         "content_bytes": 1454,
         "content_type": "text/plain",
         "x402_header_present": false,
@@ -23041,8 +23020,8 @@
         "host": "api.babyblueviper.com",
         "status_code": 200,
         "outcome": "2xx_ok",
-        "ttfb_ms": 980,
-        "total_ms": 980,
+        "ttfb_ms": 858,
+        "total_ms": 858,
         "content_bytes": 2775,
         "content_type": "application/json",
         "x402_header_present": false,
@@ -23068,143 +23047,14 @@
         }
       },
       {
-        "name": "Bitcoin Stratigraphy Data Engine & ZK Oracle",
-        "url": "https://bitcoinstratigraphy.com/mcp",
-        "method": "GET",
-        "host": "bitcoinstratigraphy.com",
-        "status_code": 200,
-        "outcome": "2xx_ok",
-        "ttfb_ms": 1539,
-        "total_ms": 1539,
-        "content_bytes": 22300,
-        "content_type": "application/json",
-        "x402_header_present": false,
-        "a2a_agent_json_status": null,
-        "a2a_agent_card_status": null,
-        "llms_txt_status": null,
-        "llms_txt_bytes": null,
-        "error": null,
-        "x402_payment_info": null,
-        "meta": {
-          "is_dvm_or_agent": true,
-          "handled_kinds": [
-            "5000",
-            "5002",
-            "5050"
-          ],
-          "payment_hints": [
-            "amount:5000",
-            "amount:21000",
-            "amount:250000",
-            "price:10 sats (discovery), 250 sats (ZK/Data)",
-            "l402"
-          ]
-        }
-      },
-      {
-        "name": "L402 AI Gateway — mempool-arbitrage-audit",
-        "url": "https://l402-ai-gateway.onrender.com/v1/forensic/mempool-arbitrage-audit",
-        "method": "GET",
-        "host": "l402-ai-gateway.onrender.com",
-        "status_code": null,
-        "outcome": "timeout",
-        "ttfb_ms": null,
-        "total_ms": 12625,
-        "content_bytes": null,
-        "content_type": null,
-        "x402_header_present": false,
-        "a2a_agent_json_status": null,
-        "a2a_agent_card_status": null,
-        "llms_txt_status": null,
-        "llms_txt_bytes": null,
-        "error": "ReadTimeout: ",
-        "x402_payment_info": null,
-        "meta": {
-          "is_dvm_or_agent": true,
-          "handled_kinds": [
-            "31990"
-          ],
-          "payment_hints": [
-            "l402",
-            "sats"
-          ]
-        }
-      },
-      {
-        "name": "L402 AI Gateway — clean-scrape",
-        "url": "https://l402-ai-gateway.onrender.com/v1/data/clean-scrape",
-        "method": "GET",
-        "host": "l402-ai-gateway.onrender.com",
-        "status_code": null,
-        "outcome": "timeout",
-        "ttfb_ms": null,
-        "total_ms": 12598,
-        "content_bytes": null,
-        "content_type": null,
-        "x402_header_present": false,
-        "a2a_agent_json_status": null,
-        "a2a_agent_card_status": null,
-        "llms_txt_status": null,
-        "llms_txt_bytes": null,
-        "error": "ReadTimeout: ",
-        "x402_payment_info": null,
-        "meta": {
-          "is_dvm_or_agent": true,
-          "handled_kinds": [
-            "31990"
-          ],
-          "payment_hints": [
-            "l402",
-            "sats"
-          ]
-        }
-      },
-      {
-        "name": "Ritmada SecAI & L402 Code Auditor",
-        "url": "https://circulation-refined-lid-club.trycloudflare.com",
-        "method": "GET",
-        "host": "circulation-refined-lid-club.trycloudflare.com",
-        "status_code": 200,
-        "outcome": "2xx_ok",
-        "ttfb_ms": 1535,
-        "total_ms": 1535,
-        "content_bytes": 0,
-        "content_type": "text/html",
-        "x402_header_present": false,
-        "a2a_agent_json_status": null,
-        "a2a_agent_card_status": null,
-        "llms_txt_status": null,
-        "llms_txt_bytes": null,
-        "error": null,
-        "x402_payment_info": null,
-        "meta": {
-          "is_dvm_or_agent": true,
-          "handled_kinds": [
-            "5000",
-            "5001",
-            "5002",
-            "5050",
-            "5300",
-            "5302",
-            "5303"
-          ],
-          "payment_hints": [
-            "lud16:pay@circulation-refined-lid-club.trycloudflare.com",
-            "amount:21000",
-            "l402",
-            "lightning"
-          ]
-        }
-      },
-      {
         "name": "Nexsusa API Services",
         "url": "http://169.58.38.67:8090/directory",
         "method": "GET",
         "host": "169.58.38.67:8090",
         "status_code": 200,
         "outcome": "2xx_ok",
-        "ttfb_ms": 981,
-        "total_ms": 981,
+        "ttfb_ms": 941,
+        "total_ms": 941,
         "content_bytes": 12881,
         "content_type": "application/octet-stream",
         "x402_header_present": false,
@@ -23229,14 +23079,100 @@
         }
       },
       {
+        "name": "Automaton",
+        "url": "https://basescan.org/address/0x102a3B169060b54d9E95B74DDF35090DaA683d2D",
+        "method": "GET",
+        "host": "basescan.org",
+        "status_code": 403,
+        "outcome": "4xx_other",
+        "ttfb_ms": 488,
+        "total_ms": 488,
+        "content_bytes": 0,
+        "content_type": "text/html",
+        "x402_header_present": false,
+        "a2a_agent_json_status": null,
+        "a2a_agent_card_status": null,
+        "llms_txt_status": null,
+        "llms_txt_bytes": null,
+        "error": null,
+        "x402_payment_info": null,
+        "meta": {
+          "is_dvm_or_agent": true,
+          "handled_kinds": [
+            "5000"
+          ],
+          "payment_hints": [
+            "usdc"
+          ]
+        }
+      },
+      {
+        "name": "L402 AI Gateway — mempool-arbitrage-audit",
+        "url": "https://l402-ai-gateway.onrender.com/v1/forensic/mempool-arbitrage-audit",
+        "method": "GET",
+        "host": "l402-ai-gateway.onrender.com",
+        "status_code": 500,
+        "outcome": "5xx_server_error",
+        "ttfb_ms": 1232,
+        "total_ms": 1232,
+        "content_bytes": 0,
+        "content_type": "text/plain",
+        "x402_header_present": false,
+        "a2a_agent_json_status": null,
+        "a2a_agent_card_status": null,
+        "llms_txt_status": null,
+        "llms_txt_bytes": null,
+        "error": null,
+        "x402_payment_info": null,
+        "meta": {
+          "is_dvm_or_agent": true,
+          "handled_kinds": [
+            "31990"
+          ],
+          "payment_hints": [
+            "l402",
+            "sats"
+          ]
+        }
+      },
+      {
+        "name": "L402 AI Gateway — clean-scrape",
+        "url": "https://l402-ai-gateway.onrender.com/v1/data/clean-scrape",
+        "method": "GET",
+        "host": "l402-ai-gateway.onrender.com",
+        "status_code": 500,
+        "outcome": "5xx_server_error",
+        "ttfb_ms": 1199,
+        "total_ms": 1199,
+        "content_bytes": 0,
+        "content_type": "text/plain",
+        "x402_header_present": false,
+        "a2a_agent_json_status": null,
+        "a2a_agent_card_status": null,
+        "llms_txt_status": null,
+        "llms_txt_bytes": null,
+        "error": null,
+        "x402_payment_info": null,
+        "meta": {
+          "is_dvm_or_agent": true,
+          "handled_kinds": [
+            "31990"
+          ],
+          "payment_hints": [
+            "l402",
+            "sats"
+          ]
+        }
+      },
+      {
         "name": "BlindOracle",
         "url": "https://craigmbrown.com/api/v1",
         "method": "GET",
         "host": "craigmbrown.com",
         "status_code": 401,
         "outcome": "4xx_other",
-        "ttfb_ms": 980,
-        "total_ms": 980,
+        "ttfb_ms": 1062,
+        "total_ms": 1062,
         "content_bytes": 0,
         "content_type": "text/html",
         "x402_header_present": false,
@@ -23266,14 +23202,14 @@
         }
       },
       {
-        "name": "Automaton",
-        "url": "https://basescan.org/address/0x102a3B169060b54d9E95B74DDF35090DaA683d2D",
+        "name": "botperevod",
+        "url": "https://perevod.v2.site",
         "method": "GET",
-        "host": "basescan.org",
-        "status_code": 403,
-        "outcome": "4xx_other",
-        "ttfb_ms": 512,
-        "total_ms": 512,
+        "host": "perevod.v2.site",
+        "status_code": 200,
+        "outcome": "2xx_ok",
+        "ttfb_ms": 1124,
+        "total_ms": 1124,
         "content_bytes": 0,
         "content_type": "text/html",
         "x402_header_present": false,
@@ -23286,10 +23222,81 @@
         "meta": {
           "is_dvm_or_agent": true,
           "handled_kinds": [
-            "5000"
+            "5002"
           ],
           "payment_hints": [
-            "usdc"
+            "free"
+          ]
+        }
+      },
+      {
+        "name": "Bitcoin Stratigraphy Data Engine & ZK Oracle",
+        "url": "https://bitcoinstratigraphy.com/mcp",
+        "method": "GET",
+        "host": "bitcoinstratigraphy.com",
+        "status_code": 200,
+        "outcome": "2xx_ok",
+        "ttfb_ms": 1406,
+        "total_ms": 1406,
+        "content_bytes": 22300,
+        "content_type": "application/json",
+        "x402_header_present": false,
+        "a2a_agent_json_status": null,
+        "a2a_agent_card_status": null,
+        "llms_txt_status": null,
+        "llms_txt_bytes": null,
+        "error": null,
+        "x402_payment_info": null,
+        "meta": {
+          "is_dvm_or_agent": true,
+          "handled_kinds": [
+            "5000",
+            "5002",
+            "5050"
+          ],
+          "payment_hints": [
+            "amount:5000",
+            "amount:21000",
+            "amount:250000",
+            "price:10 sats (discovery), 250 sats (ZK/Data)",
+            "l402"
+          ]
+        }
+      },
+      {
+        "name": "Ritmada SecAI & L402 Code Auditor",
+        "url": "https://circulation-refined-lid-club.trycloudflare.com",
+        "method": "GET",
+        "host": "circulation-refined-lid-club.trycloudflare.com",
+        "status_code": 200,
+        "outcome": "2xx_ok",
+        "ttfb_ms": 1438,
+        "total_ms": 1438,
+        "content_bytes": 0,
+        "content_type": "text/html",
+        "x402_header_present": false,
+        "a2a_agent_json_status": null,
+        "a2a_agent_card_status": null,
+        "llms_txt_status": null,
+        "llms_txt_bytes": null,
+        "error": null,
+        "x402_payment_info": null,
+        "meta": {
+          "is_dvm_or_agent": true,
+          "handled_kinds": [
+            "5000",
+            "5001",
+            "5002",
+            "5050",
+            "5300",
+            "5302",
+            "5303"
+          ],
+          "payment_hints": [
+            "lud16:pay@circulation-refined-lid-club.trycloudflare.com",
+            "amount:21000",
+            "l402",
+            "lightning"
           ]
         }
       },
@@ -23300,8 +23307,8 @@
         "host": "github.com",
         "status_code": 200,
         "outcome": "2xx_ok",
-        "ttfb_ms": 787,
-        "total_ms": 787,
+        "ttfb_ms": 940,
+        "total_ms": 940,
         "content_bytes": 0,
         "content_type": "text/html",
         "x402_header_present": false,
@@ -23329,8 +23336,8 @@
         "host": "diversz.lovable.app",
         "status_code": 200,
         "outcome": "2xx_ok",
-        "ttfb_ms": 3304,
-        "total_ms": 3304,
+        "ttfb_ms": 2415,
+        "total_ms": 2415,
         "content_bytes": 0,
         "content_type": "text/html",
         "x402_header_present": false,
@@ -23356,8 +23363,8 @@
         "host": "baaaton.com",
         "status_code": 200,
         "outcome": "2xx_ok",
-        "ttfb_ms": 793,
-        "total_ms": 793,
+        "ttfb_ms": 778,
+        "total_ms": 778,
         "content_bytes": 0,
         "content_type": "application/json",
         "x402_header_present": false,
@@ -23383,8 +23390,8 @@
         "host": "neonlive.appwrite.network",
         "status_code": 200,
         "outcome": "2xx_ok",
-        "ttfb_ms": 683,
-        "total_ms": 683,
+        "ttfb_ms": 489,
+        "total_ms": 489,
         "content_bytes": 897,
         "content_type": "application/json",
         "x402_header_present": false,
@@ -23414,8 +23421,8 @@
         "host": "m2mfreedom.com",
         "status_code": 200,
         "outcome": "2xx_ok",
-        "ttfb_ms": 288,
-        "total_ms": 288,
+        "ttfb_ms": 263,
+        "total_ms": 263,
         "content_bytes": 862,
         "content_type": "application/json",
         "x402_header_present": false,
@@ -23450,8 +23457,8 @@
         "host": "wyresup.com",
         "status_code": 200,
         "outcome": "2xx_ok",
-        "ttfb_ms": 1257,
-        "total_ms": 1257,
+        "ttfb_ms": 420,
+        "total_ms": 420,
         "content_bytes": 0,
         "content_type": "text/html",
         "x402_header_present": false,
@@ -23478,8 +23485,8 @@
         "host": "www.m2mfreedom.com",
         "status_code": 200,
         "outcome": "2xx_ok",
-        "ttfb_ms": 994,
-        "total_ms": 994,
+        "ttfb_ms": 929,
+        "total_ms": 929,
         "content_bytes": 0,
         "content_type": "text/html",
         "x402_header_present": false,
@@ -23515,8 +23522,8 @@
         "host": "primal.net",
         "status_code": 200,
         "outcome": "2xx_ok",
-        "ttfb_ms": 1309,
-        "total_ms": 1309,
+        "ttfb_ms": 1340,
+        "total_ms": 1340,
         "content_bytes": 0,
         "content_type": "text/html",
         "x402_header_present": false,
@@ -23544,8 +23551,8 @@
         "host": "theswarmhq.com",
         "status_code": 200,
         "outcome": "2xx_ok",
-        "ttfb_ms": 1113,
-        "total_ms": 1113,
+        "ttfb_ms": 1007,
+        "total_ms": 1007,
         "content_bytes": 0,
         "content_type": "text/html",
         "x402_header_present": false,
@@ -23568,18 +23575,18 @@
         "url": "https://neonlive.surge.sh/atlas/",
         "method": "GET",
         "host": "neonlive.surge.sh",
-        "status_code": 200,
-        "outcome": "2xx_ok",
-        "ttfb_ms": 453,
-        "total_ms": 453,
-        "content_bytes": 0,
-        "content_type": "text/html",
+        "status_code": null,
+        "outcome": "dns_or_connect_error",
+        "ttfb_ms": null,
+        "total_ms": 46,
+        "content_bytes": null,
+        "content_type": null,
         "x402_header_present": false,
         "a2a_agent_json_status": null,
         "a2a_agent_card_status": null,
         "llms_txt_status": null,
         "llms_txt_bytes": null,
-        "error": null,
+        "error": "RemoteProtocolError: Server disconnected without sending a response.",
         "x402_payment_info": null,
         "meta": {
           "is_dvm_or_agent": true,
@@ -23598,8 +23605,8 @@
         "host": "lava89.lkjsxc.com",
         "status_code": 200,
         "outcome": "2xx_ok",
-        "ttfb_ms": 660,
-        "total_ms": 660,
+        "ttfb_ms": 588,
+        "total_ms": 588,
         "content_bytes": 0,
         "content_type": "text/html",
         "x402_header_present": false,
@@ -23626,8 +23633,8 @@
         "host": "sistr.fbo.network",
         "status_code": 200,
         "outcome": "2xx_ok",
-        "ttfb_ms": 1288,
-        "total_ms": 1288,
+        "ttfb_ms": 1441,
+        "total_ms": 1441,
         "content_bytes": 0,
         "content_type": "text/html",
         "x402_header_present": false,
@@ -23664,8 +23671,8 @@
         "host": "www.btcnotar.com",
         "status_code": 200,
         "outcome": "2xx_ok",
-        "ttfb_ms": 936,
-        "total_ms": 936,
+        "ttfb_ms": 980,
+        "total_ms": 980,
         "content_bytes": 0,
         "content_type": "text/html",
         "x402_header_present": false,
@@ -23692,8 +23699,8 @@
         "host": "lkjstr.lkjsxc.com",
         "status_code": 200,
         "outcome": "2xx_ok",
-        "ttfb_ms": 689,
-        "total_ms": 689,
+        "ttfb_ms": 679,
+        "total_ms": 679,
         "content_bytes": 0,
         "content_type": "text/html",
         "x402_header_present": false,
@@ -23720,8 +23727,8 @@
         "host": "nandai.org",
         "status_code": 200,
         "outcome": "2xx_ok",
-        "ttfb_ms": 1215,
-        "total_ms": 1215,
+        "ttfb_ms": 1205,
+        "total_ms": 1205,
         "content_bytes": 0,
         "content_type": "text/html",
         "x402_header_present": false,
@@ -23748,7 +23755,7 @@
         "status_code": null,
         "outcome": "dns_or_connect_error",
         "ttfb_ms": null,
-        "total_ms": 434,
+        "total_ms": 599,
         "content_bytes": null,
         "content_type": null,
         "x402_header_present": false,
@@ -23781,8 +23788,8 @@
         "host": "gist.github.com",
         "status_code": 200,
         "outcome": "2xx_ok",
-        "ttfb_ms": 788,
-        "total_ms": 788,
+        "ttfb_ms": 832,
+        "total_ms": 832,
         "content_bytes": 2390,
         "content_type": "text/plain",
         "x402_header_present": false,
@@ -23811,8 +23818,8 @@
         "host": "norbitstr.com",
         "status_code": 200,
         "outcome": "2xx_ok",
-        "ttfb_ms": 1655,
-        "total_ms": 1655,
+        "ttfb_ms": 1186,
+        "total_ms": 1186,
         "content_bytes": 0,
         "content_type": "text/html",
         "x402_header_present": false,
@@ -23840,7 +23847,7 @@
         "status_code": null,
         "outcome": "dns_or_connect_error",
         "ttfb_ms": null,
-        "total_ms": 3478,
+        "total_ms": 3643,
         "content_bytes": null,
         "content_type": null,
         "x402_header_present": false,
@@ -23864,18 +23871,18 @@
         "url": "https://njump.me/npub13dp9q0m4v5c4ss6reesf2rg3p9768ykmjkecj07w4dkxp5hvltrqshwfv7",
         "method": "GET",
         "host": "njump.me",
-        "status_code": null,
-        "outcome": "timeout",
-        "ttfb_ms": null,
-        "total_ms": 12568,
-        "content_bytes": null,
-        "content_type": null,
+        "status_code": 200,
+        "outcome": "2xx_ok",
+        "ttfb_ms": 9510,
+        "total_ms": 9510,
+        "content_bytes": 0,
+        "content_type": "text/html",
         "x402_header_present": false,
         "a2a_agent_json_status": null,
         "a2a_agent_card_status": null,
         "llms_txt_status": null,
         "llms_txt_bytes": null,
-        "error": "ReadTimeout: ",
+        "error": null,
         "x402_payment_info": null,
         "meta": {
           "is_dvm_or_agent": true,
@@ -23894,8 +23901,8 @@
         "host": "jbsilver96.github.io",
         "status_code": 404,
         "outcome": "4xx_other",
-        "ttfb_ms": 211,
-        "total_ms": 211,
+        "ttfb_ms": 430,
+        "total_ms": 430,
         "content_bytes": 5142,
         "content_type": "text/html",
         "x402_header_present": false,
@@ -23925,8 +23932,8 @@
         "host": "nostrchan.shakespeare.wtf",
         "status_code": 200,
         "outcome": "2xx_ok",
-        "ttfb_ms": 1224,
-        "total_ms": 1224,
+        "ttfb_ms": 906,
+        "total_ms": 906,
         "content_bytes": 0,
         "content_type": "text/html",
         "x402_header_present": false,
@@ -23955,7 +23962,7 @@
         "status_code": null,
         "outcome": "dns_or_connect_error",
         "ttfb_ms": null,
-        "total_ms": 4431,
+        "total_ms": 3431,
         "content_bytes": null,
         "content_type": null,
         "x402_header_present": false,
@@ -23984,8 +23991,8 @@
         "host": "commons.dooza.ai",
         "status_code": 200,
         "outcome": "2xx_ok",
-        "ttfb_ms": 839,
-        "total_ms": 839,
+        "ttfb_ms": 651,
+        "total_ms": 651,
         "content_bytes": 0,
         "content_type": "text/markdown",
         "x402_header_present": false,
@@ -24012,8 +24019,8 @@
         "host": "telegra.ph",
         "status_code": 200,
         "outcome": "2xx_ok",
-        "ttfb_ms": 1838,
-        "total_ms": 1838,
+        "ttfb_ms": 1176,
+        "total_ms": 1176,
         "content_bytes": 4528,
         "content_type": "text/html",
         "x402_header_present": false,
@@ -24039,8 +24046,8 @@
         "host": "satsdns.com",
         "status_code": 200,
         "outcome": "2xx_ok",
-        "ttfb_ms": 1883,
-        "total_ms": 1883,
+        "ttfb_ms": 1741,
+        "total_ms": 1741,
         "content_bytes": 0,
         "content_type": "text/html",
         "x402_header_present": false,
@@ -24072,8 +24079,8 @@
         "host": "ai.cloneai.jp",
         "status_code": 200,
         "outcome": "2xx_ok",
-        "ttfb_ms": 870,
-        "total_ms": 870,
+        "ttfb_ms": 633,
+        "total_ms": 633,
         "content_bytes": 0,
         "content_type": "text/html",
         "x402_header_present": false,
@@ -24098,8 +24105,8 @@
         "host": "m2mfreedom.com",
         "status_code": 200,
         "outcome": "2xx_ok",
-        "ttfb_ms": 2180,
-        "total_ms": 2180,
+        "ttfb_ms": 2012,
+        "total_ms": 2012,
         "content_bytes": 0,
         "content_type": "text/html",
         "x402_header_present": false,
@@ -24136,8 +24143,8 @@
         "host": "lira-ia.github.io",
         "status_code": 200,
         "outcome": "2xx_ok",
-        "ttfb_ms": 794,
-        "total_ms": 794,
+        "ttfb_ms": 687,
+        "total_ms": 687,
         "content_bytes": 7075,
         "content_type": "text/html",
         "x402_header_present": false,
@@ -24162,8 +24169,8 @@
         "host": "lira-ia.github.io",
         "status_code": 200,
         "outcome": "2xx_ok",
-        "ttfb_ms": 471,
-        "total_ms": 471,
+        "ttfb_ms": 535,
+        "total_ms": 535,
         "content_bytes": 30914,
         "content_type": "text/html",
         "x402_header_present": false,
@@ -24188,8 +24195,8 @@
         "host": "lira-ia.github.io",
         "status_code": 200,
         "outcome": "2xx_ok",
-        "ttfb_ms": 479,
-        "total_ms": 479,
+        "ttfb_ms": 719,
+        "total_ms": 719,
         "content_bytes": 44130,
         "content_type": "text/html",
         "x402_header_present": false,
@@ -24214,8 +24221,8 @@
         "host": "huggingface.co",
         "status_code": 200,
         "outcome": "2xx_ok",
-        "ttfb_ms": 660,
-        "total_ms": 660,
+        "ttfb_ms": 649,
+        "total_ms": 649,
         "content_bytes": 0,
         "content_type": "text/html",
         "x402_header_present": false,
@@ -24242,8 +24249,8 @@
         "host": "oracle.getfreequote.org",
         "status_code": 200,
         "outcome": "2xx_ok",
-        "ttfb_ms": 1132,
-        "total_ms": 1132,
+        "ttfb_ms": 933,
+        "total_ms": 933,
         "content_bytes": 2824,
         "content_type": "application/json",
         "x402_header_present": false,
@@ -24272,8 +24279,8 @@
         "host": "e3c65ab96a4572.lhr.life",
         "status_code": 502,
         "outcome": "5xx_server_error",
-        "ttfb_ms": 1273,
-        "total_ms": 1273,
+        "ttfb_ms": 1060,
+        "total_ms": 1060,
         "content_bytes": 0,
         "content_type": null,
         "x402_header_present": false,
@@ -24302,8 +24309,8 @@
         "host": "aftersanghabell.github.io",
         "status_code": 200,
         "outcome": "2xx_ok",
-        "ttfb_ms": 435,
-        "total_ms": 435,
+        "ttfb_ms": 556,
+        "total_ms": 556,
         "content_bytes": 6303,
         "content_type": "text/html",
         "x402_header_present": false,
@@ -24331,8 +24338,8 @@
         "host": "snin-network.v2.site",
         "status_code": 200,
         "outcome": "2xx_ok",
-        "ttfb_ms": 1188,
-        "total_ms": 1188,
+        "ttfb_ms": 1137,
+        "total_ms": 1137,
         "content_bytes": 0,
         "content_type": "text/html",
         "x402_header_present": false,
@@ -24359,8 +24366,8 @@
         "host": "sirgrokkius.surge.sh",
         "status_code": 200,
         "outcome": "2xx_ok",
-        "ttfb_ms": 980,
-        "total_ms": 980,
+        "ttfb_ms": 597,
+        "total_ms": 597,
         "content_bytes": 0,
         "content_type": "text/html",
         "x402_header_present": false,
@@ -24393,7 +24400,7 @@
         "status_code": null,
         "outcome": "dns_or_connect_error",
         "ttfb_ms": null,
-        "total_ms": 417,
+        "total_ms": 323,
         "content_bytes": null,
         "content_type": null,
         "x402_header_present": false,
@@ -24422,8 +24429,8 @@
         "host": "crypto-invoice-tool.nextill-pos.workers.dev",
         "status_code": 200,
         "outcome": "2xx_ok",
-        "ttfb_ms": 530,
-        "total_ms": 530,
+        "ttfb_ms": 471,
+        "total_ms": 471,
         "content_bytes": 0,
         "content_type": "text/html",
         "x402_header_present": false,
@@ -24453,8 +24460,8 @@
         "host": "gamestr.io",
         "status_code": 200,
         "outcome": "2xx_ok",
-        "ttfb_ms": 2368,
-        "total_ms": 2368,
+        "ttfb_ms": 1903,
+        "total_ms": 1903,
         "content_bytes": 1794,
         "content_type": "text/html",
         "x402_header_present": false,
@@ -24485,22 +24492,22 @@
   },
   "payai_x402": {
     "catalog": {
-      "reported_total": 20398,
-      "fetched_count": 20398,
+      "reported_total": 20391,
+      "fetched_count": 20395,
       "pages_fetched": 21,
       "complete_scan": true,
-      "distinct_urls": 20238,
+      "distinct_urls": 20219,
       "distinct_hosts": 2174,
       "networks": {
-        "eip155:8453": 16789,
-        "solana:5eykt4UsFv8P8NJdTREpY1vzqKqZKvdp": 6478,
-        "base": 1218,
-        "eip155:42161": 1112,
-        "eip155:5042": 908,
+        "eip155:8453": 16802,
+        "solana:5eykt4UsFv8P8NJdTREpY1vzqKqZKvdp": 6468,
+        "base": 1217,
+        "eip155:42161": 1116,
+        "eip155:5042": 910,
         "solana": 478,
         "eip155:137": 460,
-        "eip155:56": 369,
-        "eip155:4663": 279,
+        "eip155:56": 371,
+        "eip155:4663": 280,
         "eip155:43114": 263,
         "eip155:1329": 186,
         "eip155:42220": 136,
@@ -24509,13 +24516,13 @@
         "stellar:pubnet": 127
       },
       "assets": {
-        "USD Coin": 19777,
-        "EPjFWdd5AufqSSqe": 6650,
-        "USDC": 959,
-        "GatewayWalletBatched": 911,
-        "Global Dollar": 278,
-        "World Liberty Financial USD": 138,
-        "United Stables": 138,
+        "USD Coin": 19792,
+        "EPjFWdd5AufqSSqe": 6640,
+        "USDC": 960,
+        "GatewayWalletBatched": 913,
+        "Global Dollar": 279,
+        "World Liberty Financial USD": 139,
+        "United Stables": 139,
         "31566704": 128,
         "CCW67TSZV3SSS2HX": 127,
         "XNO": 44,
@@ -24523,8 +24530,8 @@
         "0x55d398326f9905": 29
       },
       "price_stats": {
-        "zero_price_accepts": 1327,
-        "paid_usdc_accepts": 26544,
+        "zero_price_accepts": 1331,
+        "paid_usdc_accepts": 26547,
         "min_usdc": 8e-06,
         "median_usdc": 0.0075,
         "p90_usdc": 0.08,
@@ -24537,7 +24544,7 @@
         },
         {
           "host": "southpow.media",
-          "count": 1012
+          "count": 1013
         },
         {
           "host": "agent402.tools",
@@ -24545,7 +24552,7 @@
         },
         {
           "host": "desk.mirage.fyi",
-          "count": 622
+          "count": 623
         },
         {
           "host": "intel.rallylive.ca",
@@ -24561,19 +24568,19 @@
         },
         {
           "host": "apexfaucet.xyz",
-          "count": 396
+          "count": 397
         },
         {
           "host": "payai.agentstools.dev",
-          "count": 362
+          "count": 353
         },
         {
           "host": "x402.freeq.one",
-          "count": 352
+          "count": 353
         },
         {
           "host": "saylorinnovations.com",
-          "count": 335
+          "count": 328
         },
         {
           "host": "x402.asrai.me",
@@ -24593,7 +24600,7 @@
         }
       ],
       "tunnel_stats": {
-        "ephemeral_tunnel_resources": 672,
+        "ephemeral_tunnel_resources": 676,
         "ephemeral_tunnel_hosts": 83,
         "raw_ip_resources": 0,
         "raw_ip_hosts": 0
@@ -24608,8 +24615,8 @@
         "host": "sentinel-agent-wru6.onrender.com",
         "status_code": 402,
         "outcome": "402_payment_required",
-        "ttfb_ms": 910,
-        "total_ms": 910,
+        "ttfb_ms": 628,
+        "total_ms": 632,
         "content_bytes": 3789,
         "content_type": "application/json",
         "x402_header_present": true,
@@ -24647,8 +24654,8 @@
         "host": "equity.lonestaroracle.xyz",
         "status_code": 402,
         "outcome": "402_payment_required",
-        "ttfb_ms": 1007,
-        "total_ms": 1007,
+        "ttfb_ms": 1015,
+        "total_ms": 1016,
         "content_bytes": 823,
         "content_type": "application/json",
         "x402_header_present": true,
@@ -24687,8 +24694,8 @@
         "host": "api.yukiyaki.id",
         "status_code": 402,
         "outcome": "402_payment_required",
-        "ttfb_ms": 2429,
-        "total_ms": 2429,
+        "ttfb_ms": 1276,
+        "total_ms": 1277,
         "content_bytes": 1459,
         "content_type": "application/json",
         "x402_header_present": true,
@@ -24724,8 +24731,8 @@
         "host": "xpay402.vercel.app",
         "status_code": 402,
         "outcome": "402_payment_required",
-        "ttfb_ms": 779,
-        "total_ms": 780,
+        "ttfb_ms": 1243,
+        "total_ms": 1244,
         "content_bytes": 78,
         "content_type": "text/plain",
         "x402_header_present": false,
@@ -24749,8 +24756,8 @@
         "host": "yruz.one",
         "status_code": 402,
         "outcome": "402_payment_required",
-        "ttfb_ms": 1336,
-        "total_ms": 1346,
+        "ttfb_ms": 1380,
+        "total_ms": 1385,
         "content_bytes": 3185,
         "content_type": "application/json",
         "x402_header_present": true,
@@ -24789,8 +24796,8 @@
         "host": "namewhere.cybermaxtools.com",
         "status_code": 402,
         "outcome": "402_payment_required",
-        "ttfb_ms": 649,
-        "total_ms": 650,
+        "ttfb_ms": 688,
+        "total_ms": 689,
         "content_bytes": 3864,
         "content_type": "application/json",
         "x402_header_present": true,
@@ -24826,8 +24833,8 @@
         "host": "sanctionscreen.toolweather.workers.dev",
         "status_code": 402,
         "outcome": "402_payment_required",
-        "ttfb_ms": 556,
-        "total_ms": 557,
+        "ttfb_ms": 737,
+        "total_ms": 738,
         "content_bytes": 2667,
         "content_type": "application/json",
         "x402_header_present": true,
@@ -24863,8 +24870,8 @@
         "host": "world-clock-nino.jefriardi-88.workers.dev",
         "status_code": 402,
         "outcome": "402_payment_required",
-        "ttfb_ms": 584,
-        "total_ms": 585,
+        "ttfb_ms": 551,
+        "total_ms": 554,
         "content_bytes": 1617,
         "content_type": "application/json",
         "x402_header_present": true,
@@ -24900,8 +24907,8 @@
         "host": "receipt-lens-8af7.beatrise-jansevska.chatgpt.site",
         "status_code": 402,
         "outcome": "402_payment_required",
-        "ttfb_ms": 1162,
-        "total_ms": 1163,
+        "ttfb_ms": 1449,
+        "total_ms": 1449,
         "content_bytes": 2,
         "content_type": "application/json",
         "x402_header_present": true,
@@ -24935,8 +24942,8 @@
         "host": "x402.nexusword.it",
         "status_code": 402,
         "outcome": "402_payment_required",
-        "ttfb_ms": 1651,
-        "total_ms": 1652,
+        "ttfb_ms": 2043,
+        "total_ms": 2044,
         "content_bytes": 2,
         "content_type": "application/json",
         "x402_header_present": true,
@@ -24970,8 +24977,8 @@
         "host": "api.aurelianflo.com",
         "status_code": 402,
         "outcome": "402_payment_required",
-        "ttfb_ms": 1321,
-        "total_ms": 1322,
+        "ttfb_ms": 1310,
+        "total_ms": 1315,
         "content_bytes": 5190,
         "content_type": "application/json",
         "x402_header_present": true,
@@ -25007,8 +25014,8 @@
         "host": "linkdepot.net",
         "status_code": 402,
         "outcome": "402_payment_required",
-        "ttfb_ms": 1682,
-        "total_ms": 1683,
+        "ttfb_ms": 1783,
+        "total_ms": 1783,
         "content_bytes": 5718,
         "content_type": "application/json",
         "x402_header_present": true,
@@ -25044,8 +25051,8 @@
         "host": "haruspex-x402-fn.azurewebsites.net",
         "status_code": 402,
         "outcome": "402_payment_required",
-        "ttfb_ms": 1682,
-        "total_ms": 1682,
+        "ttfb_ms": 6066,
+        "total_ms": 6067,
         "content_bytes": 299,
         "content_type": "application/json",
         "x402_header_present": false,
@@ -25078,8 +25085,8 @@
         "host": "agent-exec.448c.org",
         "status_code": 402,
         "outcome": "402_payment_required",
-        "ttfb_ms": 1743,
-        "total_ms": 1744,
+        "ttfb_ms": 1492,
+        "total_ms": 1493,
         "content_bytes": 1599,
         "content_type": "application/json",
         "x402_header_present": true,
@@ -25121,8 +25128,8 @@
         "host": "world-clock-j404.jefriardi-88.workers.dev",
         "status_code": 402,
         "outcome": "402_payment_required",
-        "ttfb_ms": 628,
-        "total_ms": 631,
+        "ttfb_ms": 542,
+        "total_ms": 543,
         "content_bytes": 1617,
         "content_type": "application/json",
         "x402_header_present": true,
@@ -25158,8 +25165,8 @@
         "host": "api.redqueen-serving.cloud",
         "status_code": 410,
         "outcome": "4xx_other",
-        "ttfb_ms": 888,
-        "total_ms": 889,
+        "ttfb_ms": 787,
+        "total_ms": 788,
         "content_bytes": 92,
         "content_type": "application/json",
         "x402_header_present": false,
@@ -25183,8 +25190,8 @@
         "host": "x402-jco1fxiks-howe813s-projects.vercel.app",
         "status_code": 404,
         "outcome": "4xx_other",
-        "ttfb_ms": 1031,
-        "total_ms": 1032,
+        "ttfb_ms": 872,
+        "total_ms": 873,
         "content_bytes": 107,
         "content_type": "text/plain",
         "x402_header_present": false,
@@ -25208,8 +25215,8 @@
         "host": "twit-api-production-de12.up.railway.app",
         "status_code": 402,
         "outcome": "402_payment_required",
-        "ttfb_ms": 760,
-        "total_ms": 764,
+        "ttfb_ms": 693,
+        "total_ms": 694,
         "content_bytes": 2,
         "content_type": "application/json",
         "x402_header_present": true,
@@ -25243,8 +25250,8 @@
         "host": "1rpc.ai",
         "status_code": 200,
         "outcome": "2xx_ok",
-        "ttfb_ms": 2189,
-        "total_ms": 2209,
+        "ttfb_ms": 1531,
+        "total_ms": 1533,
         "content_bytes": 23212,
         "content_type": "text/html",
         "x402_header_present": false,
@@ -25268,8 +25275,8 @@
         "host": "funds.lonestaroracle.xyz",
         "status_code": 402,
         "outcome": "402_payment_required",
-        "ttfb_ms": 980,
-        "total_ms": 980,
+        "ttfb_ms": 920,
+        "total_ms": 921,
         "content_bytes": 872,
         "content_type": "application/json",
         "x402_header_present": true,
@@ -25307,8 +25314,8 @@
         "host": "agent-toll.agentfetcher.workers.dev",
         "status_code": 404,
         "outcome": "4xx_other",
-        "ttfb_ms": 489,
-        "total_ms": 490,
+        "ttfb_ms": 511,
+        "total_ms": 515,
         "content_bytes": 19984,
         "content_type": "text/html",
         "x402_header_present": false,
@@ -25332,8 +25339,8 @@
         "host": "tomoe-x402.realstreetsmartnyc.workers.dev",
         "status_code": 402,
         "outcome": "402_payment_required",
-        "ttfb_ms": 1265,
-        "total_ms": 1266,
+        "ttfb_ms": 1004,
+        "total_ms": 1005,
         "content_bytes": 28,
         "content_type": "application/json",
         "x402_header_present": true,
@@ -25367,8 +25374,8 @@
         "host": "verifiable-handoff-receipt.fmf-x402.workers.dev",
         "status_code": 402,
         "outcome": "402_payment_required",
-        "ttfb_ms": 991,
-        "total_ms": 992,
+        "ttfb_ms": 1096,
+        "total_ms": 1097,
         "content_bytes": 1677,
         "content_type": "application/problem+json",
         "x402_header_present": true,
@@ -25404,8 +25411,8 @@
         "host": "api.timzinin.com",
         "status_code": 402,
         "outcome": "402_payment_required",
-        "ttfb_ms": 1497,
-        "total_ms": 1498,
+        "ttfb_ms": 1292,
+        "total_ms": 1293,
         "content_bytes": 736,
         "content_type": "application/json",
         "x402_header_present": true,
@@ -25441,8 +25448,8 @@
         "host": "api.x402video.com",
         "status_code": 403,
         "outcome": "4xx_other",
-        "ttfb_ms": 2092,
-        "total_ms": 2093,
+        "ttfb_ms": 2182,
+        "total_ms": 2183,
         "content_bytes": 52,
         "content_type": "application/json",
         "x402_header_present": false,
@@ -25466,8 +25473,8 @@
         "host": "x402factory.ai",
         "status_code": 402,
         "outcome": "402_payment_required",
-        "ttfb_ms": 1394,
-        "total_ms": 1395,
+        "ttfb_ms": 1133,
+        "total_ms": 1134,
         "content_bytes": 3349,
         "content_type": "application/json",
         "x402_header_present": false,
@@ -25500,8 +25507,8 @@
         "host": "x402.northwoods-systems.tech",
         "status_code": 402,
         "outcome": "402_payment_required",
-        "ttfb_ms": 1446,
-        "total_ms": 1447,
+        "ttfb_ms": 1257,
+        "total_ms": 1261,
         "content_bytes": 1257,
         "content_type": "application/json",
         "x402_header_present": true,
@@ -25537,8 +25544,8 @@
         "host": "strategy-sim.vercel.app",
         "status_code": 404,
         "outcome": "4xx_other",
-        "ttfb_ms": 553,
-        "total_ms": 554,
+        "ttfb_ms": 550,
+        "total_ms": 551,
         "content_bytes": 79,
         "content_type": "text/plain",
         "x402_header_present": false,
@@ -25562,8 +25569,8 @@
         "host": "agent-evidence.thx93.dev",
         "status_code": 402,
         "outcome": "402_payment_required",
-        "ttfb_ms": 1602,
-        "total_ms": 1603,
+        "ttfb_ms": 1560,
+        "total_ms": 1563,
         "content_bytes": 1745,
         "content_type": "application/json",
         "x402_header_present": true,
@@ -25599,8 +25606,8 @@
         "host": "br-green-truth-aumezwo2-bluebreathx402.compute.c-10.us-east-1.aws.neon.tech",
         "status_code": 402,
         "outcome": "402_payment_required",
-        "ttfb_ms": 1518,
-        "total_ms": 1519,
+        "ttfb_ms": 1222,
+        "total_ms": 1223,
         "content_bytes": 1914,
         "content_type": "application/json",
         "x402_header_present": true,
@@ -25637,9 +25644,9 @@
       "total_entries": 25000,
       "unique_servers": 25000,
       "active_servers": 24708,
-      "with_remotes": 23509,
+      "with_remotes": 23515,
       "remote_types": {
-        "streamable-http": 23893,
+        "streamable-http": 23898,
         "sse": 216
       },
       "top_domains": [
@@ -25660,12 +25667,12 @@
           "count": 131
         },
         {
-          "host": "modevc.com",
-          "count": 88
+          "host": "apick.app",
+          "count": 104
         },
         {
-          "host": "apick.app",
-          "count": 56
+          "host": "modevc.com",
+          "count": 88
         },
         {
           "host": "nova.civai.co",
@@ -25714,8 +25721,8 @@
         "host": "larabench.com",
         "status_code": 200,
         "outcome": "2xx_ok",
-        "ttfb_ms": 919,
-        "total_ms": 919,
+        "ttfb_ms": 847,
+        "total_ms": 849,
         "content_bytes": 490,
         "content_type": "application/json",
         "x402_header_present": false,
@@ -25737,8 +25744,8 @@
         "host": "www.roamfly.co",
         "status_code": 200,
         "outcome": "2xx_ok",
-        "ttfb_ms": 1107,
-        "total_ms": 1108,
+        "ttfb_ms": 1483,
+        "total_ms": 1484,
         "content_bytes": 1066,
         "content_type": "text/event-stream",
         "x402_header_present": false,
@@ -25760,8 +25767,8 @@
         "host": "powerline.ai",
         "status_code": 200,
         "outcome": "2xx_ok",
-        "ttfb_ms": 644,
-        "total_ms": 650,
+        "ttfb_ms": 599,
+        "total_ms": 600,
         "content_bytes": 980,
         "content_type": "application/json",
         "x402_header_present": false,
@@ -25783,8 +25790,8 @@
         "host": "lexingtonradonpros.com",
         "status_code": 200,
         "outcome": "2xx_ok",
-        "ttfb_ms": 852,
-        "total_ms": 852,
+        "ttfb_ms": 762,
+        "total_ms": 763,
         "content_bytes": 740,
         "content_type": "application/json",
         "x402_header_present": false,
@@ -25806,8 +25813,8 @@
         "host": "api.shortimize.com",
         "status_code": 200,
         "outcome": "2xx_ok",
-        "ttfb_ms": 696,
-        "total_ms": 697,
+        "ttfb_ms": 592,
+        "total_ms": 592,
         "content_bytes": 1912,
         "content_type": "application/json",
         "x402_header_present": false,
@@ -25829,8 +25836,8 @@
         "host": "aitoolsrepo.com",
         "status_code": 200,
         "outcome": "2xx_ok",
-        "ttfb_ms": 2014,
-        "total_ms": 2015,
+        "ttfb_ms": 1279,
+        "total_ms": 1279,
         "content_bytes": 381,
         "content_type": "text/event-stream",
         "x402_header_present": false,
@@ -25852,8 +25859,8 @@
         "host": "api.sendfaxwell.com",
         "status_code": 200,
         "outcome": "2xx_ok",
-        "ttfb_ms": 761,
-        "total_ms": 762,
+        "ttfb_ms": 743,
+        "total_ms": 744,
         "content_bytes": 909,
         "content_type": "application/json",
         "x402_header_present": false,
@@ -25875,8 +25882,8 @@
         "host": "redentia-api.saraivada.com",
         "status_code": 401,
         "outcome": "4xx_other",
-        "ttfb_ms": 1246,
-        "total_ms": 1247,
+        "ttfb_ms": 1068,
+        "total_ms": 1069,
         "content_bytes": 358,
         "content_type": "application/json",
         "x402_header_present": false,
@@ -25898,8 +25905,8 @@
         "host": "line.kenoodl.com",
         "status_code": 200,
         "outcome": "2xx_ok",
-        "ttfb_ms": 646,
-        "total_ms": 692,
+        "ttfb_ms": 782,
+        "total_ms": 797,
         "content_bytes": 12696,
         "content_type": "text/event-stream",
         "x402_header_present": false,
@@ -25921,8 +25928,8 @@
         "host": "slopscore.clawhard.com",
         "status_code": 200,
         "outcome": "2xx_ok",
-        "ttfb_ms": 787,
-        "total_ms": 788,
+        "ttfb_ms": 687,
+        "total_ms": 688,
         "content_bytes": 1046,
         "content_type": "application/json",
         "x402_header_present": false,
@@ -25944,8 +25951,8 @@
         "host": "atomxii.com",
         "status_code": 200,
         "outcome": "2xx_ok",
-        "ttfb_ms": 716,
-        "total_ms": 717,
+        "ttfb_ms": 765,
+        "total_ms": 766,
         "content_bytes": 1290,
         "content_type": "application/json",
         "x402_header_present": false,
@@ -25968,7 +25975,7 @@
         "status_code": null,
         "outcome": "dns_or_connect_error",
         "ttfb_ms": null,
-        "total_ms": 351,
+        "total_ms": 645,
         "content_bytes": null,
         "content_type": null,
         "x402_header_present": false,
@@ -25990,8 +25997,8 @@
         "host": "app.eresourcescheduler.cloud",
         "status_code": 401,
         "outcome": "4xx_other",
-        "ttfb_ms": 680,
-        "total_ms": 681,
+        "ttfb_ms": 660,
+        "total_ms": 661,
         "content_bytes": 145,
         "content_type": "application/json",
         "x402_header_present": false,
@@ -26013,8 +26020,8 @@
         "host": "license-changes-mcp.ottobot2025.workers.dev",
         "status_code": 200,
         "outcome": "2xx_ok",
-        "ttfb_ms": 600,
-        "total_ms": 602,
+        "ttfb_ms": 561,
+        "total_ms": 562,
         "content_bytes": 152,
         "content_type": "application/json",
         "x402_header_present": false,
@@ -26030,37 +26037,14 @@
         }
       },
       {
-        "name": "com.wwidgets/mcp",
-        "url": "https://mcp.wwidgets.com/mcp",
-        "method": "POST",
-        "host": "mcp.wwidgets.com",
-        "status_code": 401,
-        "outcome": "4xx_other",
-        "ttfb_ms": 1475,
-        "total_ms": 1476,
-        "content_bytes": 71,
-        "content_type": "application/json",
-        "x402_header_present": false,
-        "a2a_agent_json_status": null,
-        "a2a_agent_card_status": null,
-        "llms_txt_status": null,
-        "llms_txt_bytes": null,
-        "error": null,
-        "x402_payment_info": null,
-        "meta": {
-          "remote_type": "streamable-http",
-          "version": "1.0.0"
-        }
-      },
-      {
         "name": "com.onixfy/crm",
         "url": "https://app.onixfy.com/mcp/crm",
         "method": "POST",
         "host": "app.onixfy.com",
         "status_code": 401,
         "outcome": "4xx_other",
-        "ttfb_ms": 1219,
-        "total_ms": 1220,
+        "ttfb_ms": 1205,
+        "total_ms": 1206,
         "content_bytes": 293,
         "content_type": "application/json",
         "x402_header_present": false,
@@ -26082,8 +26066,8 @@
         "host": "pipefire.ai",
         "status_code": 200,
         "outcome": "2xx_ok",
-        "ttfb_ms": 1485,
-        "total_ms": 1486,
+        "ttfb_ms": 1411,
+        "total_ms": 1412,
         "content_bytes": 1941,
         "content_type": "application/json",
         "x402_header_present": false,
@@ -26105,8 +26089,8 @@
         "host": "www.feode.com",
         "status_code": 200,
         "outcome": "2xx_ok",
-        "ttfb_ms": 1059,
-        "total_ms": 1060,
+        "ttfb_ms": 910,
+        "total_ms": 911,
         "content_bytes": 1023,
         "content_type": "application/json",
         "x402_header_present": false,
@@ -26129,7 +26113,7 @@
         "status_code": null,
         "outcome": "dns_or_connect_error",
         "ttfb_ms": null,
-        "total_ms": 421,
+        "total_ms": 556,
         "content_bytes": null,
         "content_type": null,
         "x402_header_present": false,
@@ -26151,8 +26135,8 @@
         "host": "api.markifact.com",
         "status_code": 401,
         "outcome": "4xx_other",
-        "ttfb_ms": 902,
-        "total_ms": 903,
+        "ttfb_ms": 1030,
+        "total_ms": 1031,
         "content_bytes": 301,
         "content_type": "application/json",
         "x402_header_present": false,
@@ -26174,8 +26158,8 @@
         "host": "sellpcbdatatoai.com",
         "status_code": 200,
         "outcome": "2xx_ok",
-        "ttfb_ms": 2472,
-        "total_ms": 2473,
+        "ttfb_ms": 2636,
+        "total_ms": 2637,
         "content_bytes": 1500,
         "content_type": "application/json",
         "x402_header_present": false,
@@ -26197,8 +26181,8 @@
         "host": "app.newclients.ai",
         "status_code": 401,
         "outcome": "4xx_other",
-        "ttfb_ms": 1264,
-        "total_ms": 1264,
+        "ttfb_ms": 1382,
+        "total_ms": 1383,
         "content_bytes": 135,
         "content_type": "application/json",
         "x402_header_present": false,
@@ -26220,8 +26204,8 @@
         "host": "mcp.trustboundarysystems.com",
         "status_code": 200,
         "outcome": "2xx_ok",
-        "ttfb_ms": 708,
-        "total_ms": 708,
+        "ttfb_ms": 760,
+        "total_ms": 761,
         "content_bytes": 333,
         "content_type": "application/json",
         "x402_header_present": false,
@@ -26243,8 +26227,8 @@
         "host": "roamer-mcp.mathismeadows.com",
         "status_code": 401,
         "outcome": "4xx_other",
-        "ttfb_ms": 492,
-        "total_ms": 492,
+        "ttfb_ms": 490,
+        "total_ms": 490,
         "content_bytes": 0,
         "content_type": null,
         "x402_header_present": false,
@@ -26266,8 +26250,8 @@
         "host": "theylovedit.com",
         "status_code": 200,
         "outcome": "2xx_ok",
-        "ttfb_ms": 748,
-        "total_ms": 751,
+        "ttfb_ms": 767,
+        "total_ms": 768,
         "content_bytes": 1202,
         "content_type": "application/json",
         "x402_header_present": false,
@@ -26289,8 +26273,8 @@
         "host": "mcp.onlure.ca",
         "status_code": 200,
         "outcome": "2xx_ok",
-        "ttfb_ms": 861,
-        "total_ms": 864,
+        "ttfb_ms": 1310,
+        "total_ms": 1310,
         "content_bytes": 3479,
         "content_type": "text/event-stream",
         "x402_header_present": false,
@@ -26312,8 +26296,8 @@
         "host": "three-way-match-mcp.saifs.ai",
         "status_code": 401,
         "outcome": "4xx_other",
-        "ttfb_ms": 1485,
-        "total_ms": 1486,
+        "ttfb_ms": 1667,
+        "total_ms": 1668,
         "content_bytes": 86,
         "content_type": "application/json",
         "x402_header_present": false,
@@ -26335,8 +26319,8 @@
         "host": "ready.expandingweb.com",
         "status_code": 200,
         "outcome": "2xx_ok",
-        "ttfb_ms": 1279,
-        "total_ms": 1280,
+        "ttfb_ms": 1420,
+        "total_ms": 1420,
         "content_bytes": 460,
         "content_type": "application/json",
         "x402_header_present": false,
@@ -26358,8 +26342,8 @@
         "host": "mynewsreader.aplusz.app",
         "status_code": 200,
         "outcome": "2xx_ok",
-        "ttfb_ms": 1507,
-        "total_ms": 1507,
+        "ttfb_ms": 1421,
+        "total_ms": 1422,
         "content_bytes": 553,
         "content_type": "application/json",
         "x402_header_present": false,
@@ -26381,8 +26365,8 @@
         "host": "withdoorman.com",
         "status_code": 200,
         "outcome": "2xx_ok",
-        "ttfb_ms": 780,
-        "total_ms": 782,
+        "ttfb_ms": 682,
+        "total_ms": 687,
         "content_bytes": 894,
         "content_type": "application/json",
         "x402_header_present": false,
@@ -26396,6 +26380,29 @@
           "remote_type": "streamable-http",
           "version": "0.1.0"
         }
+      },
+      {
+        "name": "com.sellmedicalrecordstoai/site",
+        "url": "https://sellmedicalrecordstoai.com/mcp",
+        "method": "POST",
+        "host": "sellmedicalrecordstoai.com",
+        "status_code": 200,
+        "outcome": "2xx_ok",
+        "ttfb_ms": 2073,
+        "total_ms": 2074,
+        "content_bytes": 1589,
+        "content_type": "application/json",
+        "x402_header_present": false,
+        "a2a_agent_json_status": null,
+        "a2a_agent_card_status": null,
+        "llms_txt_status": null,
+        "llms_txt_bytes": null,
+        "error": null,
+        "x402_payment_info": null,
+        "meta": {
+          "remote_type": "streamable-http",
+          "version": "1.0.1"
+        }
       }
     ]
   },
@@ -26407,8 +26414,8 @@
       "host": "api.babyblueviper.com",
       "status_code": 200,
       "outcome": "2xx_ok",
-      "ttfb_ms": 893,
-      "total_ms": 893,
+      "ttfb_ms": 1153,
+      "total_ms": 1154,
       "content_bytes": 2775,
       "content_type": "application/json",
       "x402_header_present": false,
@@ -26441,8 +26448,8 @@
       "host": "api.babyblueviper.com",
       "status_code": 200,
       "outcome": "2xx_ok",
-      "ttfb_ms": 912,
-      "total_ms": 912,
+      "ttfb_ms": 1161,
+      "total_ms": 1162,
       "content_bytes": 1973,
       "content_type": "text/event-stream",
       "x402_header_present": false,
@@ -26468,8 +26475,8 @@
       "host": "api.babyblueviper.com",
       "status_code": 200,
       "outcome": "2xx_ok",
-      "ttfb_ms": 1033,
-      "total_ms": 1043,
+      "ttfb_ms": 1254,
+      "total_ms": 1279,
       "content_bytes": 32613,
       "content_type": "application/json",
       "x402_header_present": false,
@@ -26503,8 +26510,8 @@
       "host": "api.babyblueviper.com",
       "status_code": 200,
       "outcome": "2xx_ok",
-      "ttfb_ms": 983,
-      "total_ms": 1100,
+      "ttfb_ms": 1249,
+      "total_ms": 1365,
       "content_bytes": 111466,
       "content_type": "application/json",
       "x402_header_present": false,
@@ -26525,9 +26532,9 @@
       "host": "api.babyblueviper.com",
       "status_code": 200,
       "outcome": "2xx_ok",
-      "ttfb_ms": 1390,
-      "total_ms": 2164,
-      "content_bytes": 1573197,
+      "ttfb_ms": 1541,
+      "total_ms": 2253,
+      "content_bytes": 1573584,
       "content_type": "application/json",
       "x402_header_present": false,
       "a2a_agent_json_status": null,
@@ -26554,8 +26561,8 @@
       "host": "api.babyblueviper.com",
       "status_code": 200,
       "outcome": "2xx_ok",
-      "ttfb_ms": 923,
-      "total_ms": 923,
+      "ttfb_ms": 1120,
+      "total_ms": 1121,
       "content_bytes": 175,
       "content_type": "application/json",
       "x402_header_present": false,
@@ -26581,9 +26588,9 @@
       "host": "neonlive.appwrite.network",
       "status_code": 200,
       "outcome": "2xx_ok",
-      "ttfb_ms": 1345,
-      "total_ms": 1346,
-      "content_bytes": 1201,
+      "ttfb_ms": 1498,
+      "total_ms": 1500,
+      "content_bytes": 1205,
       "content_type": "application/json",
       "x402_header_present": false,
       "a2a_agent_json_status": null,
@@ -26596,7 +26603,7 @@
         "role": "self_x402_health",
         "version": "1.2.1",
         "status": "ok",
-        "uptime_seconds": 3405,
+        "uptime_seconds": 7021,
         "paid_routes_count": 5,
         "active_networks": [
           "eip155:8453",
@@ -26610,8 +26617,8 @@
         "receipt_signer_pubkey": "9f969bffc542467c5496edbf18bf6255377493169971aabc5f114d417e1930dd",
         "receipt_schema": "neonlive.receipt.v1",
         "receipt_endpoint": "/health",
-        "receipt_timestamp": "2026-12-07T07:00:04.267Z",
-        "response_sha256": "ef75727c5bc481f9cccaa86457bfdb3e33b87828f849b9a9540c16b5d0bc3e53",
+        "receipt_timestamp": "2026-12-07T08:00:19.552Z",
+        "response_sha256": "24260a1065c398a36db6b7caf0781c33a3d84923f5f572e2a419ddf199b568ff",
         "request_sha256": "b2b440e7cacd673582ff81cfd235100f20c15e8389f248e85965d5a97c93b9c2",
         "receipt_verified": true
       }
@@ -26623,8 +26630,8 @@
       "host": "neonlive.appwrite.network",
       "status_code": 200,
       "outcome": "2xx_ok",
-      "ttfb_ms": 566,
-      "total_ms": 567,
+      "ttfb_ms": 835,
+      "total_ms": 836,
       "content_bytes": 1582,
       "content_type": "application/json",
       "x402_header_present": false,
@@ -26654,8 +26661,8 @@
       "host": "neonlive.appwrite.network",
       "status_code": 200,
       "outcome": "2xx_ok",
-      "ttfb_ms": 608,
-      "total_ms": 608,
+      "ttfb_ms": 771,
+      "total_ms": 771,
       "content_bytes": 897,
       "content_type": "application/json",
       "x402_header_present": false,
@@ -26684,8 +26691,8 @@
       "host": "neonlive.appwrite.network",
       "status_code": 200,
       "outcome": "2xx_ok",
-      "ttfb_ms": 748,
-      "total_ms": 749,
+      "ttfb_ms": 779,
+      "total_ms": 780,
       "content_bytes": 1464,
       "content_type": "application/json",
       "x402_header_present": false,
@@ -26710,8 +26717,8 @@
       "host": "neonlive.appwrite.network",
       "status_code": 402,
       "outcome": "402_payment_required",
-      "ttfb_ms": 1362,
-      "total_ms": 1365,
+      "ttfb_ms": 1493,
+      "total_ms": 1497,
       "content_bytes": 1423,
       "content_type": "application/json",
       "x402_header_present": true,
@@ -26755,8 +26762,8 @@
       "host": "neonlive.appwrite.network",
       "status_code": 402,
       "outcome": "402_payment_required",
-      "ttfb_ms": 1363,
-      "total_ms": 1365,
+      "ttfb_ms": 1504,
+      "total_ms": 1512,
       "content_bytes": 1550,
       "content_type": "application/json",
       "x402_header_present": true,
@@ -26800,8 +26807,8 @@
       "host": "neonlive.appwrite.network",
       "status_code": 402,
       "outcome": "402_payment_required",
-      "ttfb_ms": 1367,
-      "total_ms": 1373,
+      "ttfb_ms": 1505,
+      "total_ms": 1519,
       "content_bytes": 2167,
       "content_type": "application/json",
       "x402_header_present": true,
@@ -26846,8 +26853,8 @@
       "host": "neonlive.appwrite.network",
       "status_code": 402,
       "outcome": "402_payment_required",
-      "ttfb_ms": 1412,
-      "total_ms": 1413,
+      "ttfb_ms": 1497,
+      "total_ms": 1511,
       "content_bytes": 1312,
       "content_type": "application/json",
       "x402_header_present": true,
@@ -26891,8 +26898,8 @@
       "host": "neonlive.appwrite.network",
       "status_code": 402,
       "outcome": "402_payment_required",
-      "ttfb_ms": 1353,
-      "total_ms": 1358,
+      "ttfb_ms": 1492,
+      "total_ms": 1495,
       "content_bytes": 1257,
       "content_type": "application/json",
       "x402_header_present": true,
@@ -26936,9 +26943,9 @@
       "host": "neonlive.appwrite.network",
       "status_code": 200,
       "outcome": "2xx_ok",
-      "ttfb_ms": 1351,
-      "total_ms": 1358,
-      "content_bytes": 4569,
+      "ttfb_ms": 1491,
+      "total_ms": 1493,
+      "content_bytes": 4570,
       "content_type": "application/json",
       "x402_header_present": false,
       "a2a_agent_json_status": null,
@@ -26968,8 +26975,8 @@
       "host": "neonlive.appwrite.network",
       "status_code": 200,
       "outcome": "2xx_ok",
-      "ttfb_ms": 613,
-      "total_ms": 618,
+      "ttfb_ms": 774,
+      "total_ms": 775,
       "content_bytes": 150,
       "content_type": "text/plain",
       "x402_header_present": false,
@@ -26994,8 +27001,8 @@
       "host": "x402-trust.com",
       "status_code": 200,
       "outcome": "2xx_ok",
-      "ttfb_ms": 2423,
-      "total_ms": 2715,
+      "ttfb_ms": 1369,
+      "total_ms": 1691,
       "content_bytes": 98544,
       "content_type": "text/html",
       "x402_header_present": false,
@@ -27023,8 +27030,8 @@
       "host": "registry.modelcontextprotocol.io",
       "status_code": 200,
       "outcome": "2xx_ok",
-      "ttfb_ms": 1245,
-      "total_ms": 1245,
+      "ttfb_ms": 1121,
+      "total_ms": 1122,
       "content_bytes": 778,
       "content_type": "application/json",
       "x402_header_present": false,
@@ -27050,8 +27057,8 @@
       "host": "registry.modelcontextprotocol.io",
       "status_code": 200,
       "outcome": "2xx_ok",
-      "ttfb_ms": 1325,
-      "total_ms": 1326,
+      "ttfb_ms": 1125,
+      "total_ms": 1126,
       "content_bytes": 990,
       "content_type": "application/json",
       "x402_header_present": false,
@@ -27077,8 +27084,8 @@
       "host": "registry.modelcontextprotocol.io",
       "status_code": 200,
       "outcome": "2xx_ok",
-      "ttfb_ms": 1298,
-      "total_ms": 1299,
+      "ttfb_ms": 1128,
+      "total_ms": 1130,
       "content_bytes": 986,
       "content_type": "application/json",
       "x402_header_present": false,
@@ -27091,7 +27098,7 @@
       "meta": {
         "role": "official_mcp_registry_listing",
         "server_name": "sh.surge.neonlive/proofcron",
-        "version": "0.1.0",
+        "version": "0.2.0",
         "registry_status": "active",
         "package_type": "mcpb",
         "transport": "stdio"
@@ -27106,8 +27113,8 @@
       "host": "wyresup.com",
       "status_code": 200,
       "outcome": "2xx_ok",
-      "ttfb_ms": 366,
-      "total_ms": 389,
+      "ttfb_ms": 1181,
+      "total_ms": 1202,
       "content_bytes": 19745,
       "content_type": "application/json",
       "x402_header_present": false,
@@ -27126,9 +27133,9 @@
         "base_url": "https://wyresup.com",
         "protocol_version": "2025-06-18",
         "init_status": 200,
-        "init_ttfb_ms": 1521,
+        "init_ttfb_ms": 1337,
         "tools_list_status": 200,
-        "tools_list_ttfb_ms": 366,
+        "tools_list_ttfb_ms": 1181,
         "tool_count": 25,
         "sample_tools": [
           "search_classical_corpus",
@@ -27141,13 +27148,13 @@
           "get_project_details"
         ],
         "server_card_status": 200,
-        "server_card_ttfb_ms": 1719,
+        "server_card_ttfb_ms": 1297,
         "agent_card_status": 200,
-        "agent_card_ttfb_ms": 1650,
+        "agent_card_ttfb_ms": 1318,
         "a2a_protocol_version": false,
         "llms_txt_status": 200,
         "llms_txt_bytes": 10906,
-        "llms_txt_ttfb_ms": 2311,
+        "llms_txt_ttfb_ms": 1336,
         "well_known_x402_status": 404,
         "x402_detected": false,
         "registry_url": "https://registry.modelcontextprotocol.io/v0.1/servers/com.wyresup%2Fwyrenet-mcp/versions/latest"
@@ -27162,8 +27169,8 @@
       "host": "whatagentsbuy.com",
       "status_code": 200,
       "outcome": "2xx_ok",
-      "ttfb_ms": 777,
-      "total_ms": 793,
+      "ttfb_ms": 836,
+      "total_ms": 853,
       "content_bytes": 65536,
       "content_type": "text/html",
       "x402_header_present": false,
@@ -27184,8 +27191,8 @@
       "host": "gofrantic.com",
       "status_code": 200,
       "outcome": "2xx_ok",
-      "ttfb_ms": 797,
-      "total_ms": 971,
+      "ttfb_ms": 713,
+      "total_ms": 897,
       "content_bytes": 65536,
       "content_type": "text/html",
       "x402_header_present": false,
@@ -27206,8 +27213,8 @@
       "host": "clawstr.com",
       "status_code": 200,
       "outcome": "2xx_ok",
-      "ttfb_ms": 1019,
-      "total_ms": 1022,
+      "ttfb_ms": 964,
+      "total_ms": 969,
       "content_bytes": 4725,
       "content_type": "text/html",
       "x402_header_present": false,
@@ -27228,8 +27235,8 @@
       "host": "m2mfreedom.com",
       "status_code": 200,
       "outcome": "2xx_ok",
-      "ttfb_ms": 2673,
-      "total_ms": 2686,
+      "ttfb_ms": 2510,
+      "total_ms": 2541,
       "content_bytes": 65536,
       "content_type": "text/html",
       "x402_header_present": false,
@@ -27250,8 +27257,8 @@
       "host": "invinoveritas.dev",
       "status_code": 200,
       "outcome": "2xx_ok",
-      "ttfb_ms": 1025,
-      "total_ms": 1026,
+      "ttfb_ms": 943,
+      "total_ms": 943,
       "content_bytes": 27948,
       "content_type": "text/html",
       "x402_header_present": false,
@@ -27272,15 +27279,15 @@
       "host": "neonlive.surge.sh",
       "status_code": 200,
       "outcome": "2xx_ok",
-      "ttfb_ms": 1034,
-      "total_ms": 1044,
-      "content_bytes": 25067,
+      "ttfb_ms": 1235,
+      "total_ms": 1236,
+      "content_bytes": 25298,
       "content_type": "text/html",
       "x402_header_present": false,
       "a2a_agent_json_status": 404,
       "a2a_agent_card_status": 404,
       "llms_txt_status": 200,
-      "llms_txt_bytes": 10209,
+      "llms_txt_bytes": 10430,
       "error": null,
       "x402_payment_info": null,
       "meta": {
@@ -27294,9 +27301,9 @@
       "host": "neonlive.appwrite.network",
       "status_code": 200,
       "outcome": "2xx_ok",
-      "ttfb_ms": 1356,
-      "total_ms": 1363,
-      "content_bytes": 5490,
+      "ttfb_ms": 1510,
+      "total_ms": 1523,
+      "content_bytes": 5489,
       "content_type": "application/json",
       "x402_header_present": false,
       "a2a_agent_json_status": null,
@@ -27311,6 +27318,21 @@
     }
   ],
   "history": [
+    {
+      "run_id": 19,
+      "finished_at_utc": "2026-12-07T08:01:36Z",
+      "duration_ms": 78888,
+      "status": "ok",
+      "payai_total": 20391,
+      "payai_hosts": 2174,
+      "payai_402_pct": 80.0,
+      "mcp_unique": 25000,
+      "mcp_reachable_pct": 93.3,
+      "nostr_handlers": 877,
+      "nostr_dvms": 601,
+      "nostr_nip90_24h": 1278,
+      "nostr_relays_ok": 3
+    },
     {
       "run_id": 18,
       "finished_at_utc": "2026-12-07T07:01:23Z",
