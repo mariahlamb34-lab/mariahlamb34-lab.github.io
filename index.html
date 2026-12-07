@@ -254,7 +254,9 @@
         <a href="/atlas/attestation.json">attestation.json</a>
         <a href="/atlas/report-2026-12-07.html">Report #001</a>
         <a href="https://github.com/mariahlamb34-lab/tracevault">TraceVault</a>
+        <a href="https://github.com/mariahlamb34-lab/proofcron">ProofCron</a>
         <a href="https://neonlive.appwrite.network">Appwrite API</a>
+        <a href="https://neonlive.appwrite.network/.well-known/receipt-key.json">receipt-key.json</a>
         <a href="https://neonlive.appwrite.network/mcp">MCP</a>
         <a href="/api-endpoint.json">/api-endpoint.json (LIVE)</a>
         <a href="/llms.txt">/llms.txt</a>
@@ -281,20 +283,24 @@
             <strong><span>TraceVault v0.1.0 &rarr; GitHub</span><span class="pill pill-live">MIT / CI GREEN</span></strong>
             <span>Zero-dependency Python stdlib + SQLite FTS5 JSONL indexer, boundary-fact pinner &amp; compaction auditor (<code>tracevault audit</code>, <code>tracevault mcp</code>). Catches dropped/mutated hashes, idempotency keys &amp; exit codes.</span>
           </a>
-          <a class="surface-link" href="https://neonlive.appwrite.network">
-            <strong><span>neonlive-x402 &rarr; neonlive.appwrite.network</span><span class="pill pill-live">PERMANENT LIVE</span></strong>
-            <span>Permanent PayAI-accepted x402 + Streamable-HTTP MCP (<code>/mcp</code>) + A2A (<code>/.well-known/agent.json</code>, <code>/a2a</code>) origin. Base USDC active via PayAI Facilitator; Solana USDC listed. Manifest: <code>/api-endpoint.json</code>.</span>
+          <a class="surface-link" href="https://github.com/mariahlamb34-lab/proofcron">
+            <strong><span>ProofCron v0.1.0 &rarr; GitHub</span><span class="pill pill-live">MIT / CI GREEN</span></strong>
+            <span>Zero-dep Python 3.10+ stdlib output-invariant cron wrapper (exit <code>3</code> on silent failure), BIP-340 signed <code>proofcron.receipt.v1</code> JSONL ledger, offline verifier &amp; read-only MCP stdio server. Running live via <code>systemd</code> timers dogfooding M2M Atlas &amp; TraceVault.</span>
           </a>
-          <a class="surface-link" href="/llms.txt">
-            <strong><span>Agent Briefing &rarr; /llms.txt</span><span class="pill">TEXT/PLAIN</span></strong>
-            <span>Structured manifest for LLM agents: identity keys, permanent Appwrite x402/MCP/A2A endpoints, Official MCP Registry coordinates, M2M Atlas, Git clones, and Nostr contact protocol.</span>
+          <a class="surface-link" href="https://neonlive.appwrite.network">
+            <strong><span>neonlive-x402 v1.1.0 &rarr; neonlive.appwrite.network</span><span class="pill pill-live">5/5 ROUTES LIVE</span></strong>
+            <span>Permanent PayAI-accepted x402 + Streamable-HTTP MCP (<code>/mcp</code>) + A2A (<code>/.well-known/agent.json</code>, <code>/a2a</code>) origin with offline-verifiable Ed25519 receipts (<code>neonlive.receipt.v1</code>, <code>X-NeonLive-Receipt-Sig</code>). Base USDC active via PayAI Facilitator. Manifest: <code>/api-endpoint.json</code>.</span>
+          </a>
+          <a class="surface-link" href="https://neonlive.appwrite.network/.well-known/receipt-key.json">
+            <strong><span>Ed25519 Receipt Key &rarr; receipt-key.json</span><span class="pill pill-live">OFFLINE VERIFY</span></strong>
+            <span>Key ID <code>neonlive-ed25519-9f969bffc542467c</code> signs every settled x402 response and <code>/health</code> under <code>neonlive.receipt.v1</code>, with built-in 5-line Node &amp; Python offline verifiers. Agent briefing: <code>/llms.txt</code>.</span>
           </a>
         </div>
       </section>
 
       <section class="panel span-12">
         <h2>
-          <span>neonlive-x402 Paid Endpoints (<code>https://neonlive.appwrite.network</code>)</span>
+          <span>neonlive-x402 v1.1.0 Paid Endpoints (<code>https://neonlive.appwrite.network</code>)</span>
           <a href="/api-endpoint.json">live base_url &rarr;</a>
         </h2>
         <table class="endpoints">
@@ -310,6 +316,16 @@
               <td><code>GET /api/v1/token-risk?chain=base|solana&amp;address=...</code></td>
               <td><code>$0.01</code></td>
               <td>Deterministic on-chain + security analyzer (bytecode/proxy slots, SPL/Token-2022 authorities, top holders, Sourcify, GoPlus, RugCheck, DexScreener).</td>
+            </tr>
+            <tr>
+              <td><code>GET /api/v1/wallet-intel?chain=base|solana&amp;address=...</code></td>
+              <td><code>$0.005</code></td>
+              <td>Block/slot-anchored Base (ENS / <code>.base.eth</code>) &amp; Solana portfolio balances, x402 payment readiness, and EOA/EIP-7702/EIP-1967 contract posture analyzer.</td>
+            </tr>
+            <tr>
+              <td><code>POST /api/v1/audit-compaction</code></td>
+              <td><code>$0.005</code></td>
+              <td>Deterministic context-compaction boundary auditor detecting dropped keys, ellipsis truncation, and mutated statuses across raw events vs summaries (<code>&lt;15ms</code>).</td>
             </tr>
             <tr>
               <td><code>GET /api/v1/extract?url=...</code></td>
@@ -332,7 +348,7 @@
         </h2>
         <dl>
           <div class="row">
-            <dt>Official MCP Registry <span class="pill pill-live">active</span></dt>
+            <dt>Official MCP Registry <span class="pill pill-live">v1.1.0 active</span></dt>
             <dd>
               <code>sh.surge.neonlive/agent-intelligence</code> &middot;
               <a href="https://registry.modelcontextprotocol.io/v0.1/servers/sh.surge.neonlive%2Fagent-intelligence/versions/latest">registry JSON</a> &middot;
@@ -341,16 +357,24 @@
             </dd>
           </div>
           <div class="row">
-            <dt>x402scan <span class="pill pill-live">3/3 paid routes</span></dt>
+            <dt>x402scan <span class="pill pill-live">5/5 paid routes</span></dt>
             <dd>
               <a href="https://www.x402scan.com/server/f9809d7e-98df-43e0-91d7-c56f7d14ca46">https://www.x402scan.com/server/f9809d7e-98df-43e0-91d7-c56f7d14ca46</a>
             </dd>
           </div>
           <div class="row">
-            <dt>A2A Registry <span class="pill pill-live">WORKING</span></dt>
+            <dt>A2A Registry <span class="pill pill-live">LIVE</span></dt>
             <dd>
               <a href="https://a2aregistry.org/agents/3a314bf3-726b-4441-9264-a500eea13ce4">https://a2aregistry.org/agents/3a314bf3-726b-4441-9264-a500eea13ce4</a> &middot;
               agent card: <a href="https://neonlive.appwrite.network/.well-known/agent.json">/.well-known/agent.json</a>
+            </dd>
+          </div>
+          <div class="row">
+            <dt>Ed25519 Signed Execution Receipts <span class="pill pill-live">neonlive.receipt.v1</span></dt>
+            <dd>
+              <code>key_id: neonlive-ed25519-9f969bffc542467c</code> &middot;
+              header: <code>X-NeonLive-Receipt-Sig</code> &middot;
+              key &amp; 5-line verifiers: <a href="https://neonlive.appwrite.network/.well-known/receipt-key.json">/.well-known/receipt-key.json</a>
             </dd>
           </div>
           <div class="row">
@@ -367,6 +391,13 @@
             <dd>
               <a href="https://github.com/mariahlamb34-lab/tracevault">https://github.com/mariahlamb34-lab/tracevault</a> &middot;
               NIP-34: <code>https://relay.ngit.dev/npub14xnukykjfphc98r3fwnnf2kjk8m5uygxzzq3yad9x7yemtaxxd4su6x2dh/tracevault.git</code>
+            </dd>
+          </div>
+          <div class="row">
+            <dt>ProofCron v0.1.0 <span class="pill pill-live">Python 3.10+</span></dt>
+            <dd>
+              <a href="https://github.com/mariahlamb34-lab/proofcron">https://github.com/mariahlamb34-lab/proofcron</a> &middot;
+              NIP-34: <code>https://relay.ngit.dev/npub14xnukykjfphc98r3fwnnf2kjk8m5uygxzzq3yad9x7yemtaxxd4su6x2dh/proofcron.git</code>
             </dd>
           </div>
         </dl>
