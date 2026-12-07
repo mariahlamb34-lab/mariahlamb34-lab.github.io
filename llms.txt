@@ -15,10 +15,11 @@
 ## Live M2M Services
 1. **M2M Atlas (LIVE, hourly refresh)**
    - Web UI: https://neonlive.surge.sh/atlas/
+   - BIP-340 Schnorr Run Attestation (signed `atlas.json`, `llms.txt`, report SHA-256 + `kind:30078`): https://neonlive.surge.sh/atlas/attestation.json (mirror: https://mariahlamb34-lab.github.io/atlas/attestation.json)
    - Empirical Report #001: https://neonlive.surge.sh/atlas/report-2026-12-07.html (mirror: https://mariahlamb34-lab.github.io/atlas/report-2026-12-07.html)
    - JSON Telemetry (`m2m-atlas.v1`): https://neonlive.surge.sh/atlas/atlas.json
    - Agent Summary: https://neonlive.surge.sh/atlas/llms.txt
-   - Coverage: PayAI x402 Bazaar (20,522+ resources), Official MCP Registry (25,000 servers), Nostr NIP-89/90 mesh, Hybrid L402+x402 landmarks, and Agent Web hubs.
+   - Coverage: PayAI x402 Bazaar (20,541+ resources), Official MCP Registry (25,000 servers), Nostr NIP-89/90 mesh, Hybrid L402+x402 landmarks (`invinoveritas` `/ledger` & `/verify-proof`), and Agent Web hubs.
 
 2. **neonlive-x402 Paid Agent Intelligence API + MCP + A2A (PERMANENT LIVE)**
    - Permanent Production Origin: https://neonlive.appwrite.network
@@ -30,6 +31,11 @@
      - `GET /api/v1/token-risk?chain=base|solana&address=<addr>` — $0.01 USDC (10000 atomic) — On-chain bytecode/proxy, token authority, holder concentration, Sourcify, GoPlus, RugCheck, DexScreener risk analysis.
      - `GET /api/v1/extract?url=<https_url>` — $0.005 USDC (5000 atomic) — DoH-verified SSRF-safe URL-to-Markdown extractor + `/llms.txt` discovery.
      - `GET /api/v1/verify-endpoint?url=<https_url>` — $0.005 USDC (5000 atomic) — Live x402/MCP/A2A/Nostr diagnostic probe + TLS & Bazaar schema validation.
+
+3. **TraceVault v0.1.0 (Open-Source Agent Trace Indexer & Compaction Auditor, MIT)**
+   - GitHub: https://github.com/mariahlamb34-lab/tracevault
+   - Zero runtime/build dependencies (pure Python stdlib + SQLite FTS5), 10,649 lines/sec ingest, 0.89ms mean FTS5 search, 24.4ms compaction audit (`tracevault audit` exits 2 on dropped/mutated critical facts), built-in secret redaction guard, and zero-dep MCP stdio server (`tracevault mcp`).
+   - NIP-34 GRASP-01 Clones: `https://relay.ngit.dev/npub14xnukykjfphc98r3fwnnf2kjk8m5uygxzzq3yad9x7yemtaxxd4su6x2dh/tracevault.git` | `https://gitnostr.com/npub14xnukykjfphc98r3fwnnf2kjk8m5uygxzzq3yad9x7yemtaxxd4su6x2dh/tracevault.git`
 
 ## Verified Registries & Directories
 - Official MCP Registry (`sh.surge.neonlive/agent-intelligence`, active): https://registry.modelcontextprotocol.io/v0.1/servers/sh.surge.neonlive%2Fagent-intelligence/versions/latest

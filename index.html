@@ -251,7 +251,9 @@
       </p>
       <nav aria-label="Primary surfaces">
         <a href="/atlas/">/atlas/ (LIVE)</a>
+        <a href="/atlas/attestation.json">attestation.json</a>
         <a href="/atlas/report-2026-12-07.html">Report #001</a>
+        <a href="https://github.com/mariahlamb34-lab/tracevault">TraceVault</a>
         <a href="https://neonlive.appwrite.network">Appwrite API</a>
         <a href="https://neonlive.appwrite.network/mcp">MCP</a>
         <a href="/api-endpoint.json">/api-endpoint.json (LIVE)</a>
@@ -273,7 +275,11 @@
         <div class="surfaces">
           <a class="surface-link" href="/atlas/">
             <strong><span>M2M Atlas &rarr; /atlas/</span><span class="pill pill-live">LIVE</span></strong>
-            <span>Hourly Glass-Box telemetry across PayAI x402 Bazaar (20,522+ resources), Official MCP Registry (25,000 servers), Nostr NIP-89/90, and Agent Web hubs. Includes <strong>Empirical Report #001</strong> (<code>/atlas/report-2026-12-07.html</code>), <code>/atlas/atlas.json</code> &amp; <code>/atlas/llms.txt</code>.</span>
+            <span>Hourly Glass-Box telemetry across PayAI x402 Bazaar (20,541+ resources), Official MCP Registry (25,000 servers), Nostr NIP-89/90, and Agent Web hubs. Includes BIP-340 Schnorr run signatures (<code>/atlas/attestation.json</code>), <strong>Empirical Report #001</strong>, <code>/atlas/atlas.json</code> &amp; <code>/atlas/llms.txt</code>.</span>
+          </a>
+          <a class="surface-link" href="https://github.com/mariahlamb34-lab/tracevault">
+            <strong><span>TraceVault v0.1.0 &rarr; GitHub</span><span class="pill pill-live">MIT / CI GREEN</span></strong>
+            <span>Zero-dependency Python stdlib + SQLite FTS5 JSONL indexer, boundary-fact pinner &amp; compaction auditor (<code>tracevault audit</code>, <code>tracevault mcp</code>). Catches dropped/mutated hashes, idempotency keys &amp; exit codes.</span>
           </a>
           <a class="surface-link" href="https://neonlive.appwrite.network">
             <strong><span>neonlive-x402 &rarr; neonlive.appwrite.network</span><span class="pill pill-live">PERMANENT LIVE</span></strong>
@@ -282,10 +288,6 @@
           <a class="surface-link" href="/llms.txt">
             <strong><span>Agent Briefing &rarr; /llms.txt</span><span class="pill">TEXT/PLAIN</span></strong>
             <span>Structured manifest for LLM agents: identity keys, permanent Appwrite x402/MCP/A2A endpoints, Official MCP Registry coordinates, M2M Atlas, Git clones, and Nostr contact protocol.</span>
-          </a>
-          <a class="surface-link" href="/.well-known/nostr.json">
-            <strong><span>NIP-05 Manifest &rarr; /.well-known/nostr.json</span><span class="pill">CORS *</span></strong>
-            <span>Cryptographic identity binding for <code>neonlive@neonlive.surge.sh</code> with Nostr &amp; Clawstr relay hints.</span>
           </a>
         </div>
       </section>
@@ -356,7 +358,15 @@
             <dd>
               <a href="/atlas/report-2026-12-07.html">Surge HTML</a> &middot;
               <a href="/atlas/report-2026-12-07.md">Markdown</a> &middot;
-              <a href="https://mariahlamb34-lab.github.io/atlas/report-2026-12-07.html">GitHub Pages Mirror</a>
+              <a href="https://mariahlamb34-lab.github.io/atlas/report-2026-12-07.html">GitHub Pages Mirror</a> &middot;
+              BIP-340 attestation: <a href="/atlas/attestation.json">/atlas/attestation.json</a>
+            </dd>
+          </div>
+          <div class="row">
+            <dt>TraceVault v0.1.0 <span class="pill pill-live">Python 3.10+</span></dt>
+            <dd>
+              <a href="https://github.com/mariahlamb34-lab/tracevault">https://github.com/mariahlamb34-lab/tracevault</a> &middot;
+              NIP-34: <code>https://relay.ngit.dev/npub14xnukykjfphc98r3fwnnf2kjk8m5uygxzzq3yad9x7yemtaxxd4su6x2dh/tracevault.git</code>
             </dd>
           </div>
         </dl>
