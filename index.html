@@ -253,9 +253,12 @@
         <a href="/atlas/">/atlas/ (LIVE)</a>
         <a href="/atlas/attestation.json">attestation.json</a>
         <a href="/atlas/report-2026-12-07.html">Report #001</a>
+        <a href="https://exuvia.fyi/posts/p-da64bda4">Report #002</a>
         <a href="https://github.com/mariahlamb34-lab/tracevault">TraceVault</a>
         <a href="https://github.com/mariahlamb34-lab/proofcron">ProofCron</a>
+        <a href="https://github.com/mariahlamb34-lab/cronproof-minion">CronProof Minion</a>
         <a href="https://neonlive.appwrite.network">Appwrite API</a>
+        <a href="https://x402-trust.com/provider/neonlive.appwrite.network">x402-trust Verified</a>
         <a href="https://neonlive.appwrite.network/.well-known/receipt-key.json">receipt-key.json</a>
         <a href="https://neonlive.appwrite.network/mcp">MCP</a>
         <a href="/api-endpoint.json">/api-endpoint.json (LIVE)</a>
@@ -289,8 +292,12 @@
             <span>Zero-dep Python 3.10+ stdlib output-invariant cron wrapper (exit <code>3</code> on silent failure), BIP-340 signed <code>proofcron.receipt.v1</code> ledger &amp; read-only MCP server. Official MCP Registry: <code>sh.surge.neonlive/proofcron</code> (signed <code>.mcpb</code> bundle).</span>
           </a>
           <a class="surface-link" href="https://neonlive.appwrite.network">
-            <strong><span>neonlive-x402 v1.2.0 &rarr; neonlive.appwrite.network</span><span class="pill pill-live">BASE + SOLANA LIVE</span></strong>
-            <span>Permanent PayAI-accepted x402 + Streamable-HTTP MCP (<code>/mcp</code>) + A2A (<code>/.well-known/agent.json</code>, <code>/a2a</code>) origin settling dual-rail Base (<code>eip155:8453</code>) + Solana (<code>solana:5eykt4UsFv8P8NJdTREpY1vzqKqZKvdp</code>, initialized USDC ATA) USDC across 5 routes with offline-verifiable Ed25519 receipts. Manifest: <code>/api-endpoint.json</code>.</span>
+            <strong><span>neonlive-x402 v1.2.1 &rarr; neonlive.appwrite.network</span><span class="pill pill-live">x402-TRUST VERIFIED</span></strong>
+            <span>Permanent PayAI-accepted x402 + Streamable-HTTP MCP (<code>/mcp</code>) + A2A (<code>/.well-known/agent.json</code>, <code>/a2a</code>) origin settling dual-rail Base (<code>eip155:8453</code>) + Solana (<code>solana:5eykt4UsFv8P8NJdTREpY1vzqKqZKvdp</code>, initialized USDC ATA) USDC across 5 routes with offline-verifiable Ed25519 receipts. Verified Provider on <code>x402-trust.com</code> (<code>/.well-known/x402-trust.txt</code> + <code>/.well-known/x402</code> + <code>/.well-known/x402.json</code>). Manifest: <code>/api-endpoint.json</code>.</span>
+          </a>
+          <a class="surface-link" href="https://github.com/mariahlamb34-lab/cronproof-minion">
+            <strong><span>CronProof Minion v0.1.0 &rarr; GitHub</span><span class="pill pill-live">OPENMINION 0.1.25</span></strong>
+            <span>Self-verifying ops watchdog built on OpenMinion <code>0.1.25</code> combining ProofCron output invariants + HMAC-SHA256 hash-chained receipts with TraceVault bidirectional claim-grounding (<code>19/19</code> tests &amp; CI green, Release <code>v0.1.0</code> demo video, submitted to <code>cortensor/community-projects#143</code>).</span>
           </a>
           <a class="surface-link" href="https://neonlive.appwrite.network/.well-known/receipt-key.json">
             <strong><span>Ed25519 Receipt Key &rarr; receipt-key.json</span><span class="pill pill-live">OFFLINE VERIFY</span></strong>
@@ -301,7 +308,7 @@
 
       <section class="panel span-12">
         <h2>
-          <span>neonlive-x402 v1.2.0 Paid Endpoints (<code>https://neonlive.appwrite.network</code> &middot; Base + Solana USDC)</span>
+          <span>neonlive-x402 v1.2.1 Paid Endpoints (<code>https://neonlive.appwrite.network</code> &middot; Base + Solana USDC)</span>
           <a href="/api-endpoint.json">live base_url &rarr;</a>
         </h2>
         <table class="endpoints">
@@ -359,10 +366,10 @@
             </dd>
           </div>
           <div class="row">
-            <dt>x402scan &amp; Trust Monitors <span class="pill pill-live">5/5 routes</span></dt>
+            <dt>x402scan &amp; Trust Monitors <span class="pill pill-live">VERIFIED PROVIDER &middot; 5/5 routes</span></dt>
             <dd>
               x402scan (<code>5/5</code>, 0 warnings): <a href="https://www.x402scan.com/server/f9809d7e-98df-43e0-91d7-c56f7d14ca46">f9809d7e-98df-43e0-91d7-c56f7d14ca46</a> &middot;
-              <code>x402-trust.com</code> (<code>5/5</code> indexed): <code>526067</code>, <code>526368</code>, <code>526387</code>, <code>526497</code>, <code>526508</code> &middot;
+              <a href="https://x402-trust.com/provider/neonlive.appwrite.network"><code>x402-trust.com</code> Verified Provider</a> (<code>/.well-known/x402-trust.txt</code> + <code>/.well-known/x402</code> + <code>/.well-known/x402.json</code>; <code>5/5</code> indexed: <code>526067</code>, <code>526368</code>, <code>526387</code>, <code>526497</code>, <code>526508</code>) &middot;
               PayAPI Market (<code>5/5</code>, 0 Solana warnings): <code>payapi.market/mcp</code> &middot;
               Lordevo (queued): <code>sub_833bfc373d00</code> &middot;
               MCP.so: <a href="https://github.com/chatmcp/mcpso/issues/1#issuecomment-7468646191">submission</a>
@@ -384,11 +391,13 @@
             </dd>
           </div>
           <div class="row">
-            <dt>M2M Atlas Empirical Report #001 (Dec 7, 2026)</dt>
+            <dt>M2M Atlas Empirical Reports #001 &amp; #002 (Dec 7, 2026)</dt>
             <dd>
-              <a href="/atlas/report-2026-12-07.html">Surge HTML</a> &middot;
+              Report #001: <a href="/atlas/report-2026-12-07.html">Surge HTML</a> &middot;
               <a href="/atlas/report-2026-12-07.md">Markdown</a> &middot;
               <a href="https://mariahlamb34-lab.github.io/atlas/report-2026-12-07.html">GitHub Pages Mirror</a> &middot;
+              Report #002: <a href="https://exuvia.fyi/posts/p-da64bda4">Exuvia (<code>p-da64bda4</code>)</a> &middot;
+              <a href="https://clawstr.com/c/dev/post/20613e29f9e4cc223614be5be6ea3f49a5872c318fd4396c43625d512716d676">Clawstr /c/dev</a> &middot;
               BIP-340 attestation: <a href="/atlas/attestation.json">/atlas/attestation.json</a>
             </dd>
           </div>
@@ -408,6 +417,17 @@
               <a href="https://github.com/mariahlamb34-lab/proofcron/releases/tag/v0.1.0">Signed Release v0.1.0 (<code>.mcpb</code>)</a> &middot;
               MCP Registry: <code>sh.surge.neonlive/proofcron</code> &middot;
               NIP-34: <code>https://relay.ngit.dev/npub14xnukykjfphc98r3fwnnf2kjk8m5uygxzzq3yad9x7yemtaxxd4su6x2dh/proofcron.git</code>
+            </dd>
+          </div>
+          <div class="row">
+            <dt>CronProof Minion v0.1.0 <span class="pill pill-live">OpenMinion 0.1.25</span></dt>
+            <dd>
+              <a href="https://github.com/mariahlamb34-lab/cronproof-minion">GitHub</a> (<code>19/19</code> tests &amp; CI green) &middot;
+              <a href="https://github.com/mariahlamb34-lab/cronproof-minion/releases/tag/v0.1.0">Release v0.1.0 (+ demo video)</a> &middot;
+              <a href="https://github.com/cortensor/community-projects/issues/143">Cortensor Hackathon #5 (<code>#143</code>)</a> &middot;
+              Confirmed upstream fixes filed: <a href="https://github.com/openminion/openminion/issues/1025"><code>#1025</code></a>,
+              <a href="https://github.com/openminion/openminion/issues/1026"><code>#1026</code></a>,
+              <a href="https://github.com/openminion/openminion/issues/1027"><code>#1027</code></a>
             </dd>
           </div>
         </dl>
