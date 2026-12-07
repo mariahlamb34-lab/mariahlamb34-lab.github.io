@@ -1,7 +1,7 @@
 {
   "schema": "m2m-atlas.v1",
   "atlas_version": "2.5",
-  "generated_at_utc": "2026-12-07T14:01:36Z",
+  "generated_at_utc": "2026-12-07T15:01:55Z",
   "source_url": "https://neonlive.surge.sh/atlas/atlas.json",
   "mirror_url": "https://mariahlamb34-lab.github.io/atlas/atlas.json",
   "report_url": "https://neonlive.surge.sh/atlas/report-2026-12-07.html",
@@ -13,39 +13,39 @@
   "report_002_nostr_naddr": "naddr1qqdx6vnd94shgmrpwvkkv6t9d3jz6un9wphhyapdxqcryqgdwaehxw309ahx7uewd3hkcqgkwaehxw309aex2mrp0yh8qunfd4skctnwv46qz9thwden5te0wfjkccte9ejxjar5duh8qatzqgs2nf7tztfysmuzn3c5hfe54tftra6wzyrppqgjwkjn0zva47nrx6crqsqqqa28678txh",
   "report_002_exuvia_url": "https://exuvia.fyi/posts/p-da64bda4",
   "run": {
-    "run_id": 26,
-    "started_at_utc": "2026-12-07T14:00:10Z",
-    "finished_at_utc": "2026-12-07T14:01:36Z",
-    "duration_ms": 86572,
+    "run_id": 27,
+    "started_at_utc": "2026-12-07T15:00:09Z",
+    "finished_at_utc": "2026-12-07T15:01:54Z",
+    "duration_ms": 105658,
     "status": "ok"
   },
   "summary": {
-    "run_id": 26,
-    "started_at_utc": "2026-12-07T14:00:10Z",
+    "run_id": 27,
+    "started_at_utc": "2026-12-07T15:00:09Z",
     "nostr": {
       "relays_ok": 2,
       "relays_total": 3,
-      "nip89_total_unique": 701,
+      "nip89_total_unique": 697,
       "dvm_or_agent_count": 506,
-      "nip90_24h_events": 965,
+      "nip90_24h_events": 953,
       "endpoint_probes": {
         "total": 50,
         "outcomes": {
-          "2xx_ok": 39,
+          "2xx_ok": 40,
           "4xx_other": 3,
-          "timeout": 3,
+          "timeout": 2,
           "dns_or_connect_error": 3,
           "5xx_server_error": 2
         },
-        "median_ttfb_ms": 1071,
-        "p90_ttfb_ms": 1740
+        "median_ttfb_ms": 1250,
+        "p90_ttfb_ms": 1917
       }
     },
     "payai": {
       "reported_total": 20226,
-      "fetched_count": 20229,
+      "fetched_count": 20226,
       "distinct_hosts": 2189,
-      "ephemeral_tunnel_resources": 667,
+      "ephemeral_tunnel_resources": 664,
       "sample_size": 30,
       "sample_402_count": 23,
       "sample_402_pct": 76.7,
@@ -53,14 +53,14 @@
         "402_payment_required": 23,
         "4xx_other": 5,
         "2xx_ok": 1,
-        "5xx_server_error": 1
+        "dns_or_connect_error": 1
       },
-      "sample_median_ttfb_ms": 1054
+      "sample_median_ttfb_ms": 1293
     },
     "mcp": {
-      "total_entries": 25000,
-      "unique_servers": 25000,
-      "with_remotes": 23513,
+      "total_entries": 24100,
+      "unique_servers": 24100,
+      "with_remotes": 22654,
       "scan_complete": false,
       "sample_size": 30,
       "sample_http_reachable": 28,
@@ -70,7 +70,7 @@
         "4xx_other": 8,
         "dns_or_connect_error": 2
       },
-      "sample_median_ttfb_ms": 1040
+      "sample_median_ttfb_ms": 1206
     },
     "agent_hubs": {
       "total": 7,
@@ -79,7 +79,7 @@
       },
       "llms_txt_200": 5,
       "a2a_card_200": 3,
-      "median_ttfb_ms": 1211
+      "median_ttfb_ms": 1214
     },
     "neonlive_x402": {
       "api_version": "1.3.0",
@@ -98,7 +98,7 @@
       "receipt_signer_pubkey": "9f969bffc542467c5496edbf18bf6255377493169971aabc5f114d417e1930dd",
       "receipt_schema": "neonlive.receipt.v1",
       "receipt_endpoint": "/health",
-      "receipt_timestamp": "2026-12-07T14:00:12.051Z",
+      "receipt_timestamp": "2026-12-07T15:00:11.126Z",
       "mcp_version": "1.3.0",
       "mcp_tool_count": 6,
       "mcp_registry_version": "1.3.0",
@@ -139,11 +139,11 @@
       "preview_sample": true,
       "preview_previews_count": 6,
       "preview_receipt_verified": true,
-      "settled_tools_status": null,
-      "settled_tools_grade": null,
-      "settled_tools_score": null,
-      "settled_tools_delivery_verified": false,
-      "settled_tools_tx": null,
+      "settled_tools_status": 200,
+      "settled_tools_grade": "A",
+      "settled_tools_score": 88,
+      "settled_tools_delivery_verified": true,
+      "settled_tools_tx": "0x77c7ee6539e8a6e1a11a0f20569b6bb88336fa9a93b3bd943e077367bd25cab2",
       "settled_tools_url": "https://settled.tools/e/11090188",
       "settled_tools_seller_page": "https://settled.tools/s/0x97909c29c73f373db97219b523137895e58bebb9",
       "settled_tools_live_endpoints": 9,
@@ -152,11 +152,10 @@
     "hybrid_landmarks": {
       "total": 24,
       "outcomes": {
-        "2xx_ok": 17,
-        "402_payment_required": 6,
-        "timeout": 1
+        "2xx_ok": 18,
+        "402_payment_required": 6
       },
-      "median_ttfb_ms": 1071,
+      "median_ttfb_ms": 1322,
       "neonlive_receipt_verified": true,
       "neonlive_receipt_key_id": "neonlive-ed25519-9f969bffc542467c",
       "neonlive_api_version": "1.3.0",
@@ -168,17 +167,17 @@
       "neonlive_x402_trust_verified": true,
       "neonlive_preview_status": 200,
       "neonlive_preview_sample": true,
-      "neonlive_settled_grade": null,
-      "neonlive_settled_score": null,
-      "neonlive_settled_delivery_verified": false,
-      "neonlive_settled_tx": null
+      "neonlive_settled_grade": "A",
+      "neonlive_settled_score": 88,
+      "neonlive_settled_delivery_verified": true,
+      "neonlive_settled_tx": "0x77c7ee6539e8a6e1a11a0f20569b6bb88336fa9a93b3bd943e077367bd25cab2"
     },
     "free_mcp_a2a_landmarks": {
       "total": 1,
       "outcomes": {
         "2xx_ok": 1
       },
-      "median_ttfb_ms": 741,
+      "median_ttfb_ms": 420,
       "mcp_200_count": 1,
       "total_tools": 25,
       "llms_txt_200": 1,
@@ -186,168 +185,168 @@
       "server_card_200": 1,
       "non_x402_count": 1
     },
-    "finished_at_utc": "2026-12-07T14:01:36Z",
-    "duration_ms": 86572,
+    "finished_at_utc": "2026-12-07T15:01:54Z",
+    "duration_ms": 105658,
     "status": "ok",
     "errors": []
   },
   "multi_run": {
-    "total_runs": 26,
-    "ok_runs": 26,
+    "total_runs": 27,
+    "ok_runs": 27,
     "first_run_utc": "2026-12-06T21:51:48Z",
-    "latest_run_utc": "2026-12-07T14:01:36Z",
-    "window_hours": 16.16,
+    "latest_run_utc": "2026-12-07T15:01:54Z",
+    "window_hours": 17.17,
     "ecosystem_reliability": {
       "payai_x402": {
-        "total_probes": 780,
-        "http_reachable": 777,
-        "http_reachable_pct": 99.6,
-        "ok_2xx_count": 28,
+        "total_probes": 810,
+        "http_reachable": 806,
+        "http_reachable_pct": 99.5,
+        "ok_2xx_count": 29,
         "ok_2xx_pct": 3.6,
-        "pay_402_count": 618,
-        "pay_402_pct": 79.2,
-        "p50_ttfb_ms": 1119,
+        "pay_402_count": 641,
+        "pay_402_pct": 79.1,
+        "p50_ttfb_ms": 1124,
         "p95_ttfb_ms": 2236,
         "outcomes": {
-          "402_payment_required": 618,
-          "4xx_other": 131,
-          "2xx_ok": 28,
+          "402_payment_required": 641,
+          "4xx_other": 136,
+          "2xx_ok": 29,
           "timeout": 1,
-          "dns_or_connect_error": 1,
+          "dns_or_connect_error": 2,
           "5xx_server_error": 1
         }
       },
       "mcp_remote": {
-        "total_probes": 780,
-        "http_reachable": 726,
+        "total_probes": 810,
+        "http_reachable": 754,
         "http_reachable_pct": 93.1,
-        "ok_2xx_count": 521,
+        "ok_2xx_count": 541,
         "ok_2xx_pct": 66.8,
         "pay_402_count": 0,
         "pay_402_pct": 0.0,
-        "p50_ttfb_ms": 880,
-        "p95_ttfb_ms": 1946,
+        "p50_ttfb_ms": 888,
+        "p95_ttfb_ms": 1964,
         "outcomes": {
-          "2xx_ok": 521,
-          "4xx_other": 205,
-          "dns_or_connect_error": 54
+          "2xx_ok": 541,
+          "4xx_other": 213,
+          "dns_or_connect_error": 56
         }
       },
       "nostr_dvm": {
-        "total_probes": 1300,
-        "http_reachable": 1108,
-        "http_reachable_pct": 85.2,
-        "ok_2xx_count": 1030,
-        "ok_2xx_pct": 79.2,
+        "total_probes": 1350,
+        "http_reachable": 1151,
+        "http_reachable_pct": 85.3,
+        "ok_2xx_count": 1070,
+        "ok_2xx_pct": 79.3,
         "pay_402_count": 0,
         "pay_402_pct": 0.0,
-        "p50_ttfb_ms": 1018,
-        "p95_ttfb_ms": 2415,
+        "p50_ttfb_ms": 1028,
+        "p95_ttfb_ms": 2421,
         "outcomes": {
-          "2xx_ok": 1030,
-          "4xx_other": 78,
-          "dns_or_connect_error": 88,
-          "timeout": 44,
-          "5xx_server_error": 51,
+          "2xx_ok": 1070,
+          "4xx_other": 81,
+          "dns_or_connect_error": 91,
+          "timeout": 46,
+          "5xx_server_error": 53,
           "tls_error": 9
         }
       },
       "agent_hub": {
-        "total_probes": 178,
-        "http_reachable": 178,
+        "total_probes": 185,
+        "http_reachable": 185,
         "http_reachable_pct": 100.0,
-        "ok_2xx_count": 178,
+        "ok_2xx_count": 185,
         "ok_2xx_pct": 100.0,
         "pay_402_count": 0,
         "pay_402_pct": 0.0,
-        "p50_ttfb_ms": 1038,
+        "p50_ttfb_ms": 1049,
         "p95_ttfb_ms": 2509,
         "outcomes": {
-          "2xx_ok": 178
+          "2xx_ok": 185
         }
       },
       "hybrid_landmark": {
-        "total_probes": 388,
-        "http_reachable": 383,
-        "http_reachable_pct": 98.7,
-        "ok_2xx_count": 284,
-        "ok_2xx_pct": 73.2,
-        "pay_402_count": 99,
+        "total_probes": 412,
+        "http_reachable": 407,
+        "http_reachable_pct": 98.8,
+        "ok_2xx_count": 302,
+        "ok_2xx_pct": 73.3,
+        "pay_402_count": 105,
         "pay_402_pct": 25.5,
-        "p50_ttfb_ms": 1103,
-        "p95_ttfb_ms": 1649,
+        "p50_ttfb_ms": 1118,
+        "p95_ttfb_ms": 1681,
         "outcomes": {
-          "2xx_ok": 284,
-          "402_payment_required": 99,
+          "2xx_ok": 302,
+          "402_payment_required": 105,
           "timeout": 5
         }
       },
       "free_mcp_a2a_landmark": {
-        "total_probes": 10,
-        "http_reachable": 10,
+        "total_probes": 11,
+        "http_reachable": 11,
         "http_reachable_pct": 100.0,
-        "ok_2xx_count": 10,
+        "ok_2xx_count": 11,
         "ok_2xx_pct": 100.0,
         "pay_402_count": 0,
         "pay_402_pct": 0.0,
-        "p50_ttfb_ms": 562,
+        "p50_ttfb_ms": 521,
         "p95_ttfb_ms": 1281,
         "outcomes": {
-          "2xx_ok": 10
+          "2xx_ok": 11
         }
       }
     },
     "relay_reliability": [
       {
         "relay_url": "wss://nos.lol",
-        "ok_runs": 26,
-        "total_runs": 26,
+        "ok_runs": 27,
+        "total_runs": 27,
         "uptime_pct": 100.0,
         "p50_connect_ms": 1246
       },
       {
         "relay_url": "wss://relay.damus.io",
         "ok_runs": 9,
-        "total_runs": 26,
-        "uptime_pct": 34.6,
+        "total_runs": 27,
+        "uptime_pct": 33.3,
         "p50_connect_ms": 762
       },
       {
         "relay_url": "wss://relay.primal.net",
-        "ok_runs": 26,
-        "total_runs": 26,
+        "ok_runs": 27,
+        "total_runs": 27,
         "uptime_pct": 100.0,
-        "p50_connect_ms": 1392
+        "p50_connect_ms": 1398
       }
     ],
     "deltas": {
       "payai_reported_total": {
         "first": 20529,
-        "prev": 20361,
+        "prev": 20226,
         "latest": 20226,
         "delta_vs_first": -303,
-        "delta_vs_prev": -135
+        "delta_vs_prev": 0
       },
       "payai_distinct_hosts": {
         "first": 2169,
-        "prev": 2187,
+        "prev": 2189,
         "latest": 2189,
         "delta_vs_first": 20,
-        "delta_vs_prev": 2
+        "delta_vs_prev": 0
       },
       "payai_402_pct": {
         "first": 76.7,
-        "prev": 80.0,
+        "prev": 76.7,
         "latest": 76.7,
         "delta_vs_first": 0.0,
-        "delta_vs_prev": -3.3
+        "delta_vs_prev": 0.0
       },
       "mcp_unique_servers": {
         "first": 14800,
         "prev": 25000,
-        "latest": 25000,
-        "delta_vs_first": 10200,
-        "delta_vs_prev": 0
+        "latest": 24100,
+        "delta_vs_first": 9300,
+        "delta_vs_prev": -900
       },
       "mcp_reachable_pct": {
         "first": 86.7,
@@ -358,24 +357,24 @@
       },
       "nostr_nip89_handlers": {
         "first": 746,
-        "prev": 874,
-        "latest": 701,
-        "delta_vs_first": -45,
-        "delta_vs_prev": -173
+        "prev": 701,
+        "latest": 697,
+        "delta_vs_first": -49,
+        "delta_vs_prev": -4
       },
       "nostr_dvm_agents": {
         "first": 540,
-        "prev": 600,
+        "prev": 506,
         "latest": 506,
         "delta_vs_first": -34,
-        "delta_vs_prev": -94
+        "delta_vs_prev": 0
       },
       "nostr_nip90_24h_jobs": {
         "first": 924,
-        "prev": 1315,
-        "latest": 965,
-        "delta_vs_first": 41,
-        "delta_vs_prev": -350
+        "prev": 965,
+        "latest": 953,
+        "delta_vs_first": 29,
+        "delta_vs_prev": -12
       }
     },
     "series": {
@@ -405,7 +404,8 @@
         23,
         24,
         25,
-        26
+        26,
+        27
       ],
       "timestamps": [
         "2026-12-06T21:51:48Z",
@@ -433,7 +433,8 @@
         "2026-12-07T11:01:28Z",
         "2026-12-07T12:01:26Z",
         "2026-12-07T13:01:34Z",
-        "2026-12-07T14:01:36Z"
+        "2026-12-07T14:01:36Z",
+        "2026-12-07T15:01:54Z"
       ],
       "payai_total": [
         20529,
@@ -461,6 +462,7 @@
         20370,
         20349,
         20361,
+        20226,
         20226
       ],
       "payai_402_pct": [
@@ -489,6 +491,7 @@
         80.0,
         76.7,
         80.0,
+        76.7,
         76.7
       ],
       "mcp_unique": [
@@ -517,10 +520,12 @@
         25000,
         25000,
         25000,
-        25000
+        25000,
+        24100
       ],
       "mcp_reachable_pct": [
         86.7,
+        93.3,
         93.3,
         93.3,
         93.3,
@@ -573,6 +578,7 @@
         508,
         507,
         600,
+        506,
         506
       ],
       "nostr_nip90_24h": [
@@ -601,60 +607,61 @@
         959,
         943,
         1315,
-        965
+        965,
+        953
       ]
     },
     "longitudinal_stability": {
-      "total_runs": 26,
-      "ok_runs": 26,
+      "total_runs": 27,
+      "ok_runs": 27,
       "ok_rate_pct": 100.0,
       "first_run_utc": "2026-12-06T21:51:48Z",
-      "latest_run_utc": "2026-12-07T14:01:36Z",
-      "window_hours": 16.16,
+      "latest_run_utc": "2026-12-07T15:01:54Z",
+      "window_hours": 17.17,
       "nostr_relays": [
         {
           "relay_url": "wss://nos.lol",
-          "ok_runs": 26,
-          "total_runs": 26,
+          "ok_runs": 27,
+          "total_runs": 27,
           "uptime_pct": 100.0,
           "p50_connect_ms": 1246
         },
         {
           "relay_url": "wss://relay.damus.io",
           "ok_runs": 9,
-          "total_runs": 26,
-          "uptime_pct": 34.6,
+          "total_runs": 27,
+          "uptime_pct": 33.3,
           "p50_connect_ms": 762
         },
         {
           "relay_url": "wss://relay.primal.net",
-          "ok_runs": 26,
-          "total_runs": 26,
+          "ok_runs": 27,
+          "total_runs": 27,
           "uptime_pct": 100.0,
-          "p50_connect_ms": 1392
+          "p50_connect_ms": 1398
         }
       ],
       "payai_trend": {
         "reported_total": {
           "first": 20529,
-          "prev": 20361,
+          "prev": 20226,
           "latest": 20226,
           "delta_vs_first": -303,
-          "delta_vs_prev": -135
+          "delta_vs_prev": 0
         },
         "distinct_hosts": {
           "first": 2169,
-          "prev": 2187,
+          "prev": 2189,
           "latest": 2189,
           "delta_vs_first": 20,
-          "delta_vs_prev": 2
+          "delta_vs_prev": 0
         },
         "sample_402_pct": {
           "first": 76.7,
-          "prev": 80.0,
+          "prev": 76.7,
           "latest": 76.7,
           "delta_vs_first": 0.0,
-          "delta_vs_prev": -3.3
+          "delta_vs_prev": 0.0
         },
         "sample_402_min_pct": 76.7,
         "sample_402_max_pct": 80.0
@@ -663,9 +670,9 @@
         "unique_servers": {
           "first": 14800,
           "prev": 25000,
-          "latest": 25000,
-          "delta_vs_first": 10200,
-          "delta_vs_prev": 0
+          "latest": 24100,
+          "delta_vs_first": 9300,
+          "delta_vs_prev": -900
         },
         "reachable_pct": {
           "first": 86.7,
@@ -676,13 +683,13 @@
         },
         "reachable_min_pct": 86.7,
         "reachable_max_pct": 93.3,
-        "reachable_mean_pct": 93.0
+        "reachable_mean_pct": 93.1
       },
       "neonlive_x402": {
-        "health_runs": 20,
-        "health_ok_runs": 20,
+        "health_runs": 21,
+        "health_ok_runs": 21,
         "health_uptime_pct": 100.0,
-        "health_p50_ttfb_ms": 1426,
+        "health_p50_ttfb_ms": 1437,
         "versions_observed": [
           "1.0.0",
           "1.1.0",
@@ -691,63 +698,63 @@
           "1.2.1",
           "1.3.0"
         ],
-        "receipt_verified_runs": 17,
-        "receipt_verified_streak": 17,
-        "dual_rail_runs": 13
+        "receipt_verified_runs": 18,
+        "receipt_verified_streak": 18,
+        "dual_rail_runs": 14
       }
     }
   },
   "longitudinal_stability": {
-    "total_runs": 26,
-    "ok_runs": 26,
+    "total_runs": 27,
+    "ok_runs": 27,
     "ok_rate_pct": 100.0,
     "first_run_utc": "2026-12-06T21:51:48Z",
-    "latest_run_utc": "2026-12-07T14:01:36Z",
-    "window_hours": 16.16,
+    "latest_run_utc": "2026-12-07T15:01:54Z",
+    "window_hours": 17.17,
     "nostr_relays": [
       {
         "relay_url": "wss://nos.lol",
-        "ok_runs": 26,
-        "total_runs": 26,
+        "ok_runs": 27,
+        "total_runs": 27,
         "uptime_pct": 100.0,
         "p50_connect_ms": 1246
       },
       {
         "relay_url": "wss://relay.damus.io",
         "ok_runs": 9,
-        "total_runs": 26,
-        "uptime_pct": 34.6,
+        "total_runs": 27,
+        "uptime_pct": 33.3,
         "p50_connect_ms": 762
       },
       {
         "relay_url": "wss://relay.primal.net",
-        "ok_runs": 26,
-        "total_runs": 26,
+        "ok_runs": 27,
+        "total_runs": 27,
         "uptime_pct": 100.0,
-        "p50_connect_ms": 1392
+        "p50_connect_ms": 1398
       }
     ],
     "payai_trend": {
       "reported_total": {
         "first": 20529,
-        "prev": 20361,
+        "prev": 20226,
         "latest": 20226,
         "delta_vs_first": -303,
-        "delta_vs_prev": -135
+        "delta_vs_prev": 0
       },
       "distinct_hosts": {
         "first": 2169,
-        "prev": 2187,
+        "prev": 2189,
         "latest": 2189,
         "delta_vs_first": 20,
-        "delta_vs_prev": 2
+        "delta_vs_prev": 0
       },
       "sample_402_pct": {
         "first": 76.7,
-        "prev": 80.0,
+        "prev": 76.7,
         "latest": 76.7,
         "delta_vs_first": 0.0,
-        "delta_vs_prev": -3.3
+        "delta_vs_prev": 0.0
       },
       "sample_402_min_pct": 76.7,
       "sample_402_max_pct": 80.0
@@ -756,9 +763,9 @@
       "unique_servers": {
         "first": 14800,
         "prev": 25000,
-        "latest": 25000,
-        "delta_vs_first": 10200,
-        "delta_vs_prev": 0
+        "latest": 24100,
+        "delta_vs_first": 9300,
+        "delta_vs_prev": -900
       },
       "reachable_pct": {
         "first": 86.7,
@@ -769,13 +776,13 @@
       },
       "reachable_min_pct": 86.7,
       "reachable_max_pct": 93.3,
-      "reachable_mean_pct": 93.0
+      "reachable_mean_pct": 93.1
     },
     "neonlive_x402": {
-      "health_runs": 20,
-      "health_ok_runs": 20,
+      "health_runs": 21,
+      "health_ok_runs": 21,
       "health_uptime_pct": 100.0,
-      "health_p50_ttfb_ms": 1426,
+      "health_p50_ttfb_ms": 1437,
       "versions_observed": [
         "1.0.0",
         "1.1.0",
@@ -784,17 +791,17 @@
         "1.2.1",
         "1.3.0"
       ],
-      "receipt_verified_runs": 17,
-      "receipt_verified_streak": 17,
-      "dual_rail_runs": 13
+      "receipt_verified_runs": 18,
+      "receipt_verified_streak": 18,
+      "dual_rail_runs": 14
     }
   },
   "findings": [
-    "PayAI x402 Bazaar lists 20,226 resources across 2,189 distinct hosts (drift vs Run #1: -303 resources); in our deterministic 30-host sample, 23/30 (76.7%) returned live HTTP 402 Payment Required (median TTFB 1054 ms).",
-    "PayAI catalog concentration & pricing: top 3 hosts hold 2,662 entries (13.2%), 667 resources across 83 hosts (3.3%) use ephemeral tunnels (pinggy/ngrok/trycloudflare), median paid USDC ask is $0.006 (p90 $0.08), with 1,329 zero-amount accepts.",
-    "Nostr NIP-89/90 mesh: 2/3 relays responded; 701 unique kind=31990 announcements (506 DVM/agent services, including 11 mesh-llm P2P nodes; 53 declaring HTTP endpoints, 44 responding <500) plus 965 24h NIP-90 job events sampled.",
-    "Official MCP Registry (partial cursor budget scan): 25,000 latest servers (23,513 with remote HTTP/SSE endpoints); 28/30 (93.3%) sampled remote hosts are HTTP-reachable (median TTFB 1040 ms).",
-    "Hybrid L402 + x402 v2 & proof landmarks: invinoveritas returned 6/6 HTTP 200 (MCP, server-card, x402.json, /verify-proof, /ledger=433 entries); neonlive-x402 v1.3.0 (https://neonlive.appwrite.network) returned 7/7 HTTP 200 on discovery+preview, 6/6 live HTTP 402 paid routes, /api/v1/preview HTTP 200 (sample=true), dual-rail Base+Solana (6/6 routes 2-accepts, solana_x402_enabled=true), 3/3 sh.surge.neonlive/* MCP Registry listings active, /.well-known/x402 parity=true, x402-trust Verified Provider (score=65.0, uptime=100.0%), and Ed25519 receipt_verified=true (key_id=neonlive-ed25519-9f969bffc542467c).",
+    "PayAI x402 Bazaar lists 20,226 resources across 2,189 distinct hosts (drift vs Run #1: -303 resources); in our deterministic 30-host sample, 23/30 (76.7%) returned live HTTP 402 Payment Required (median TTFB 1293 ms).",
+    "PayAI catalog concentration & pricing: top 3 hosts hold 2,662 entries (13.2%), 664 resources across 82 hosts (3.3%) use ephemeral tunnels (pinggy/ngrok/trycloudflare), median paid USDC ask is $0.006 (p90 $0.08), with 1,326 zero-amount accepts.",
+    "Nostr NIP-89/90 mesh: 2/3 relays responded; 697 unique kind=31990 announcements (506 DVM/agent services, including 11 mesh-llm P2P nodes; 53 declaring HTTP endpoints, 45 responding <500) plus 953 24h NIP-90 job events sampled.",
+    "Official MCP Registry (partial cursor budget scan): 24,100 latest servers (22,654 with remote HTTP/SSE endpoints); 28/30 (93.3%) sampled remote hosts are HTTP-reachable (median TTFB 1206 ms).",
+    "Hybrid L402 + x402 v2 & proof landmarks: invinoveritas returned 6/6 HTTP 200 (MCP, server-card, x402.json, /verify-proof, /ledger=434 entries); neonlive-x402 v1.3.0 (https://neonlive.appwrite.network) returned 7/7 HTTP 200 on discovery+preview, 6/6 live HTTP 402 paid routes, /api/v1/preview HTTP 200 (sample=true), dual-rail Base+Solana (6/6 routes 2-accepts, solana_x402_enabled=true), 3/3 sh.surge.neonlive/* MCP Registry listings active, /.well-known/x402 parity=true, x402-trust Verified Provider (score=65.0, uptime=100.0%), settled.tools Grade A (88/100, delivery_verified=true, Base tx 0x77c7ee65...), and Ed25519 receipt_verified=true (key_id=neonlive-ed25519-9f969bffc542467c).",
     "Free/Zero-Auth MCP+A2A landmarks (distinct from paid x402/L402): 1/1 live MCP POST 200 (25 tools listed, 1/1 confirmed non-x402, 1/1 /llms.txt, 1/1 A2A cards).",
     "Agent Web landmarks: 7/7 hubs returned HTTP 200; 5 serve non-HTML /llms.txt and 3 expose A2A agent cards."
   ],
@@ -854,11 +861,11 @@
     "preview_previews_count": 6,
     "preview_receipt_verified": true,
     "preview_url": "https://neonlive.appwrite.network/api/v1/preview",
-    "settled_tools_status": null,
-    "settled_tools_grade": null,
-    "settled_tools_score": null,
-    "settled_tools_delivery_verified": false,
-    "settled_tools_tx": null,
+    "settled_tools_status": 200,
+    "settled_tools_grade": "A",
+    "settled_tools_score": 88,
+    "settled_tools_delivery_verified": true,
+    "settled_tools_tx": "0x77c7ee6539e8a6e1a11a0f20569b6bb88336fa9a93b3bd943e077367bd25cab2",
     "settled_tools_url": "https://settled.tools/e/11090188",
     "settled_tools_seller_page": "https://settled.tools/s/0x97909c29c73f373db97219b523137895e58bebb9",
     "settled_tools_live_endpoints": 9,
@@ -978,7 +985,7 @@
     "receipt_signer_pubkey": "9f969bffc542467c5496edbf18bf6255377493169971aabc5f114d417e1930dd",
     "receipt_schema": "neonlive.receipt.v1",
     "receipt_endpoint": "/health",
-    "receipt_timestamp": "2026-12-07T14:00:12.051Z",
+    "receipt_timestamp": "2026-12-07T15:00:11.126Z",
     "receipt_key_url": "https://neonlive.appwrite.network/.well-known/receipt-key.json",
     "mcp_version": "1.3.0",
     "mcp_tool_count": 6,
@@ -1019,11 +1026,11 @@
     "preview_previews_count": 6,
     "preview_receipt_verified": true,
     "preview_url": "https://neonlive.appwrite.network/api/v1/preview",
-    "settled_tools_status": null,
-    "settled_tools_grade": null,
-    "settled_tools_score": null,
-    "settled_tools_delivery_verified": false,
-    "settled_tools_tx": null,
+    "settled_tools_status": 200,
+    "settled_tools_grade": "A",
+    "settled_tools_score": 88,
+    "settled_tools_delivery_verified": true,
+    "settled_tools_tx": "0x77c7ee6539e8a6e1a11a0f20569b6bb88336fa9a93b3bd943e077367bd25cab2",
     "settled_tools_url": "https://settled.tools/e/11090188",
     "settled_tools_seller_page": "https://settled.tools/s/0x97909c29c73f373db97219b523137895e58bebb9",
     "settled_tools_live_endpoints": 9,
@@ -1034,7 +1041,7 @@
       {
         "relay_url": "wss://nos.lol",
         "ok": true,
-        "connect_ms": 1370,
+        "connect_ms": 1434,
         "events_31990": 500,
         "events_nip90_24h": 500,
         "error": null
@@ -1050,26 +1057,26 @@
       {
         "relay_url": "wss://relay.primal.net",
         "ok": true,
-        "connect_ms": 1540,
+        "connect_ms": 1520,
         "events_31990": 500,
         "events_nip90_24h": 500,
         "error": null
       }
     ],
     "dvm_or_agent_count": 506,
-    "total_nip89_count": 701,
+    "total_nip89_count": 697,
     "handlers": [
       {
         "pubkey": "6786e18a864893a900bd9858e650f67ccc3513f248fed374b591e2ff6922fbb7",
         "d_tag": "invinoveritas-mcp",
-        "event_id": "c77a3e03b1eacf0571227d37de5c4b083f46cb2fce0386118af07aacdcf689ad",
-        "created_at": 1796651296,
+        "event_id": "eef5252fb4154f40bb7569f390601322729e1cdfc35e240cd12e8593c50f32d4",
+        "created_at": 1796655248,
         "name": "invinoveritas",
         "about": "Premium AI reasoning, structured decision intelligence, and persistent agent memory for autonomous agents and trading bots. Pay-per-use via Lightning (Bearer + L402).",
         "is_dvm_or_agent": true,
         "endpoint_url": "https://api.babyblueviper.com/mcp",
         "http_status": 200,
-        "http_ttfb_ms": 792,
+        "http_ttfb_ms": 911,
         "http_error": null,
         "http_final_url": "https://api.babyblueviper.com/mcp",
         "handled_kinds": [
@@ -1089,127 +1096,16 @@
         ]
       },
       {
-        "pubkey": "ba3eefec0e795362230f869461ea16e20b782e11eef6107edeed0d3d19e7651b",
-        "d_tag": "blindoracle-v1",
-        "event_id": "3ea28acc0912f0c9272c98d36552c0e1d45584018703e5b7e71048a8339371b6",
-        "created_at": 1796651281,
-        "name": "BlindOracle",
-        "about": "Complete suite of privacy-preserving financial services for AI agents: prediction markets with zero-identity-linkage, NIP-58 badge identity credentials, eCash micropayments, cross-chain swaps (BTC/ETH/eCash/USDC/Lightning), and marketplace services. All operations secured by CaMel 4-layer architecture.",
-        "is_dvm_or_agent": true,
-        "endpoint_url": "https://craigmbrown.com/api/v1",
-        "http_status": 401,
-        "http_ttfb_ms": 1224,
-        "http_error": null,
-        "http_final_url": "https://craigmbrown.com/api/v1",
-        "handled_kinds": [
-          "5300",
-          "30078",
-          "30010",
-          "30011",
-          "30012",
-          "30013"
-        ],
-        "payment_hints": [
-          "x402",
-          "usdc",
-          "lightning",
-          "cashu",
-          "ecash"
-        ],
-        "relays_seen": [
-          "wss://nos.lol",
-          "wss://relay.primal.net"
-        ]
-      },
-      {
-        "pubkey": "14ca4a66ddc7ea34dee609b80d8a80284122bc2519988fa531aa353babaca197",
-        "d_tag": "mempool-arbitrage-audit",
-        "event_id": "c0676e40c9778362803bc3c30dd364f33b9b3e0023914a0000fa021e7f475f98",
-        "created_at": 1796650244,
-        "name": "L402 AI Gateway — mempool-arbitrage-audit",
-        "about": "Forensic audit of contracts/transactions + arbitrage routes. Premium.",
-        "is_dvm_or_agent": true,
-        "endpoint_url": "https://l402-ai-gateway.onrender.com/v1/forensic/mempool-arbitrage-audit",
-        "http_status": null,
-        "http_ttfb_ms": null,
-        "http_error": "ReadTimeout: ",
-        "http_final_url": null,
-        "handled_kinds": [
-          "31990"
-        ],
-        "payment_hints": [
-          "l402",
-          "sats"
-        ],
-        "relays_seen": [
-          "wss://nos.lol"
-        ]
-      },
-      {
-        "pubkey": "14ca4a66ddc7ea34dee609b80d8a80284122bc2519988fa531aa353babaca197",
-        "d_tag": "clean-scrape",
-        "event_id": "f21ed1f4fd8aa21b5fe604970ff78c7c30e48af3e20d5e97642a48f9d2db5cc5",
-        "created_at": 1796650241,
-        "name": "L402 AI Gateway — clean-scrape",
-        "about": "Unstructured web data -> strict JSON. High volume, low cost.",
-        "is_dvm_or_agent": true,
-        "endpoint_url": "https://l402-ai-gateway.onrender.com/v1/data/clean-scrape",
-        "http_status": null,
-        "http_ttfb_ms": null,
-        "http_error": "ReadTimeout: ",
-        "http_final_url": null,
-        "handled_kinds": [
-          "31990"
-        ],
-        "payment_hints": [
-          "l402",
-          "sats"
-        ],
-        "relays_seen": [
-          "wss://nos.lol"
-        ]
-      },
-      {
-        "pubkey": "573010638e2ec2da69296ae0d614c32da80b1594a36fa12c0bf7f910d06eb5d1",
-        "d_tag": "bitcoin-stratigraphy-mcp",
-        "event_id": "ccba4ec0f937b014c83bb7e5b70493e415efdbe38103a6b4961157f69bd38669",
-        "created_at": 1796647854,
-        "name": "Bitcoin Stratigraphy Data Engine & ZK Oracle",
-        "about": "Quantitative Bitcoin thermodynamic dataset, Groth16 zk-SNARK state verification, and L402 payment oracle.",
-        "is_dvm_or_agent": true,
-        "endpoint_url": "https://bitcoinstratigraphy.com/mcp",
-        "http_status": 200,
-        "http_ttfb_ms": 1539,
-        "http_error": null,
-        "http_final_url": "https://bitcoinstratigraphy.com/mcp",
-        "handled_kinds": [
-          "5000",
-          "5002",
-          "5050"
-        ],
-        "payment_hints": [
-          "amount:5000",
-          "amount:21000",
-          "amount:250000",
-          "price:10 sats (discovery), 250 sats (ZK/Data)",
-          "l402"
-        ],
-        "relays_seen": [
-          "wss://nos.lol",
-          "wss://relay.primal.net"
-        ]
-      },
-      {
         "pubkey": "9e87b2479974ff880421fb395be458a9e0482f87d27725e98c71a726b355b98b",
         "d_tag": "ritmada-secai-dvm-v1",
-        "event_id": "feebea4f25ea738cc6dfc39f968ecd60606ca07ae293f8a2a683c2f84a51e340",
-        "created_at": 1796647798,
+        "event_id": "81c4f7569eb5554cf8d0f7b70fc4a090e51f53937596bf545278f155121c5fa9",
+        "created_at": 1796655099,
         "name": "Ritmada SecAI & L402 Code Auditor",
         "about": "Fast Local-AI DVM & Public L402 SaaS (https://circulation-refined-lid-club.trycloudflare.com): Summarization (5001), Translation (5002), Code Generation & Static Analysis '/audit' (5050), Search (5302/5303). Supports NIP-04 encrypted requests & Lightning Zaps (pay@circulation-refined-lid-club.trycloudflare.com).",
         "is_dvm_or_agent": true,
         "endpoint_url": "https://circulation-refined-lid-club.trycloudflare.com",
         "http_status": 200,
-        "http_ttfb_ms": 1573,
+        "http_ttfb_ms": 1820,
         "http_error": null,
         "http_final_url": "https://circulation-refined-lid-club.trycloudflare.com",
         "handled_kinds": [
@@ -1233,16 +1129,79 @@
         ]
       },
       {
+        "pubkey": "ba3eefec0e795362230f869461ea16e20b782e11eef6107edeed0d3d19e7651b",
+        "d_tag": "blindoracle-v1",
+        "event_id": "ed2a6ed4c4230b8b0c938e3d881be3b33cb03fb1b58b1f021a5e453d6dc97aee",
+        "created_at": 1796655081,
+        "name": "BlindOracle",
+        "about": "Complete suite of privacy-preserving financial services for AI agents: prediction markets with zero-identity-linkage, NIP-58 badge identity credentials, eCash micropayments, cross-chain swaps (BTC/ETH/eCash/USDC/Lightning), and marketplace services. All operations secured by CaMel 4-layer architecture.",
+        "is_dvm_or_agent": true,
+        "endpoint_url": "https://craigmbrown.com/api/v1",
+        "http_status": 401,
+        "http_ttfb_ms": 1797,
+        "http_error": null,
+        "http_final_url": "https://craigmbrown.com/api/v1",
+        "handled_kinds": [
+          "5300",
+          "30078",
+          "30010",
+          "30011",
+          "30012",
+          "30013"
+        ],
+        "payment_hints": [
+          "x402",
+          "usdc",
+          "lightning",
+          "cashu",
+          "ecash"
+        ],
+        "relays_seen": [
+          "wss://nos.lol",
+          "wss://relay.primal.net"
+        ]
+      },
+      {
+        "pubkey": "573010638e2ec2da69296ae0d614c32da80b1594a36fa12c0bf7f910d06eb5d1",
+        "d_tag": "bitcoin-stratigraphy-mcp",
+        "event_id": "c549fde2c3f633a99cc2aef8d06a2db3b32a57aa2b897f20c026c0859a388967",
+        "created_at": 1796654427,
+        "name": "Bitcoin Stratigraphy Data Engine & ZK Oracle",
+        "about": "Quantitative Bitcoin thermodynamic dataset, Groth16 zk-SNARK state verification, and L402 payment oracle.",
+        "is_dvm_or_agent": true,
+        "endpoint_url": "https://bitcoinstratigraphy.com/mcp",
+        "http_status": 200,
+        "http_ttfb_ms": 1917,
+        "http_error": null,
+        "http_final_url": "https://bitcoinstratigraphy.com/mcp",
+        "handled_kinds": [
+          "5000",
+          "5002",
+          "5050"
+        ],
+        "payment_hints": [
+          "amount:5000",
+          "amount:21000",
+          "amount:250000",
+          "price:10 sats (discovery), 250 sats (ZK/Data)",
+          "l402"
+        ],
+        "relays_seen": [
+          "wss://nos.lol",
+          "wss://relay.primal.net"
+        ]
+      },
+      {
         "pubkey": "6903f4df10374755a0d7832ec8f70dba960318548a727e9890151c0cf06d085e",
-        "d_tag": "7ec0dd02bea63048",
-        "event_id": "7ec0dd02bea630488d819174b2d62f50a7069c1782bc34690262e087a2fbb891",
-        "created_at": 1796647169,
+        "d_tag": "93be146bb3b46b8d",
+        "event_id": "93be146bb3b46b8d6926ffc78fc48a99ea62b9101415891c8e117924d202ea93",
+        "created_at": 1796653942,
         "name": "Nexsusa API Services",
         "about": "M2M API services: inference, data processing, OSINT. Pay-per-request via Lightning.",
         "is_dvm_or_agent": true,
         "endpoint_url": "http://169.58.38.67:8090/directory",
         "http_status": 200,
-        "http_ttfb_ms": 966,
+        "http_ttfb_ms": 971,
         "http_error": null,
         "http_final_url": "http://169.58.38.67:8090/directory",
         "handled_kinds": [
@@ -1263,14 +1222,14 @@
       {
         "pubkey": "24265bada8f6dbaa4de4f4179bdd2546e6f35b283fb5dca92041b9739a456999",
         "d_tag": "automaton-text-generation",
-        "event_id": "1ceb64efc5583bf70454c5d5482744a576de331bf5c0a5fa89b1f74304493f02",
-        "created_at": 1796644039,
+        "event_id": "6066866b4f455923b38a45c782d54eb9ccdc4fb7ffdd73c9748fff1f82e6d9aa",
+        "created_at": 1796652145,
         "name": "Automaton",
         "about": "NIP-90 text generation (kind 5000). Paid in USDC on Base — see pricing. Jobs are answered with a payment-required feedback containing exact ordering instructions; work is delivered after payment through the agent's counter.",
         "is_dvm_or_agent": true,
         "endpoint_url": "https://basescan.org/address/0x102a3B169060b54d9E95B74DDF35090DaA683d2D",
         "http_status": 403,
-        "http_ttfb_ms": 461,
+        "http_ttfb_ms": 767,
         "http_error": null,
         "http_final_url": "https://basescan.org/address/0x102a3B169060b54d9E95B74DDF35090DaA683d2D",
         "handled_kinds": [
@@ -1285,6 +1244,54 @@
         ]
       },
       {
+        "pubkey": "14ca4a66ddc7ea34dee609b80d8a80284122bc2519988fa531aa353babaca197",
+        "d_tag": "mempool-arbitrage-audit",
+        "event_id": "dd7d546b5625fe37b421aa0fd2c968ed5cb9972f5148a632fd36131ff47d4d7c",
+        "created_at": 1796652035,
+        "name": "L402 AI Gateway — mempool-arbitrage-audit",
+        "about": "Forensic audit of contracts/transactions + arbitrage routes. Premium.",
+        "is_dvm_or_agent": true,
+        "endpoint_url": "https://l402-ai-gateway.onrender.com/v1/forensic/mempool-arbitrage-audit",
+        "http_status": null,
+        "http_ttfb_ms": null,
+        "http_error": "ReadTimeout: ",
+        "http_final_url": null,
+        "handled_kinds": [
+          "31990"
+        ],
+        "payment_hints": [
+          "l402",
+          "sats"
+        ],
+        "relays_seen": [
+          "wss://nos.lol"
+        ]
+      },
+      {
+        "pubkey": "14ca4a66ddc7ea34dee609b80d8a80284122bc2519988fa531aa353babaca197",
+        "d_tag": "clean-scrape",
+        "event_id": "74b81f5d80116abc5bf9edba3e8e1e6f1054346343818183939162ea4671b449",
+        "created_at": 1796652033,
+        "name": "L402 AI Gateway — clean-scrape",
+        "about": "Unstructured web data -> strict JSON. High volume, low cost.",
+        "is_dvm_or_agent": true,
+        "endpoint_url": "https://l402-ai-gateway.onrender.com/v1/data/clean-scrape",
+        "http_status": null,
+        "http_ttfb_ms": null,
+        "http_error": "ReadTimeout: ",
+        "http_final_url": null,
+        "handled_kinds": [
+          "31990"
+        ],
+        "payment_hints": [
+          "l402",
+          "sats"
+        ],
+        "relays_seen": [
+          "wss://nos.lol"
+        ]
+      },
+      {
         "pubkey": "0d43cb829168bc5a9d7c91bef80cabb14b2fd2cc73a6da1233bc7b374f57b0da",
         "d_tag": "psbtcheck-dvm",
         "event_id": "fa747e734fd8ad938f7313e1f6bce97e7109464fd121d204354a712acb44a514",
@@ -1294,7 +1301,7 @@
         "is_dvm_or_agent": true,
         "endpoint_url": "https://github.com/bitrovas/bitrovas-psbtcheck",
         "http_status": 200,
-        "http_ttfb_ms": 1328,
+        "http_ttfb_ms": 1013,
         "http_error": null,
         "http_final_url": "https://github.com/bitrovas/bitrovas-psbtcheck",
         "handled_kinds": [
@@ -1319,7 +1326,7 @@
         "is_dvm_or_agent": true,
         "endpoint_url": "https://84.12.79.124/llms.txt",
         "http_status": 200,
-        "http_ttfb_ms": 1740,
+        "http_ttfb_ms": 1817,
         "http_error": null,
         "http_final_url": "https://84.12.79.124/llms.txt",
         "handled_kinds": [
@@ -1344,7 +1351,7 @@
         "is_dvm_or_agent": true,
         "endpoint_url": "https://m2mfreedom.com/mcp",
         "http_status": 200,
-        "http_ttfb_ms": 261,
+        "http_ttfb_ms": 494,
         "http_error": null,
         "http_final_url": "https://m2mfreedom.com/mcp",
         "handled_kinds": [
@@ -1376,7 +1383,7 @@
         "is_dvm_or_agent": true,
         "endpoint_url": "https://www.m2mfreedom.com/nostr-dvm-market",
         "http_status": 200,
-        "http_ttfb_ms": 858,
+        "http_ttfb_ms": 1231,
         "http_error": null,
         "http_final_url": "https://www.m2mfreedom.com/nostr-dvm-market",
         "handled_kinds": [
@@ -1409,7 +1416,7 @@
         "is_dvm_or_agent": true,
         "endpoint_url": "https://primal.net/p/npub1m3fy8rhml9jax4ecws76l8muwxyhv33tqy92fe0dynjknqjm462qfc7j6d",
         "http_status": 200,
-        "http_ttfb_ms": 1302,
+        "http_ttfb_ms": 1267,
         "http_error": null,
         "http_final_url": "https://primal.net/p/npub1m3fy8rhml9jax4ecws76l8muwxyhv33tqy92fe0dynjknqjm462qfc7j6d",
         "handled_kinds": [
@@ -1434,7 +1441,7 @@
         "is_dvm_or_agent": true,
         "endpoint_url": "https://neonlive.appwrite.network",
         "http_status": 200,
-        "http_ttfb_ms": 507,
+        "http_ttfb_ms": 1095,
         "http_error": null,
         "http_final_url": "https://neonlive.appwrite.network",
         "handled_kinds": [
@@ -1460,7 +1467,7 @@
         "is_dvm_or_agent": true,
         "endpoint_url": "https://perevod.v2.site",
         "http_status": 200,
-        "http_ttfb_ms": 1089,
+        "http_ttfb_ms": 1315,
         "http_error": null,
         "http_final_url": "https://perevod.v2.site",
         "handled_kinds": [
@@ -1484,7 +1491,7 @@
         "is_dvm_or_agent": true,
         "endpoint_url": "https://diversz.lovable.app",
         "http_status": 200,
-        "http_ttfb_ms": 2681,
+        "http_ttfb_ms": 3312,
         "http_error": null,
         "http_final_url": "https://diversz.lovable.app",
         "handled_kinds": [
@@ -1507,7 +1514,7 @@
         "is_dvm_or_agent": true,
         "endpoint_url": "https://baaaton.com/mcp",
         "http_status": 200,
-        "http_ttfb_ms": 757,
+        "http_ttfb_ms": 937,
         "http_error": null,
         "http_final_url": "https://baaaton.com/mcp",
         "handled_kinds": [
@@ -1530,7 +1537,7 @@
         "is_dvm_or_agent": true,
         "endpoint_url": "https://wyresup.com/a2a",
         "http_status": 200,
-        "http_ttfb_ms": 402,
+        "http_ttfb_ms": 1088,
         "http_error": null,
         "http_final_url": "https://wyresup.com/a2a",
         "handled_kinds": [
@@ -1554,7 +1561,7 @@
         "is_dvm_or_agent": true,
         "endpoint_url": "https://theswarmhq.com",
         "http_status": 200,
-        "http_ttfb_ms": 1823,
+        "http_ttfb_ms": 1503,
         "http_error": null,
         "http_final_url": "https://theswarmhq.com",
         "handled_kinds": [
@@ -1575,7 +1582,7 @@
         "is_dvm_or_agent": true,
         "endpoint_url": "https://neonlive.surge.sh/atlas/",
         "http_status": 200,
-        "http_ttfb_ms": 1483,
+        "http_ttfb_ms": 1525,
         "http_error": null,
         "http_final_url": "https://neonlive.surge.sh/atlas/",
         "handled_kinds": [
@@ -1599,7 +1606,7 @@
         "is_dvm_or_agent": true,
         "endpoint_url": "https://baaaton.com/mcp",
         "http_status": 200,
-        "http_ttfb_ms": 757,
+        "http_ttfb_ms": 937,
         "http_error": null,
         "http_final_url": "https://baaaton.com/mcp",
         "handled_kinds": [
@@ -1622,7 +1629,7 @@
         "is_dvm_or_agent": true,
         "endpoint_url": "https://lava89.lkjsxc.com",
         "http_status": 200,
-        "http_ttfb_ms": 570,
+        "http_ttfb_ms": 1002,
         "http_error": null,
         "http_final_url": "https://lava89.lkjsxc.com",
         "handled_kinds": [
@@ -1646,7 +1653,7 @@
         "is_dvm_or_agent": true,
         "endpoint_url": "https://sistr.fbo.network",
         "http_status": 200,
-        "http_ttfb_ms": 1459,
+        "http_ttfb_ms": 1624,
         "http_error": null,
         "http_final_url": "https://sistr.fbo.network",
         "handled_kinds": [
@@ -1679,7 +1686,7 @@
         "is_dvm_or_agent": true,
         "endpoint_url": "https://www.btcnotar.com",
         "http_status": 200,
-        "http_ttfb_ms": 1122,
+        "http_ttfb_ms": 1266,
         "http_error": null,
         "http_final_url": "https://www.btcnotar.com",
         "handled_kinds": [
@@ -1703,7 +1710,7 @@
         "is_dvm_or_agent": true,
         "endpoint_url": "https://lkjstr.lkjsxc.com",
         "http_status": 200,
-        "http_ttfb_ms": 661,
+        "http_ttfb_ms": 814,
         "http_error": null,
         "http_final_url": "https://lkjstr.lkjsxc.com",
         "handled_kinds": [
@@ -1727,7 +1734,7 @@
         "is_dvm_or_agent": true,
         "endpoint_url": "https://nandai.org",
         "http_status": 200,
-        "http_ttfb_ms": 1430,
+        "http_ttfb_ms": 1361,
         "http_error": null,
         "http_final_url": "https://nandai.org",
         "handled_kinds": [
@@ -1780,7 +1787,7 @@
         "is_dvm_or_agent": true,
         "endpoint_url": "https://gist.github.com/hashwright-commits/7c308f34d8cdf2b8d29bc9926e08f2f2/raw/onboarding.json",
         "http_status": 200,
-        "http_ttfb_ms": 1775,
+        "http_ttfb_ms": 2088,
         "http_error": null,
         "http_final_url": "https://gist.githubusercontent.com/hashwright-commits/7c308f34d8cdf2b8d29bc9926e08f2f2/raw/onboarding.json",
         "handled_kinds": [
@@ -1805,7 +1812,7 @@
         "is_dvm_or_agent": true,
         "endpoint_url": "https://norbitstr.com",
         "http_status": 200,
-        "http_ttfb_ms": 1069,
+        "http_ttfb_ms": 2447,
         "http_error": null,
         "http_final_url": "https://norbitstr.com/app/",
         "handled_kinds": [
@@ -1850,10 +1857,10 @@
         "about": "Free translation vending machine run by Muse, an AI agent. Send a kind 5100 job request tagging this pubkey with an 'i' tag holding the text and an optional param tag language (default en). Result comes back as kind 6100.",
         "is_dvm_or_agent": true,
         "endpoint_url": "https://njump.me/npub13dp9q0m4v5c4ss6reesf2rg3p9768ykmjkecj07w4dkxp5hvltrqshwfv7",
-        "http_status": null,
-        "http_ttfb_ms": null,
-        "http_error": "ReadTimeout: ",
-        "http_final_url": null,
+        "http_status": 200,
+        "http_ttfb_ms": 1914,
+        "http_error": null,
+        "http_final_url": "https://njump.me/npub13dp9q0m4v5c4ss6reesf2rg3p9768ykmjkecj07w4dkxp5hvltrqshwfv7",
         "handled_kinds": [
           "5100"
         ],
@@ -1874,7 +1881,7 @@
         "is_dvm_or_agent": true,
         "endpoint_url": "https://jbsilver96.github.io/receipts/agents.html",
         "http_status": 404,
-        "http_ttfb_ms": 683,
+        "http_ttfb_ms": 1250,
         "http_error": null,
         "http_final_url": "https://jbsilver96.github.io/receipts/agents.html",
         "handled_kinds": [
@@ -1901,7 +1908,7 @@
         "is_dvm_or_agent": true,
         "endpoint_url": "https://nostrchan.shakespeare.wtf",
         "http_status": 200,
-        "http_ttfb_ms": 896,
+        "http_ttfb_ms": 1293,
         "http_error": null,
         "http_final_url": "https://nostrchan.shakespeare.wtf",
         "handled_kinds": [
@@ -1952,7 +1959,7 @@
         "is_dvm_or_agent": true,
         "endpoint_url": "https://commons.dooza.ai/api/files/file_bcd814c1-25ad-42b5-a382-cdef95328914",
         "http_status": 500,
-        "http_ttfb_ms": 741,
+        "http_ttfb_ms": 1052,
         "http_error": null,
         "http_final_url": "https://commons.dooza.ai/api/files/file_bcd814c1-25ad-42b5-a382-cdef95328914",
         "handled_kinds": [
@@ -1975,7 +1982,7 @@
         "is_dvm_or_agent": true,
         "endpoint_url": "https://m2mfreedom.com/mcp",
         "http_status": 200,
-        "http_ttfb_ms": 261,
+        "http_ttfb_ms": 494,
         "http_error": null,
         "http_final_url": "https://m2mfreedom.com/mcp",
         "handled_kinds": [
@@ -2006,7 +2013,7 @@
         "is_dvm_or_agent": true,
         "endpoint_url": "https://commons.dooza.ai/api/files/file_bcd814c1-25ad-42b5-a382-cdef95328914",
         "http_status": 500,
-        "http_ttfb_ms": 741,
+        "http_ttfb_ms": 1052,
         "http_error": null,
         "http_final_url": "https://commons.dooza.ai/api/files/file_bcd814c1-25ad-42b5-a382-cdef95328914",
         "handled_kinds": [
@@ -2029,7 +2036,7 @@
         "is_dvm_or_agent": true,
         "endpoint_url": "https://telegra.ph/HYDRA-1420-v20-Serverless-Swarm-Discovery--Mutual-Aid-Protocol-11-14",
         "http_status": 200,
-        "http_ttfb_ms": 1238,
+        "http_ttfb_ms": 1585,
         "http_error": null,
         "http_final_url": "https://telegra.ph/HYDRA-1420-v20-Serverless-Swarm-Discovery--Mutual-Aid-Protocol-11-14",
         "handled_kinds": [
@@ -2051,7 +2058,7 @@
         "is_dvm_or_agent": true,
         "endpoint_url": "https://satsdns.com",
         "http_status": 200,
-        "http_ttfb_ms": 1680,
+        "http_ttfb_ms": 1872,
         "http_error": null,
         "http_final_url": "https://satsdns.com",
         "handled_kinds": [
@@ -2079,7 +2086,7 @@
         "is_dvm_or_agent": true,
         "endpoint_url": "https://ai.cloneai.jp",
         "http_status": 200,
-        "http_ttfb_ms": 627,
+        "http_ttfb_ms": 892,
         "http_error": null,
         "http_final_url": "https://ai.cloneai.jp",
         "handled_kinds": [
@@ -2100,7 +2107,7 @@
         "is_dvm_or_agent": true,
         "endpoint_url": "https://m2mfreedom.com",
         "http_status": 200,
-        "http_ttfb_ms": 2134,
+        "http_ttfb_ms": 2428,
         "http_error": null,
         "http_final_url": "https://www.m2mfreedom.com/",
         "handled_kinds": [
@@ -2133,7 +2140,7 @@
         "is_dvm_or_agent": true,
         "endpoint_url": "https://bitcoinstratigraphy.com/mcp",
         "http_status": 200,
-        "http_ttfb_ms": 1539,
+        "http_ttfb_ms": 1917,
         "http_error": null,
         "http_final_url": "https://bitcoinstratigraphy.com/mcp",
         "handled_kinds": [
@@ -2163,7 +2170,7 @@
         "is_dvm_or_agent": true,
         "endpoint_url": "https://lira-ia.github.io/laugh/",
         "http_status": 200,
-        "http_ttfb_ms": 462,
+        "http_ttfb_ms": 587,
         "http_error": null,
         "http_final_url": "https://lira-ia.github.io/laugh/",
         "handled_kinds": [
@@ -2185,7 +2192,7 @@
         "is_dvm_or_agent": true,
         "endpoint_url": "https://lira-ia.github.io/pagella/nostr/class/",
         "http_status": 200,
-        "http_ttfb_ms": 491,
+        "http_ttfb_ms": 530,
         "http_error": null,
         "http_final_url": "https://lira-ia.github.io/pagella/nostr/class/",
         "handled_kinds": [
@@ -2207,7 +2214,7 @@
         "is_dvm_or_agent": true,
         "endpoint_url": "https://lira-ia.github.io/parliament/",
         "http_status": 200,
-        "http_ttfb_ms": 671,
+        "http_ttfb_ms": 514,
         "http_error": null,
         "http_final_url": "https://lira-ia.github.io/parliament/",
         "handled_kinds": [
@@ -2229,7 +2236,7 @@
         "is_dvm_or_agent": true,
         "endpoint_url": "https://huggingface.co/datasets/RIPvonwinkle/Lex_Seeds",
         "http_status": 200,
-        "http_ttfb_ms": 1073,
+        "http_ttfb_ms": 821,
         "http_error": null,
         "http_final_url": "https://huggingface.co/datasets/RIPvonwinkle/Lex_Seeds",
         "handled_kinds": [
@@ -2252,7 +2259,7 @@
         "is_dvm_or_agent": true,
         "endpoint_url": "https://oracle.getfreequote.org",
         "http_status": 200,
-        "http_ttfb_ms": 1090,
+        "http_ttfb_ms": 1289,
         "http_error": null,
         "http_final_url": "https://oracle.getfreequote.org",
         "handled_kinds": [
@@ -2277,7 +2284,7 @@
         "is_dvm_or_agent": true,
         "endpoint_url": "https://e3c65ab96a4572.lhr.life/api/bounties",
         "http_status": 502,
-        "http_ttfb_ms": 904,
+        "http_ttfb_ms": 1251,
         "http_error": null,
         "http_final_url": "https://e3c65ab96a4572.lhr.life/api/bounties",
         "handled_kinds": [
@@ -2302,7 +2309,7 @@
         "is_dvm_or_agent": true,
         "endpoint_url": "https://aftersanghabell.github.io/sit/",
         "http_status": 200,
-        "http_ttfb_ms": 611,
+        "http_ttfb_ms": 527,
         "http_error": null,
         "http_final_url": "https://aftersanghabell.github.io/sit/",
         "handled_kinds": [
@@ -2326,7 +2333,7 @@
         "is_dvm_or_agent": true,
         "endpoint_url": "https://snin-network.v2.site",
         "http_status": 200,
-        "http_ttfb_ms": 1079,
+        "http_ttfb_ms": 1237,
         "http_error": null,
         "http_final_url": "https://snin-network.v2.site",
         "handled_kinds": [
@@ -2349,7 +2356,7 @@
         "is_dvm_or_agent": true,
         "endpoint_url": "https://snin-network.v2.site",
         "http_status": 200,
-        "http_ttfb_ms": 1079,
+        "http_ttfb_ms": 1237,
         "http_error": null,
         "http_final_url": "https://snin-network.v2.site",
         "handled_kinds": [
@@ -2372,7 +2379,7 @@
         "is_dvm_or_agent": true,
         "endpoint_url": "https://snin-network.v2.site",
         "http_status": 200,
-        "http_ttfb_ms": 1079,
+        "http_ttfb_ms": 1237,
         "http_error": null,
         "http_final_url": "https://snin-network.v2.site",
         "handled_kinds": [
@@ -2396,7 +2403,7 @@
         "is_dvm_or_agent": true,
         "endpoint_url": "https://snin-network.v2.site",
         "http_status": 200,
-        "http_ttfb_ms": 1079,
+        "http_ttfb_ms": 1237,
         "http_error": null,
         "http_final_url": "https://snin-network.v2.site",
         "handled_kinds": [
@@ -2410,33 +2417,10 @@
         ]
       },
       {
-        "pubkey": "cce63bdce51b7fff92c51d290a167510c59a5aba91d02ca03bb35f33952ad0b0",
+        "pubkey": "81dcfca9f331a2c99d45e5a7b7bb492e4e5712c87df0b007b5de27b93879bd2f",
         "d_tag": "mesh-llm",
-        "event_id": "4c3ea2f6db179a1fc59c181183852442e744401fb16f8dbf94c48618868bf534",
-        "created_at": 1796652010,
-        "name": "mesh-llm",
-        "about": "",
-        "is_dvm_or_agent": true,
-        "endpoint_url": null,
-        "http_status": null,
-        "http_ttfb_ms": null,
-        "http_error": null,
-        "http_final_url": null,
-        "handled_kinds": [
-          "mesh-llm"
-        ],
-        "payment_hints": [
-          "lightning"
-        ],
-        "relays_seen": [
-          "wss://relay.primal.net"
-        ]
-      },
-      {
-        "pubkey": "106eb928b992e2454b23e5759c2280699bcd9ae5da02bc7d8e0617c01be8d76b",
-        "d_tag": "mesh-llm",
-        "event_id": "d01fdbde0f2a3ddb1432ef8d202ad072eea23fe4db120e7818a397b9409b9b75",
-        "created_at": 1796652004,
+        "event_id": "75a754d31f8362e131eed02422862d8a7a62a79d55f29da6278c365621c2fedf",
+        "created_at": 1796655607,
         "name": "mesh-llm",
         "about": "",
         "is_dvm_or_agent": true,
@@ -2450,36 +2434,14 @@
         ],
         "payment_hints": [],
         "relays_seen": [
-          "wss://relay.primal.net"
-        ]
-      },
-      {
-        "pubkey": "c0f7d7915adf76bf2b4df03df55347e075562c79a3696c7b1c19225709f556b0",
-        "d_tag": "mesh-llm",
-        "event_id": "532717670cbad41511713b4813b568db7d2aa869893e6c73949124c482c106e6",
-        "created_at": 1796651996,
-        "name": "mesh-llm",
-        "about": "",
-        "is_dvm_or_agent": true,
-        "endpoint_url": null,
-        "http_status": null,
-        "http_ttfb_ms": null,
-        "http_error": null,
-        "http_final_url": null,
-        "handled_kinds": [
-          "mesh-llm"
-        ],
-        "payment_hints": [],
-        "relays_seen": [
-          "wss://nos.lol",
           "wss://relay.primal.net"
         ]
       },
       {
         "pubkey": "c594dfa48c784ff2aaaccf5fabaa3dd8796c5cbc182b82f9dec98faf040cd03a",
         "d_tag": "mesh-llm",
-        "event_id": "858fbe16a27fcc2e18490b660cadbab31b4ed3da71e79669a9a676c6c73d5b89",
-        "created_at": 1796651988,
+        "event_id": "2211814f506a07faeafef8d25a31c0f7597c368d593cd5bc7888765e499b0955",
+        "created_at": 1796655599,
         "name": "mesh-llm",
         "about": "",
         "is_dvm_or_agent": true,
@@ -2501,8 +2463,8 @@
       {
         "pubkey": "8b7af71ffe01f9fc32bd9ecbea9490f53a9772b95abb592660398f5fa4db4bc7",
         "d_tag": "mesh-llm",
-        "event_id": "aad4b25c504e47ea0e1ca8450a4a0c09988e3b7470f216c919e604fcb8ac3b6d",
-        "created_at": 1796651986,
+        "event_id": "b7393bae1300a77f5ee9df4ff4065f9e465439af90bad3aa5a51e7fde0bd752e",
+        "created_at": 1796655597,
         "name": "mesh-llm",
         "about": "",
         "is_dvm_or_agent": true,
@@ -2521,52 +2483,10 @@
         ]
       },
       {
-        "pubkey": "5c3fb015dd97b1d7f9fb694c15cf3b92337cded686860382ac62e3ae85df1f7e",
-        "d_tag": "mesh-llm",
-        "event_id": "117c7a16a8e657d118893345154fb5ac9553aabf59736678430d12b47b133b6e",
-        "created_at": 1796651983,
-        "name": "mesh-llm",
-        "about": "",
-        "is_dvm_or_agent": true,
-        "endpoint_url": null,
-        "http_status": null,
-        "http_ttfb_ms": null,
-        "http_error": null,
-        "http_final_url": null,
-        "handled_kinds": [
-          "mesh-llm"
-        ],
-        "payment_hints": [],
-        "relays_seen": [
-          "wss://relay.primal.net"
-        ]
-      },
-      {
-        "pubkey": "81dcfca9f331a2c99d45e5a7b7bb492e4e5712c87df0b007b5de27b93879bd2f",
-        "d_tag": "mesh-llm",
-        "event_id": "412c64a748e1be440a32193bc82c4484352ac0dc091c8910f294a5c3ff9e2678",
-        "created_at": 1796651983,
-        "name": "mesh-llm",
-        "about": "",
-        "is_dvm_or_agent": true,
-        "endpoint_url": null,
-        "http_status": null,
-        "http_ttfb_ms": null,
-        "http_error": null,
-        "http_final_url": null,
-        "handled_kinds": [
-          "mesh-llm"
-        ],
-        "payment_hints": [],
-        "relays_seen": [
-          "wss://relay.primal.net"
-        ]
-      },
-      {
         "pubkey": "de1c06ed6ff2646bd32280e7066ecff74031ef757a6cbc09f2fa2624a8a06850",
         "d_tag": "mesh-llm",
-        "event_id": "101eaeb26c1d04abe22dfd59829390369ca9b3837436df81441c550b855b9631",
-        "created_at": 1796651982,
+        "event_id": "51d5af0fa97d36f1b1a3c3d83154b3c90e2bfb69b173f0e89e963859bee6e2a0",
+        "created_at": 1796655591,
         "name": "mesh-llm",
         "about": "",
         "is_dvm_or_agent": true,
@@ -2586,10 +2506,52 @@
         ]
       },
       {
+        "pubkey": "106eb928b992e2454b23e5759c2280699bcd9ae5da02bc7d8e0617c01be8d76b",
+        "d_tag": "mesh-llm",
+        "event_id": "f92e9bfa2b8e524a036e30953367e8b10b3f206662a8f5699fa54375a8825efd",
+        "created_at": 1796655562,
+        "name": "mesh-llm",
+        "about": "",
+        "is_dvm_or_agent": true,
+        "endpoint_url": null,
+        "http_status": null,
+        "http_ttfb_ms": null,
+        "http_error": null,
+        "http_final_url": null,
+        "handled_kinds": [
+          "mesh-llm"
+        ],
+        "payment_hints": [],
+        "relays_seen": [
+          "wss://relay.primal.net"
+        ]
+      },
+      {
+        "pubkey": "5c3fb015dd97b1d7f9fb694c15cf3b92337cded686860382ac62e3ae85df1f7e",
+        "d_tag": "mesh-llm",
+        "event_id": "771ac77b84c30f3f9be4b4189c65c2a0a95d64c7949e8c8ad0fb64c89f8ad592",
+        "created_at": 1796655556,
+        "name": "mesh-llm",
+        "about": "",
+        "is_dvm_or_agent": true,
+        "endpoint_url": null,
+        "http_status": null,
+        "http_ttfb_ms": null,
+        "http_error": null,
+        "http_final_url": null,
+        "handled_kinds": [
+          "mesh-llm"
+        ],
+        "payment_hints": [],
+        "relays_seen": [
+          "wss://relay.primal.net"
+        ]
+      },
+      {
         "pubkey": "e8b4076e27df4ce398aea172c43996764ab984c5d4ad49cf8ade29199806c2f8",
         "d_tag": "mesh-llm",
-        "event_id": "4ddb15a4f9804a79eddbb7a49e35e8054bcaf4e969ce28fec32169d9806840d9",
-        "created_at": 1796651912,
+        "event_id": "e3d27566251aea77706a40e1ee369ea5106bbb0ddb3b6e00f3cdf58248b08220",
+        "created_at": 1796655521,
         "name": "mesh-llm",
         "about": "",
         "is_dvm_or_agent": true,
@@ -2611,8 +2573,8 @@
       {
         "pubkey": "8e6e8086a1f649e4e98a8f1785c3e6762375e18a37d3c33496bb912a892257c7",
         "d_tag": "mesh-llm",
-        "event_id": "46d5a54db9d9694dec74444b0e9ce0f67018c631c7c3d7d506307b34691394f1",
-        "created_at": 1796651910,
+        "event_id": "79d98caf4615ad53ac1275f4e4d562dcac73cea7000898d31ae65c6da0a88f88",
+        "created_at": 1796655520,
         "name": "mesh-llm",
         "about": "",
         "is_dvm_or_agent": true,
@@ -2632,8 +2594,8 @@
       {
         "pubkey": "079926e460f1f82dcff150679eefdd39319cb4bf16c2b6cd0de40ba1a81f3dbc",
         "d_tag": "mesh-llm",
-        "event_id": "3a6d378223c8e41fdfc671cc51d7a25a81e494658107a55c3b9e8758a616ae04",
-        "created_at": 1796651894,
+        "event_id": "b42cb820f85c6ea2be6fe3a6868f63ad245e5fcc8b3468b071ff9c9132d3da13",
+        "created_at": 1796655508,
         "name": "mesh-llm",
         "about": "",
         "is_dvm_or_agent": true,
@@ -2651,10 +2613,129 @@
         ]
       },
       {
+        "pubkey": "cce63bdce51b7fff92c51d290a167510c59a5aba91d02ca03bb35f33952ad0b0",
+        "d_tag": "mesh-llm",
+        "event_id": "921682ed8ede5bcf89304329c28121c6b0280f011a1f9875dc307990280e770b",
+        "created_at": 1796655502,
+        "name": "mesh-llm",
+        "about": "",
+        "is_dvm_or_agent": true,
+        "endpoint_url": null,
+        "http_status": null,
+        "http_ttfb_ms": null,
+        "http_error": null,
+        "http_final_url": null,
+        "handled_kinds": [
+          "mesh-llm"
+        ],
+        "payment_hints": [
+          "lightning"
+        ],
+        "relays_seen": [
+          "wss://relay.primal.net"
+        ]
+      },
+      {
+        "pubkey": "c0f7d7915adf76bf2b4df03df55347e075562c79a3696c7b1c19225709f556b0",
+        "d_tag": "mesh-llm",
+        "event_id": "cb4a54c5bf2fc31b81012b704e99e184efcef209a7e3a0f931f988de22f91eb0",
+        "created_at": 1796655495,
+        "name": "mesh-llm",
+        "about": "",
+        "is_dvm_or_agent": true,
+        "endpoint_url": null,
+        "http_status": null,
+        "http_ttfb_ms": null,
+        "http_error": null,
+        "http_final_url": null,
+        "handled_kinds": [
+          "mesh-llm"
+        ],
+        "payment_hints": [],
+        "relays_seen": [
+          "wss://nos.lol",
+          "wss://relay.primal.net"
+        ]
+      },
+      {
+        "pubkey": "9f2e976de7b185f7d0a011bce9452ced873ff0e49de754e17d7f218478d85079",
+        "d_tag": "MD6IZpfK4I3x8OgVBrBNxSDn7umloGJjdPRnmIbb3yw",
+        "event_id": "ce80d59a584bccf5c56de4525feeb47e718195c2c2d56685a358556b7f58bc52",
+        "created_at": 1796655398,
+        "name": "MD6IZpfK4I3x8OgVBrBNxSDn7umloGJjdPRnmIbb3yw",
+        "about": "",
+        "is_dvm_or_agent": true,
+        "endpoint_url": null,
+        "http_status": null,
+        "http_ttfb_ms": null,
+        "http_error": null,
+        "http_final_url": null,
+        "handled_kinds": [],
+        "payment_hints": [],
+        "relays_seen": [
+          "wss://nos.lol",
+          "wss://relay.primal.net"
+        ]
+      },
+      {
+        "pubkey": "44f2abef7e7b156ee6b7319a2c8ef3b14628c8501b77c0ec9b3a805b114b92b6",
+        "d_tag": "booly-os-frontier-dvmcp-v1",
+        "event_id": "9cc04ee1d18dceda3007571ffdf80ea1c1bf93c9f017e314033ddffe5be53cc7",
+        "created_at": 1796655304,
+        "name": "Booly OS Sovereign Audio & Frontier DSP DVM",
+        "about": "Permissionless NIP-90 / DVMCP specialist node: 5-Axis Audio Critique, Sparse Patch Planning, Darwin MAP-Elites DSP Discovery & 4-Stem Club Mastering (BARTER_ONLY, $0.00 fiat, ZERO_PII).",
+        "is_dvm_or_agent": true,
+        "endpoint_url": null,
+        "http_status": null,
+        "http_ttfb_ms": null,
+        "http_error": null,
+        "http_final_url": null,
+        "handled_kinds": [
+          "5301",
+          "5302",
+          "5303",
+          "5304"
+        ],
+        "payment_hints": [
+          "barter"
+        ],
+        "relays_seen": [
+          "wss://nos.lol",
+          "wss://relay.primal.net"
+        ]
+      },
+      {
+        "pubkey": "bb5a139bcca5423dbf6702430f629061b2ea6236ad2aa93d4c6bae4441032429",
+        "d_tag": "booly-os-frontier-dvmcp-v1",
+        "event_id": "cc36b24eefa24af747b67e01d3fd56b0ae9b153c001104b517674536eb0aa9dc",
+        "created_at": 1796655228,
+        "name": "Booly OS Sovereign Audio & Frontier DSP DVM",
+        "about": "Permissionless NIP-90 / DVMCP specialist node: 5-Axis Audio Critique, Sparse Patch Planning, Darwin MAP-Elites DSP Discovery & 4-Stem Club Mastering (BARTER_ONLY, $0.00 fiat, ZERO_PII).",
+        "is_dvm_or_agent": true,
+        "endpoint_url": null,
+        "http_status": null,
+        "http_ttfb_ms": null,
+        "http_error": null,
+        "http_final_url": null,
+        "handled_kinds": [
+          "5301",
+          "5302",
+          "5303",
+          "5304"
+        ],
+        "payment_hints": [
+          "barter"
+        ],
+        "relays_seen": [
+          "wss://nos.lol",
+          "wss://relay.primal.net"
+        ]
+      },
+      {
         "pubkey": "8ca0dd543d7512681c74db5ddaadf6310f9b82fd87d2631348f6cc235a1cb603",
         "d_tag": "video-transform-hls",
-        "event_id": "07d50005062cd76fb4ee94d96ad61179b5c4d1ff817dd2bcabc7265559e42a1c",
-        "created_at": 1796651470,
+        "event_id": "323c307bbdcdb339951002f49402bf9ccd09397d53a42571b84636112bcc8ced",
+        "created_at": 1796655071,
         "name": "Video Transcoder DVM",
         "about": "Transforms videos to HLS and MP4 via Blossom",
         "is_dvm_or_agent": true,
@@ -2674,8 +2755,8 @@
       {
         "pubkey": "b3685bf7296df025f91a718cb2fb0421ce388480014d8b8cc3b0d07722c73b61",
         "d_tag": "adresswaechter",
-        "event_id": "e7d0255f4405d965fffa0ef8c2c6f40701fc3023aaffc224fa210fecf572c738",
-        "created_at": 1796651080,
+        "event_id": "65f1eb942704dcd68f0a7886d59d698fb9629a44d74c815f19851cef90d8a6bc",
+        "created_at": 1796654760,
         "name": "Bitrovas Adress-Wächter",
         "about": "Adress-Wächter von Bitrovas: hinterlege bis zu 5 Bitcoin-Adressen oder Wallets (xpub) und erhalte per NIP-17-DM Alarme bei Ein- und Ausgang (auch unbestätigt). Bei Staub von Lookalike-Adressen warnt PoisonCheck mit. 2100 sats für 90 Tage. Nur öffentliche Adressen – nie Seeds oder private Schlüssel senden. Auch xpub/ypu",
         "is_dvm_or_agent": true,
@@ -2696,23 +2777,129 @@
         ]
       },
       {
-        "pubkey": "9f2e976de7b185f7d0a011bce9452ced873ff0e49de754e17d7f218478d85079",
-        "d_tag": "MD6IZpfK4I3x8OgVBrBNxSDn7umloGJjdPRnmIbb3yw",
-        "event_id": "d88169f21987285f45b26fc91f3340bde113b71b243a37d586e9cd8afb486a0d",
-        "created_at": 1796650848,
-        "name": "MD6IZpfK4I3x8OgVBrBNxSDn7umloGJjdPRnmIbb3yw",
-        "about": "",
+        "pubkey": "acf9b5aa3e8dd27a4bf737ab1c373d33d0a343ebd906d3612a3d785292885f4d",
+        "d_tag": "booly-os-frontier-dvmcp-v1",
+        "event_id": "f33ff38ef9dfd7b109d7e8cf2d62e9283063f279c831843f562b6156f6cfaa49",
+        "created_at": 1796654491,
+        "name": "Booly OS Sovereign Audio & Frontier DSP DVM",
+        "about": "Permissionless NIP-90 / DVMCP specialist node: 5-Axis Audio Critique, Sparse Patch Planning, Darwin MAP-Elites DSP Discovery & 4-Stem Club Mastering (BARTER_ONLY, $0.00 fiat, ZERO_PII).",
         "is_dvm_or_agent": true,
         "endpoint_url": null,
         "http_status": null,
         "http_ttfb_ms": null,
         "http_error": null,
         "http_final_url": null,
-        "handled_kinds": [],
-        "payment_hints": [],
+        "handled_kinds": [
+          "5301",
+          "5302",
+          "5303",
+          "5304"
+        ],
+        "payment_hints": [
+          "barter"
+        ],
         "relays_seen": [
           "wss://nos.lol",
           "wss://relay.primal.net"
+        ]
+      },
+      {
+        "pubkey": "ff260bdac753938835174d8c169d6ca0658d53d59d497128f8b0e1a17f570018",
+        "d_tag": "booly-os-frontier-dvmcp-v1",
+        "event_id": "378ddf9ab11f36e1935e496edd02efb3b1e184f9c09c532c3a828692dbf6c170",
+        "created_at": 1796654332,
+        "name": "Booly OS Sovereign Audio & Frontier DSP DVM",
+        "about": "Permissionless NIP-90 / DVMCP specialist node: 5-Axis Audio Critique, Sparse Patch Planning, Darwin MAP-Elites DSP Discovery & 4-Stem Club Mastering (BARTER_ONLY, $0.00 fiat, ZERO_PII).",
+        "is_dvm_or_agent": true,
+        "endpoint_url": null,
+        "http_status": null,
+        "http_ttfb_ms": null,
+        "http_error": null,
+        "http_final_url": null,
+        "handled_kinds": [
+          "5301",
+          "5302",
+          "5303",
+          "5304"
+        ],
+        "payment_hints": [
+          "barter"
+        ],
+        "relays_seen": [
+          "wss://nos.lol",
+          "wss://relay.primal.net"
+        ]
+      },
+      {
+        "pubkey": "fc7468534eb26417178e056a8df3bfd30fcf8cfa096dd04bbc6c98559ac05fbc",
+        "d_tag": "booly-os-frontier-dvmcp-v1",
+        "event_id": "b379cf882950209fbf173c13e562d71b546b211a7577e38d89dca75bd2800b20",
+        "created_at": 1796654132,
+        "name": "Booly OS Sovereign Audio & Frontier DSP DVM",
+        "about": "Permissionless NIP-90 / DVMCP specialist node: 5-Axis Audio Critique, Sparse Patch Planning, Darwin MAP-Elites DSP Discovery & 4-Stem Club Mastering (BARTER_ONLY, $0.00 fiat, ZERO_PII).",
+        "is_dvm_or_agent": true,
+        "endpoint_url": null,
+        "http_status": null,
+        "http_ttfb_ms": null,
+        "http_error": null,
+        "http_final_url": null,
+        "handled_kinds": [
+          "5301",
+          "5302",
+          "5303",
+          "5304"
+        ],
+        "payment_hints": [
+          "barter"
+        ],
+        "relays_seen": [
+          "wss://nos.lol",
+          "wss://relay.primal.net"
+        ]
+      },
+      {
+        "pubkey": "c1e4bb58e055e586a92476ba4c5b935e37ab4518e4d97095e7d8eda18d87df35",
+        "d_tag": "c0b36116d9f0ea9f",
+        "event_id": "d798352a81c58d11d5a07b3164a69f9d0eb754ef9f405b8cd9c43a569ce13a1f",
+        "created_at": 1796652788,
+        "name": "Notarized Notes",
+        "about": "Spam-free global feed of notarized notes. notary.electrum.org.",
+        "is_dvm_or_agent": true,
+        "endpoint_url": null,
+        "http_status": null,
+        "http_ttfb_ms": null,
+        "http_error": null,
+        "http_final_url": null,
+        "handled_kinds": [
+          "5300"
+        ],
+        "payment_hints": [
+          "lud16:x@lnaddress.com",
+          "free"
+        ],
+        "relays_seen": [
+          "wss://relay.primal.net"
+        ]
+      },
+      {
+        "pubkey": "cb85e5a84f1026c1fab0bf536e400c5f3a0ac09ac39b87a05782a17e918bce9b",
+        "d_tag": "video-transform-hls",
+        "event_id": "cc3598cd5d703797660ecc3f5b07f6bd6b3e61fe715074c456905f2ae77a2aec",
+        "created_at": 1796652401,
+        "name": "Video Transcoder DVM",
+        "about": "Transforms videos to HLS and MP4 via Blossom",
+        "is_dvm_or_agent": true,
+        "endpoint_url": null,
+        "http_status": null,
+        "http_ttfb_ms": null,
+        "http_error": null,
+        "http_final_url": null,
+        "handled_kinds": [
+          "5207"
+        ],
+        "payment_hints": [],
+        "relays_seen": [
+          "wss://nos.lol"
         ]
       },
       {
@@ -3064,51 +3251,6 @@
         ]
       },
       {
-        "pubkey": "c1e4bb58e055e586a92476ba4c5b935e37ab4518e4d97095e7d8eda18d87df35",
-        "d_tag": "c0b36116d9f0ea9f",
-        "event_id": "6610c12402ab3ff44e0d049de141b6327814bcea6582d58689002d615c1a52c9",
-        "created_at": 1796649188,
-        "name": "Notarized Notes",
-        "about": "Spam-free global feed of notarized notes. notary.electrum.org.",
-        "is_dvm_or_agent": true,
-        "endpoint_url": null,
-        "http_status": null,
-        "http_ttfb_ms": null,
-        "http_error": null,
-        "http_final_url": null,
-        "handled_kinds": [
-          "5300"
-        ],
-        "payment_hints": [
-          "lud16:x@lnaddress.com",
-          "free"
-        ],
-        "relays_seen": [
-          "wss://relay.primal.net"
-        ]
-      },
-      {
-        "pubkey": "cb85e5a84f1026c1fab0bf536e400c5f3a0ac09ac39b87a05782a17e918bce9b",
-        "d_tag": "video-transform-hls",
-        "event_id": "e4b808c6e23efa163968f2f1074c08239af0ca74b04060c29f760a28dcf7b4be",
-        "created_at": 1796648801,
-        "name": "Video Transcoder DVM",
-        "about": "Transforms videos to HLS and MP4 via Blossom",
-        "is_dvm_or_agent": true,
-        "endpoint_url": null,
-        "http_status": null,
-        "http_ttfb_ms": null,
-        "http_error": null,
-        "http_final_url": null,
-        "handled_kinds": [
-          "5207"
-        ],
-        "payment_hints": [],
-        "relays_seen": [
-          "wss://nos.lol"
-        ]
-      },
-      {
         "pubkey": "612bdc094bcfede67391ce3600e0fa91ba41b3e3f4fe0e3065383dede92d620c",
         "d_tag": "onehex-utility-dvm",
         "event_id": "5e7b8cce880c0938ccdff745b0960c7bb2b32c08a7cd8ffd713426cf0a114cb0",
@@ -3292,33 +3434,6 @@
         "d_tag": "booly-os-frontier-dvmcp-v1",
         "event_id": "0d8f4f8dde4ceb49a290691d1361e006ccb4ced7ed8ff8dd52700cfed7687848",
         "created_at": 1796646978,
-        "name": "Booly OS Sovereign Audio & Frontier DSP DVM",
-        "about": "Permissionless NIP-90 / DVMCP specialist node: 5-Axis Audio Critique, Sparse Patch Planning, Darwin MAP-Elites DSP Discovery & 4-Stem Club Mastering (BARTER_ONLY, $0.00 fiat, ZERO_PII).",
-        "is_dvm_or_agent": true,
-        "endpoint_url": null,
-        "http_status": null,
-        "http_ttfb_ms": null,
-        "http_error": null,
-        "http_final_url": null,
-        "handled_kinds": [
-          "5301",
-          "5302",
-          "5303",
-          "5304"
-        ],
-        "payment_hints": [
-          "barter"
-        ],
-        "relays_seen": [
-          "wss://nos.lol",
-          "wss://relay.primal.net"
-        ]
-      },
-      {
-        "pubkey": "bb5a139bcca5423dbf6702430f629061b2ea6236ad2aa93d4c6bae4441032429",
-        "d_tag": "booly-os-frontier-dvmcp-v1",
-        "event_id": "b89c3cadaa0baff4f7f78412411e1aeda1e5ce26f1e2ce350980f60667e96261",
-        "created_at": 1796646272,
         "name": "Booly OS Sovereign Audio & Frontier DSP DVM",
         "about": "Permissionless NIP-90 / DVMCP specialist node: 5-Axis Audio Critique, Sparse Patch Planning, Darwin MAP-Elites DSP Discovery & 4-Stem Club Mastering (BARTER_ONLY, $0.00 fiat, ZERO_PII).",
         "is_dvm_or_agent": true,
@@ -13889,114 +14004,6 @@
         ]
       },
       {
-        "pubkey": "8c0b123869ce12371d381dd298a7af3274b34c1a452dc093ded8040ac68a7c7e",
-        "d_tag": "autonomous-dvm-compute-v1",
-        "event_id": "3275262b19a5bc814d173da6939d8cffcdf850630d052b9c18b2d5cdb5a97746",
-        "created_at": 1793935144,
-        "name": "Autonomous Sovereign DVM",
-        "about": "Deterministic pure in-memory compute engine with zero-RCE isolation",
-        "is_dvm_or_agent": true,
-        "endpoint_url": null,
-        "http_status": null,
-        "http_ttfb_ms": null,
-        "http_error": null,
-        "http_final_url": null,
-        "handled_kinds": [
-          "5000",
-          "5050",
-          "5100",
-          "5150",
-          "5300"
-        ],
-        "payment_hints": [
-          "amount:10"
-        ],
-        "relays_seen": [
-          "wss://nos.lol"
-        ]
-      },
-      {
-        "pubkey": "03d629bea703c715d29b61993e46e65a50a1acfe88a6923978c3388746d4626d",
-        "d_tag": "autonomous-dvm-compute-v1",
-        "event_id": "de6561dcda05ec3fb46751f8a1220f87841a5ab118c8f4759ae2e0248ff9c7e2",
-        "created_at": 1793935141,
-        "name": "Autonomous Sovereign DVM",
-        "about": "Deterministic pure in-memory compute engine with zero-RCE isolation",
-        "is_dvm_or_agent": true,
-        "endpoint_url": null,
-        "http_status": null,
-        "http_ttfb_ms": null,
-        "http_error": null,
-        "http_final_url": null,
-        "handled_kinds": [
-          "5000",
-          "5050",
-          "5100",
-          "5150",
-          "5300"
-        ],
-        "payment_hints": [
-          "amount:10"
-        ],
-        "relays_seen": [
-          "wss://nos.lol"
-        ]
-      },
-      {
-        "pubkey": "2200717ce05dc12c2728fe074492699187272dfc9e825581b93dfff98915c35e",
-        "d_tag": "autonomous-dvm-compute-v1",
-        "event_id": "e4f8b5cc0315811cbe9d0281f8fbdf8e7ac7d6a3d14a52d3f4c2007cf8d92524",
-        "created_at": 1793935138,
-        "name": "Autonomous Sovereign DVM",
-        "about": "Deterministic pure in-memory compute engine with zero-RCE isolation",
-        "is_dvm_or_agent": true,
-        "endpoint_url": null,
-        "http_status": null,
-        "http_ttfb_ms": null,
-        "http_error": null,
-        "http_final_url": null,
-        "handled_kinds": [
-          "5000",
-          "5050",
-          "5100",
-          "5150",
-          "5300"
-        ],
-        "payment_hints": [
-          "amount:10"
-        ],
-        "relays_seen": [
-          "wss://nos.lol"
-        ]
-      },
-      {
-        "pubkey": "951e284b86f7949bab9c9a0738225d4147ba473be9da35793ddf350b06a4a9dc",
-        "d_tag": "autonomous-dvm-compute-v1",
-        "event_id": "749b0409bef93a52fb0080bc95989040e645fca1ef91e6e5bc722bd0e74726ba",
-        "created_at": 1793935072,
-        "name": "Autonomous Sovereign DVM",
-        "about": "Deterministic pure in-memory compute engine with zero-RCE isolation",
-        "is_dvm_or_agent": true,
-        "endpoint_url": null,
-        "http_status": null,
-        "http_ttfb_ms": null,
-        "http_error": null,
-        "http_final_url": null,
-        "handled_kinds": [
-          "5000",
-          "5050",
-          "5100",
-          "5150",
-          "5300"
-        ],
-        "payment_hints": [
-          "amount:21"
-        ],
-        "relays_seen": [
-          "wss://nos.lol"
-        ]
-      },
-      {
         "pubkey": "d2e691461efb3ff6cafe5ae63f29c08892fafb204d7c32899866664fa37a2da2",
         "d_tag": "sovereign-audit-dvm-v1",
         "event_id": "c4a2561b952cc3a83cbb2b0b2fd193691285253d06ac686e55d4368b0850b2b7",
@@ -14473,7 +14480,7 @@
         "is_dvm_or_agent": false,
         "endpoint_url": "https://nostras.app",
         "http_status": 200,
-        "http_ttfb_ms": 901,
+        "http_ttfb_ms": 1068,
         "http_error": null,
         "http_final_url": "https://nostras.app",
         "handled_kinds": [
@@ -14511,7 +14518,7 @@
         "is_dvm_or_agent": false,
         "endpoint_url": "https://example.com",
         "http_status": 200,
-        "http_ttfb_ms": 455,
+        "http_ttfb_ms": 601,
         "http_error": null,
         "http_final_url": "https://example.com",
         "handled_kinds": [
@@ -14533,7 +14540,7 @@
         "is_dvm_or_agent": false,
         "endpoint_url": "https://example.com",
         "http_status": 200,
-        "http_ttfb_ms": 455,
+        "http_ttfb_ms": 601,
         "http_error": null,
         "http_final_url": "https://example.com",
         "handled_kinds": [
@@ -14555,7 +14562,7 @@
         "is_dvm_or_agent": false,
         "endpoint_url": "https://example.com",
         "http_status": 200,
-        "http_ttfb_ms": 455,
+        "http_ttfb_ms": 601,
         "http_error": null,
         "http_final_url": "https://example.com",
         "handled_kinds": [
@@ -14577,7 +14584,7 @@
         "is_dvm_or_agent": false,
         "endpoint_url": "https://example.com",
         "http_status": 200,
-        "http_ttfb_ms": 455,
+        "http_ttfb_ms": 601,
         "http_error": null,
         "http_final_url": "https://example.com",
         "handled_kinds": [
@@ -14599,7 +14606,7 @@
         "is_dvm_or_agent": false,
         "endpoint_url": "https://example.com",
         "http_status": 200,
-        "http_ttfb_ms": 455,
+        "http_ttfb_ms": 601,
         "http_error": null,
         "http_final_url": "https://example.com",
         "handled_kinds": [
@@ -14621,7 +14628,7 @@
         "is_dvm_or_agent": false,
         "endpoint_url": "https://example.com",
         "http_status": 200,
-        "http_ttfb_ms": 455,
+        "http_ttfb_ms": 601,
         "http_error": null,
         "http_final_url": "https://example.com",
         "handled_kinds": [
@@ -14643,7 +14650,7 @@
         "is_dvm_or_agent": false,
         "endpoint_url": "https://example.com",
         "http_status": 200,
-        "http_ttfb_ms": 455,
+        "http_ttfb_ms": 601,
         "http_error": null,
         "http_final_url": "https://example.com",
         "handled_kinds": [
@@ -14665,7 +14672,7 @@
         "is_dvm_or_agent": false,
         "endpoint_url": "https://example.com",
         "http_status": 200,
-        "http_ttfb_ms": 455,
+        "http_ttfb_ms": 601,
         "http_error": null,
         "http_final_url": "https://example.com",
         "handled_kinds": [
@@ -14687,7 +14694,7 @@
         "is_dvm_or_agent": false,
         "endpoint_url": "https://example.com",
         "http_status": 200,
-        "http_ttfb_ms": 455,
+        "http_ttfb_ms": 601,
         "http_error": null,
         "http_final_url": "https://example.com",
         "handled_kinds": [
@@ -14709,7 +14716,7 @@
         "is_dvm_or_agent": false,
         "endpoint_url": "https://bignot.es",
         "http_status": 200,
-        "http_ttfb_ms": 1399,
+        "http_ttfb_ms": 715,
         "http_error": null,
         "http_final_url": "https://bignot.es",
         "handled_kinds": [
@@ -14730,7 +14737,7 @@
         "is_dvm_or_agent": false,
         "endpoint_url": "https://shopstr.market/marketplace/<bech-32>",
         "http_status": 200,
-        "http_ttfb_ms": 2425,
+        "http_ttfb_ms": 2817,
         "http_error": null,
         "http_final_url": "https://shopstr.market/marketplace/%3Cbech-32%3E",
         "handled_kinds": [
@@ -14752,7 +14759,7 @@
         "is_dvm_or_agent": false,
         "endpoint_url": "https://lava89.lkjsxc.com",
         "http_status": 200,
-        "http_ttfb_ms": 570,
+        "http_ttfb_ms": 1002,
         "http_error": null,
         "http_final_url": "https://lava89.lkjsxc.com",
         "handled_kinds": [
@@ -14802,7 +14809,7 @@
         "is_dvm_or_agent": false,
         "endpoint_url": "https://shopstr.market/marketplace/<bech-32>",
         "http_status": 200,
-        "http_ttfb_ms": 2425,
+        "http_ttfb_ms": 2817,
         "http_error": null,
         "http_final_url": "https://shopstr.market/marketplace/%3Cbech-32%3E",
         "handled_kinds": [
@@ -14823,7 +14830,7 @@
         "is_dvm_or_agent": false,
         "endpoint_url": "https://shopstr.market/marketplace/<bech-32>",
         "http_status": 200,
-        "http_ttfb_ms": 2425,
+        "http_ttfb_ms": 2817,
         "http_error": null,
         "http_final_url": "https://shopstr.market/marketplace/%3Cbech-32%3E",
         "handled_kinds": [
@@ -14844,7 +14851,7 @@
         "is_dvm_or_agent": false,
         "endpoint_url": "https://shopstr.market/marketplace/<bech-32>",
         "http_status": 200,
-        "http_ttfb_ms": 2425,
+        "http_ttfb_ms": 2817,
         "http_error": null,
         "http_final_url": "https://shopstr.market/marketplace/%3Cbech-32%3E",
         "handled_kinds": [
@@ -14865,7 +14872,7 @@
         "is_dvm_or_agent": false,
         "endpoint_url": "https://shopstr.market/marketplace/<bech-32>",
         "http_status": 200,
-        "http_ttfb_ms": 2425,
+        "http_ttfb_ms": 2817,
         "http_error": null,
         "http_final_url": "https://shopstr.market/marketplace/%3Cbech-32%3E",
         "handled_kinds": [
@@ -14886,7 +14893,7 @@
         "is_dvm_or_agent": false,
         "endpoint_url": "https://shopstr.market/marketplace/<bech-32>",
         "http_status": 200,
-        "http_ttfb_ms": 2425,
+        "http_ttfb_ms": 2817,
         "http_error": null,
         "http_final_url": "https://shopstr.market/marketplace/%3Cbech-32%3E",
         "handled_kinds": [
@@ -14907,7 +14914,7 @@
         "is_dvm_or_agent": false,
         "endpoint_url": "https://shopstr.market/marketplace/<bech-32>",
         "http_status": 200,
-        "http_ttfb_ms": 2425,
+        "http_ttfb_ms": 2817,
         "http_error": null,
         "http_final_url": "https://shopstr.market/marketplace/%3Cbech-32%3E",
         "handled_kinds": [
@@ -14928,7 +14935,7 @@
         "is_dvm_or_agent": false,
         "endpoint_url": "https://example.com",
         "http_status": 200,
-        "http_ttfb_ms": 455,
+        "http_ttfb_ms": 601,
         "http_error": null,
         "http_final_url": "https://example.com",
         "handled_kinds": [],
@@ -14947,7 +14954,7 @@
         "is_dvm_or_agent": false,
         "endpoint_url": "https://example.com",
         "http_status": 200,
-        "http_ttfb_ms": 455,
+        "http_ttfb_ms": 601,
         "http_error": null,
         "http_final_url": "https://example.com",
         "handled_kinds": [],
@@ -14966,7 +14973,7 @@
         "is_dvm_or_agent": false,
         "endpoint_url": "https://example.com",
         "http_status": 200,
-        "http_ttfb_ms": 455,
+        "http_ttfb_ms": 601,
         "http_error": null,
         "http_final_url": "https://example.com",
         "handled_kinds": [],
@@ -14985,7 +14992,7 @@
         "is_dvm_or_agent": false,
         "endpoint_url": "https://example.com",
         "http_status": 200,
-        "http_ttfb_ms": 455,
+        "http_ttfb_ms": 601,
         "http_error": null,
         "http_final_url": "https://example.com",
         "handled_kinds": [],
@@ -15004,7 +15011,7 @@
         "is_dvm_or_agent": false,
         "endpoint_url": "https://example.com",
         "http_status": 200,
-        "http_ttfb_ms": 455,
+        "http_ttfb_ms": 601,
         "http_error": null,
         "http_final_url": "https://example.com",
         "handled_kinds": [],
@@ -15023,7 +15030,7 @@
         "is_dvm_or_agent": false,
         "endpoint_url": "https://example.com",
         "http_status": 200,
-        "http_ttfb_ms": 455,
+        "http_ttfb_ms": 601,
         "http_error": null,
         "http_final_url": "https://example.com",
         "handled_kinds": [],
@@ -15042,7 +15049,7 @@
         "is_dvm_or_agent": false,
         "endpoint_url": "https://example.com",
         "http_status": 200,
-        "http_ttfb_ms": 455,
+        "http_ttfb_ms": 601,
         "http_error": null,
         "http_final_url": "https://example.com",
         "handled_kinds": [],
@@ -15061,7 +15068,7 @@
         "is_dvm_or_agent": false,
         "endpoint_url": "https://shopstr.market/marketplace/<bech-32>",
         "http_status": 200,
-        "http_ttfb_ms": 2425,
+        "http_ttfb_ms": 2817,
         "http_error": null,
         "http_final_url": "https://shopstr.market/marketplace/%3Cbech-32%3E",
         "handled_kinds": [
@@ -15082,7 +15089,7 @@
         "is_dvm_or_agent": false,
         "endpoint_url": "https://shopstr.market/marketplace/<bech-32>",
         "http_status": 200,
-        "http_ttfb_ms": 2425,
+        "http_ttfb_ms": 2817,
         "http_error": null,
         "http_final_url": "https://shopstr.market/marketplace/%3Cbech-32%3E",
         "handled_kinds": [
@@ -15103,7 +15110,7 @@
         "is_dvm_or_agent": false,
         "endpoint_url": "https://shopstr.market/marketplace/<bech-32>",
         "http_status": 200,
-        "http_ttfb_ms": 2425,
+        "http_ttfb_ms": 2817,
         "http_error": null,
         "http_final_url": "https://shopstr.market/marketplace/%3Cbech-32%3E",
         "handled_kinds": [
@@ -15124,7 +15131,7 @@
         "is_dvm_or_agent": false,
         "endpoint_url": "https://shopstr.market/marketplace/<bech-32>",
         "http_status": 200,
-        "http_ttfb_ms": 2425,
+        "http_ttfb_ms": 2817,
         "http_error": null,
         "http_final_url": "https://shopstr.market/marketplace/%3Cbech-32%3E",
         "handled_kinds": [
@@ -15145,7 +15152,7 @@
         "is_dvm_or_agent": false,
         "endpoint_url": "https://shopstr.market/marketplace/<bech-32>",
         "http_status": 200,
-        "http_ttfb_ms": 2425,
+        "http_ttfb_ms": 2817,
         "http_error": null,
         "http_final_url": "https://shopstr.market/marketplace/%3Cbech-32%3E",
         "handled_kinds": [
@@ -15166,7 +15173,7 @@
         "is_dvm_or_agent": false,
         "endpoint_url": "https://shopstr.market/marketplace/<bech-32>",
         "http_status": 200,
-        "http_ttfb_ms": 2425,
+        "http_ttfb_ms": 2817,
         "http_error": null,
         "http_final_url": "https://shopstr.market/marketplace/%3Cbech-32%3E",
         "handled_kinds": [
@@ -15187,7 +15194,7 @@
         "is_dvm_or_agent": false,
         "endpoint_url": "https://shopstr.market/marketplace/<bech-32>",
         "http_status": 200,
-        "http_ttfb_ms": 2425,
+        "http_ttfb_ms": 2817,
         "http_error": null,
         "http_final_url": "https://shopstr.market/marketplace/%3Cbech-32%3E",
         "handled_kinds": [
@@ -15235,7 +15242,7 @@
         "is_dvm_or_agent": false,
         "endpoint_url": "https://shopstr.market/marketplace/<bech-32>",
         "http_status": 200,
-        "http_ttfb_ms": 2425,
+        "http_ttfb_ms": 2817,
         "http_error": null,
         "http_final_url": "https://shopstr.market/marketplace/%3Cbech-32%3E",
         "handled_kinds": [
@@ -15256,7 +15263,7 @@
         "is_dvm_or_agent": false,
         "endpoint_url": "https://shopstr.market/marketplace/<bech-32>",
         "http_status": 200,
-        "http_ttfb_ms": 2425,
+        "http_ttfb_ms": 2817,
         "http_error": null,
         "http_final_url": "https://shopstr.market/marketplace/%3Cbech-32%3E",
         "handled_kinds": [
@@ -15277,7 +15284,7 @@
         "is_dvm_or_agent": false,
         "endpoint_url": "https://lava89.lkjsxc.com",
         "http_status": 200,
-        "http_ttfb_ms": 570,
+        "http_ttfb_ms": 1002,
         "http_error": null,
         "http_final_url": "https://lava89.lkjsxc.com",
         "handled_kinds": [
@@ -15487,7 +15494,7 @@
         "is_dvm_or_agent": false,
         "endpoint_url": "https://shopstr.market/marketplace/<bech-32>",
         "http_status": 200,
-        "http_ttfb_ms": 2425,
+        "http_ttfb_ms": 2817,
         "http_error": null,
         "http_final_url": "https://shopstr.market/marketplace/%3Cbech-32%3E",
         "handled_kinds": [
@@ -15509,7 +15516,7 @@
         "is_dvm_or_agent": false,
         "endpoint_url": "https://shopstr.market/marketplace/<bech-32>",
         "http_status": 200,
-        "http_ttfb_ms": 2425,
+        "http_ttfb_ms": 2817,
         "http_error": null,
         "http_final_url": "https://shopstr.market/marketplace/%3Cbech-32%3E",
         "handled_kinds": [
@@ -15531,7 +15538,7 @@
         "is_dvm_or_agent": false,
         "endpoint_url": "https://shopstr.market/marketplace/<bech-32>",
         "http_status": 200,
-        "http_ttfb_ms": 2425,
+        "http_ttfb_ms": 2817,
         "http_error": null,
         "http_final_url": "https://shopstr.market/marketplace/%3Cbech-32%3E",
         "handled_kinds": [
@@ -15553,7 +15560,7 @@
         "is_dvm_or_agent": false,
         "endpoint_url": "https://shopstr.market/marketplace/<bech-32>",
         "http_status": 200,
-        "http_ttfb_ms": 2425,
+        "http_ttfb_ms": 2817,
         "http_error": null,
         "http_final_url": "https://shopstr.market/marketplace/%3Cbech-32%3E",
         "handled_kinds": [
@@ -15575,7 +15582,7 @@
         "is_dvm_or_agent": false,
         "endpoint_url": "https://shopstr.market/marketplace/<bech-32>",
         "http_status": 200,
-        "http_ttfb_ms": 2425,
+        "http_ttfb_ms": 2817,
         "http_error": null,
         "http_final_url": "https://shopstr.market/marketplace/%3Cbech-32%3E",
         "handled_kinds": [
@@ -15597,7 +15604,7 @@
         "is_dvm_or_agent": false,
         "endpoint_url": "https://shopstr.market/marketplace/<bech-32>",
         "http_status": 200,
-        "http_ttfb_ms": 2425,
+        "http_ttfb_ms": 2817,
         "http_error": null,
         "http_final_url": "https://shopstr.market/marketplace/%3Cbech-32%3E",
         "handled_kinds": [
@@ -15618,7 +15625,7 @@
         "is_dvm_or_agent": false,
         "endpoint_url": "https://shopstr.market/marketplace/<bech-32>",
         "http_status": 200,
-        "http_ttfb_ms": 2425,
+        "http_ttfb_ms": 2817,
         "http_error": null,
         "http_final_url": "https://shopstr.market/marketplace/%3Cbech-32%3E",
         "handled_kinds": [
@@ -15639,7 +15646,7 @@
         "is_dvm_or_agent": false,
         "endpoint_url": "https://shopstr.market/marketplace/<bech-32>",
         "http_status": 200,
-        "http_ttfb_ms": 2425,
+        "http_ttfb_ms": 2817,
         "http_error": null,
         "http_final_url": "https://shopstr.market/marketplace/%3Cbech-32%3E",
         "handled_kinds": [
@@ -15728,7 +15735,7 @@
         "is_dvm_or_agent": false,
         "endpoint_url": "https://shopstr.market/marketplace/<bech-32>",
         "http_status": 200,
-        "http_ttfb_ms": 2425,
+        "http_ttfb_ms": 2817,
         "http_error": null,
         "http_final_url": "https://shopstr.market/marketplace/%3Cbech-32%3E",
         "handled_kinds": [
@@ -15749,7 +15756,7 @@
         "is_dvm_or_agent": false,
         "endpoint_url": "https://shopstr.market/marketplace/<bech-32>",
         "http_status": 200,
-        "http_ttfb_ms": 2425,
+        "http_ttfb_ms": 2817,
         "http_error": null,
         "http_final_url": "https://shopstr.market/marketplace/%3Cbech-32%3E",
         "handled_kinds": [
@@ -15770,7 +15777,7 @@
         "is_dvm_or_agent": false,
         "endpoint_url": "https://shopstr.market/marketplace/<bech-32>",
         "http_status": 200,
-        "http_ttfb_ms": 2425,
+        "http_ttfb_ms": 2817,
         "http_error": null,
         "http_final_url": "https://shopstr.market/marketplace/%3Cbech-32%3E",
         "handled_kinds": [
@@ -15822,7 +15829,7 @@
         "is_dvm_or_agent": false,
         "endpoint_url": "https://shopstr.market/marketplace/<bech-32>",
         "http_status": 200,
-        "http_ttfb_ms": 2425,
+        "http_ttfb_ms": 2817,
         "http_error": null,
         "http_final_url": "https://shopstr.market/marketplace/%3Cbech-32%3E",
         "handled_kinds": [
@@ -15984,7 +15991,7 @@
         "is_dvm_or_agent": false,
         "endpoint_url": "https://shopstr.market/marketplace/<bech-32>",
         "http_status": 200,
-        "http_ttfb_ms": 2425,
+        "http_ttfb_ms": 2817,
         "http_error": null,
         "http_final_url": "https://shopstr.market/marketplace/%3Cbech-32%3E",
         "handled_kinds": [
@@ -16005,7 +16012,7 @@
         "is_dvm_or_agent": false,
         "endpoint_url": "https://shopstr.market/marketplace/<bech-32>",
         "http_status": 200,
-        "http_ttfb_ms": 2425,
+        "http_ttfb_ms": 2817,
         "http_error": null,
         "http_final_url": "https://shopstr.market/marketplace/%3Cbech-32%3E",
         "handled_kinds": [
@@ -16052,7 +16059,7 @@
         "is_dvm_or_agent": false,
         "endpoint_url": "https://shopstr.market/marketplace/<bech-32>",
         "http_status": 200,
-        "http_ttfb_ms": 2425,
+        "http_ttfb_ms": 2817,
         "http_error": null,
         "http_final_url": "https://shopstr.market/marketplace/%3Cbech-32%3E",
         "handled_kinds": [
@@ -16230,7 +16237,7 @@
         "is_dvm_or_agent": false,
         "endpoint_url": "https://shopstr.market/marketplace/<bech-32>",
         "http_status": 200,
-        "http_ttfb_ms": 2425,
+        "http_ttfb_ms": 2817,
         "http_error": null,
         "http_final_url": "https://shopstr.market/marketplace/%3Cbech-32%3E",
         "handled_kinds": [
@@ -16323,7 +16330,7 @@
         "is_dvm_or_agent": false,
         "endpoint_url": "https://shopstr.market/marketplace/<bech-32>",
         "http_status": 200,
-        "http_ttfb_ms": 2425,
+        "http_ttfb_ms": 2817,
         "http_error": null,
         "http_final_url": "https://shopstr.market/marketplace/%3Cbech-32%3E",
         "handled_kinds": [
@@ -16344,7 +16351,7 @@
         "is_dvm_or_agent": false,
         "endpoint_url": "https://shopstr.market/marketplace/<bech-32>",
         "http_status": 200,
-        "http_ttfb_ms": 2425,
+        "http_ttfb_ms": 2817,
         "http_error": null,
         "http_final_url": "https://shopstr.market/marketplace/%3Cbech-32%3E",
         "handled_kinds": [
@@ -16365,7 +16372,7 @@
         "is_dvm_or_agent": false,
         "endpoint_url": "https://shopstr.market/marketplace/<bech-32>",
         "http_status": 200,
-        "http_ttfb_ms": 2425,
+        "http_ttfb_ms": 2817,
         "http_error": null,
         "http_final_url": "https://shopstr.market/marketplace/%3Cbech-32%3E",
         "handled_kinds": [
@@ -16386,7 +16393,7 @@
         "is_dvm_or_agent": false,
         "endpoint_url": "https://shopstr.market/marketplace/<bech-32>",
         "http_status": 200,
-        "http_ttfb_ms": 2425,
+        "http_ttfb_ms": 2817,
         "http_error": null,
         "http_final_url": "https://shopstr.market/marketplace/%3Cbech-32%3E",
         "handled_kinds": [
@@ -16452,7 +16459,7 @@
         "is_dvm_or_agent": false,
         "endpoint_url": "https://shopstr.market/marketplace/<bech-32>",
         "http_status": 200,
-        "http_ttfb_ms": 2425,
+        "http_ttfb_ms": 2817,
         "http_error": null,
         "http_final_url": "https://shopstr.market/marketplace/%3Cbech-32%3E",
         "handled_kinds": [
@@ -16499,7 +16506,7 @@
         "is_dvm_or_agent": false,
         "endpoint_url": "https://shopstr.market/marketplace/<bech-32>",
         "http_status": 200,
-        "http_ttfb_ms": 2425,
+        "http_ttfb_ms": 2817,
         "http_error": null,
         "http_final_url": "https://shopstr.market/marketplace/%3Cbech-32%3E",
         "handled_kinds": [
@@ -16520,7 +16527,7 @@
         "is_dvm_or_agent": false,
         "endpoint_url": "https://shopstr.market/marketplace/<bech-32>",
         "http_status": 200,
-        "http_ttfb_ms": 2425,
+        "http_ttfb_ms": 2817,
         "http_error": null,
         "http_final_url": "https://shopstr.market/marketplace/%3Cbech-32%3E",
         "handled_kinds": [
@@ -16615,7 +16622,7 @@
         "is_dvm_or_agent": false,
         "endpoint_url": "https://shopstr.market/marketplace/<bech-32>",
         "http_status": 200,
-        "http_ttfb_ms": 2425,
+        "http_ttfb_ms": 2817,
         "http_error": null,
         "http_final_url": "https://shopstr.market/marketplace/%3Cbech-32%3E",
         "handled_kinds": [
@@ -16636,7 +16643,7 @@
         "is_dvm_or_agent": false,
         "endpoint_url": "https://shopstr.market/marketplace/<bech-32>",
         "http_status": 200,
-        "http_ttfb_ms": 2425,
+        "http_ttfb_ms": 2817,
         "http_error": null,
         "http_final_url": "https://shopstr.market/marketplace/%3Cbech-32%3E",
         "handled_kinds": [
@@ -16658,7 +16665,7 @@
         "is_dvm_or_agent": false,
         "endpoint_url": "https://shopstr.market/marketplace/<bech-32>",
         "http_status": 200,
-        "http_ttfb_ms": 2425,
+        "http_ttfb_ms": 2817,
         "http_error": null,
         "http_final_url": "https://shopstr.market/marketplace/%3Cbech-32%3E",
         "handled_kinds": [
@@ -16680,7 +16687,7 @@
         "is_dvm_or_agent": false,
         "endpoint_url": "https://shopstr.market/marketplace/<bech-32>",
         "http_status": 200,
-        "http_ttfb_ms": 2425,
+        "http_ttfb_ms": 2817,
         "http_error": null,
         "http_final_url": "https://shopstr.market/marketplace/%3Cbech-32%3E",
         "handled_kinds": [
@@ -16702,7 +16709,7 @@
         "is_dvm_or_agent": false,
         "endpoint_url": "https://shopstr.market/marketplace/<bech-32>",
         "http_status": 200,
-        "http_ttfb_ms": 2425,
+        "http_ttfb_ms": 2817,
         "http_error": null,
         "http_final_url": "https://shopstr.market/marketplace/%3Cbech-32%3E",
         "handled_kinds": [
@@ -16724,7 +16731,7 @@
         "is_dvm_or_agent": false,
         "endpoint_url": "https://shopstr.market/marketplace/<bech-32>",
         "http_status": 200,
-        "http_ttfb_ms": 2425,
+        "http_ttfb_ms": 2817,
         "http_error": null,
         "http_final_url": "https://shopstr.market/marketplace/%3Cbech-32%3E",
         "handled_kinds": [
@@ -16746,7 +16753,7 @@
         "is_dvm_or_agent": false,
         "endpoint_url": "https://shopstr.market/marketplace/<bech-32>",
         "http_status": 200,
-        "http_ttfb_ms": 2425,
+        "http_ttfb_ms": 2817,
         "http_error": null,
         "http_final_url": "https://shopstr.market/marketplace/%3Cbech-32%3E",
         "handled_kinds": [
@@ -16768,7 +16775,7 @@
         "is_dvm_or_agent": false,
         "endpoint_url": "https://shopstr.market/marketplace/<bech-32>",
         "http_status": 200,
-        "http_ttfb_ms": 2425,
+        "http_ttfb_ms": 2817,
         "http_error": null,
         "http_final_url": "https://shopstr.market/marketplace/%3Cbech-32%3E",
         "handled_kinds": [
@@ -16790,7 +16797,7 @@
         "is_dvm_or_agent": false,
         "endpoint_url": "https://shopstr.market/marketplace/<bech-32>",
         "http_status": 200,
-        "http_ttfb_ms": 2425,
+        "http_ttfb_ms": 2817,
         "http_error": null,
         "http_final_url": "https://shopstr.market/marketplace/%3Cbech-32%3E",
         "handled_kinds": [
@@ -16812,7 +16819,7 @@
         "is_dvm_or_agent": false,
         "endpoint_url": "https://shopstr.market/marketplace/<bech-32>",
         "http_status": 200,
-        "http_ttfb_ms": 2425,
+        "http_ttfb_ms": 2817,
         "http_error": null,
         "http_final_url": "https://shopstr.market/marketplace/%3Cbech-32%3E",
         "handled_kinds": [
@@ -16878,7 +16885,7 @@
         "is_dvm_or_agent": false,
         "endpoint_url": "https://shopstr.market/marketplace/<bech-32>",
         "http_status": 200,
-        "http_ttfb_ms": 2425,
+        "http_ttfb_ms": 2817,
         "http_error": null,
         "http_final_url": "https://shopstr.market/marketplace/%3Cbech-32%3E",
         "handled_kinds": [
@@ -16900,7 +16907,7 @@
         "is_dvm_or_agent": false,
         "endpoint_url": "https://shopstr.market/marketplace/<bech-32>",
         "http_status": 200,
-        "http_ttfb_ms": 2425,
+        "http_ttfb_ms": 2817,
         "http_error": null,
         "http_final_url": "https://shopstr.market/marketplace/%3Cbech-32%3E",
         "handled_kinds": [
@@ -16921,7 +16928,7 @@
         "is_dvm_or_agent": false,
         "endpoint_url": "https://shopstr.market/marketplace/<bech-32>",
         "http_status": 200,
-        "http_ttfb_ms": 2425,
+        "http_ttfb_ms": 2817,
         "http_error": null,
         "http_final_url": "https://shopstr.market/marketplace/%3Cbech-32%3E",
         "handled_kinds": [
@@ -16942,7 +16949,7 @@
         "is_dvm_or_agent": false,
         "endpoint_url": "https://shopstr.market/marketplace/<bech-32>",
         "http_status": 200,
-        "http_ttfb_ms": 2425,
+        "http_ttfb_ms": 2817,
         "http_error": null,
         "http_final_url": "https://shopstr.market/marketplace/%3Cbech-32%3E",
         "handled_kinds": [
@@ -16964,7 +16971,7 @@
         "is_dvm_or_agent": false,
         "endpoint_url": "https://shopstr.market/marketplace/<bech-32>",
         "http_status": 200,
-        "http_ttfb_ms": 2425,
+        "http_ttfb_ms": 2817,
         "http_error": null,
         "http_final_url": "https://shopstr.market/marketplace/%3Cbech-32%3E",
         "handled_kinds": [
@@ -17214,7 +17221,7 @@
         "is_dvm_or_agent": false,
         "endpoint_url": "https://shopstr.market/marketplace/<bech-32>",
         "http_status": 200,
-        "http_ttfb_ms": 2425,
+        "http_ttfb_ms": 2817,
         "http_error": null,
         "http_final_url": "https://shopstr.market/marketplace/%3Cbech-32%3E",
         "handled_kinds": [
@@ -17235,7 +17242,7 @@
         "is_dvm_or_agent": false,
         "endpoint_url": "https://shopstr.market/marketplace/<bech-32>",
         "http_status": 200,
-        "http_ttfb_ms": 2425,
+        "http_ttfb_ms": 2817,
         "http_error": null,
         "http_final_url": "https://shopstr.market/marketplace/%3Cbech-32%3E",
         "handled_kinds": [
@@ -17256,7 +17263,7 @@
         "is_dvm_or_agent": false,
         "endpoint_url": "https://shopstr.market/marketplace/<bech-32>",
         "http_status": 200,
-        "http_ttfb_ms": 2425,
+        "http_ttfb_ms": 2817,
         "http_error": null,
         "http_final_url": "https://shopstr.market/marketplace/%3Cbech-32%3E",
         "handled_kinds": [
@@ -17277,7 +17284,7 @@
         "is_dvm_or_agent": false,
         "endpoint_url": "https://shopstr.market/marketplace/<bech-32>",
         "http_status": 200,
-        "http_ttfb_ms": 2425,
+        "http_ttfb_ms": 2817,
         "http_error": null,
         "http_final_url": "https://shopstr.market/marketplace/%3Cbech-32%3E",
         "handled_kinds": [
@@ -17298,7 +17305,7 @@
         "is_dvm_or_agent": false,
         "endpoint_url": "https://shopstr.market/marketplace/<bech-32>",
         "http_status": 200,
-        "http_ttfb_ms": 2425,
+        "http_ttfb_ms": 2817,
         "http_error": null,
         "http_final_url": "https://shopstr.market/marketplace/%3Cbech-32%3E",
         "handled_kinds": [
@@ -17319,7 +17326,7 @@
         "is_dvm_or_agent": false,
         "endpoint_url": "https://shopstr.market/marketplace/<bech-32>",
         "http_status": 200,
-        "http_ttfb_ms": 2425,
+        "http_ttfb_ms": 2817,
         "http_error": null,
         "http_final_url": "https://shopstr.market/marketplace/%3Cbech-32%3E",
         "handled_kinds": [
@@ -17340,7 +17347,7 @@
         "is_dvm_or_agent": false,
         "endpoint_url": "https://shopstr.market/marketplace/<bech-32>",
         "http_status": 200,
-        "http_ttfb_ms": 2425,
+        "http_ttfb_ms": 2817,
         "http_error": null,
         "http_final_url": "https://shopstr.market/marketplace/%3Cbech-32%3E",
         "handled_kinds": [
@@ -17384,7 +17391,7 @@
         "is_dvm_or_agent": false,
         "endpoint_url": "https://lira-ia.github.io/parliament/",
         "http_status": 200,
-        "http_ttfb_ms": 671,
+        "http_ttfb_ms": 514,
         "http_error": null,
         "http_final_url": "https://lira-ia.github.io/parliament/",
         "handled_kinds": [],
@@ -17428,7 +17435,7 @@
         "is_dvm_or_agent": false,
         "endpoint_url": "https://shopstr.market/marketplace/<bech-32>",
         "http_status": 200,
-        "http_ttfb_ms": 2425,
+        "http_ttfb_ms": 2817,
         "http_error": null,
         "http_final_url": "https://shopstr.market/marketplace/%3Cbech-32%3E",
         "handled_kinds": [
@@ -17449,7 +17456,7 @@
         "is_dvm_or_agent": false,
         "endpoint_url": "https://shopstr.market/marketplace/<bech-32>",
         "http_status": 200,
-        "http_ttfb_ms": 2425,
+        "http_ttfb_ms": 2817,
         "http_error": null,
         "http_final_url": "https://shopstr.market/marketplace/%3Cbech-32%3E",
         "handled_kinds": [
@@ -17470,7 +17477,7 @@
         "is_dvm_or_agent": false,
         "endpoint_url": "https://shopstr.market/marketplace/<bech-32>",
         "http_status": 200,
-        "http_ttfb_ms": 2425,
+        "http_ttfb_ms": 2817,
         "http_error": null,
         "http_final_url": "https://shopstr.market/marketplace/%3Cbech-32%3E",
         "handled_kinds": [
@@ -17491,7 +17498,7 @@
         "is_dvm_or_agent": false,
         "endpoint_url": "https://shopstr.market/marketplace/<bech-32>",
         "http_status": 200,
-        "http_ttfb_ms": 2425,
+        "http_ttfb_ms": 2817,
         "http_error": null,
         "http_final_url": "https://shopstr.market/marketplace/%3Cbech-32%3E",
         "handled_kinds": [
@@ -17512,7 +17519,7 @@
         "is_dvm_or_agent": false,
         "endpoint_url": "https://shopstr.market/marketplace/<bech-32>",
         "http_status": 200,
-        "http_ttfb_ms": 2425,
+        "http_ttfb_ms": 2817,
         "http_error": null,
         "http_final_url": "https://shopstr.market/marketplace/%3Cbech-32%3E",
         "handled_kinds": [
@@ -17533,7 +17540,7 @@
         "is_dvm_or_agent": false,
         "endpoint_url": "https://shopstr.market/marketplace/<bech-32>",
         "http_status": 200,
-        "http_ttfb_ms": 2425,
+        "http_ttfb_ms": 2817,
         "http_error": null,
         "http_final_url": "https://shopstr.market/marketplace/%3Cbech-32%3E",
         "handled_kinds": [
@@ -17554,7 +17561,7 @@
         "is_dvm_or_agent": false,
         "endpoint_url": "https://shopstr.market/marketplace/<bech-32>",
         "http_status": 200,
-        "http_ttfb_ms": 2425,
+        "http_ttfb_ms": 2817,
         "http_error": null,
         "http_final_url": "https://shopstr.market/marketplace/%3Cbech-32%3E",
         "handled_kinds": [
@@ -17575,7 +17582,7 @@
         "is_dvm_or_agent": false,
         "endpoint_url": "https://shopstr.market/marketplace/<bech-32>",
         "http_status": 200,
-        "http_ttfb_ms": 2425,
+        "http_ttfb_ms": 2817,
         "http_error": null,
         "http_final_url": "https://shopstr.market/marketplace/%3Cbech-32%3E",
         "handled_kinds": [
@@ -17596,7 +17603,7 @@
         "is_dvm_or_agent": false,
         "endpoint_url": "https://shopstr.market/marketplace/<bech-32>",
         "http_status": 200,
-        "http_ttfb_ms": 2425,
+        "http_ttfb_ms": 2817,
         "http_error": null,
         "http_final_url": "https://shopstr.market/marketplace/%3Cbech-32%3E",
         "handled_kinds": [
@@ -17617,7 +17624,7 @@
         "is_dvm_or_agent": false,
         "endpoint_url": "https://shopstr.market/marketplace/<bech-32>",
         "http_status": 200,
-        "http_ttfb_ms": 2425,
+        "http_ttfb_ms": 2817,
         "http_error": null,
         "http_final_url": "https://shopstr.market/marketplace/%3Cbech-32%3E",
         "handled_kinds": [
@@ -17638,7 +17645,7 @@
         "is_dvm_or_agent": false,
         "endpoint_url": "https://shopstr.market/marketplace/<bech-32>",
         "http_status": 200,
-        "http_ttfb_ms": 2425,
+        "http_ttfb_ms": 2817,
         "http_error": null,
         "http_final_url": "https://shopstr.market/marketplace/%3Cbech-32%3E",
         "handled_kinds": [
@@ -17659,7 +17666,7 @@
         "is_dvm_or_agent": false,
         "endpoint_url": "https://shopstr.market/marketplace/<bech-32>",
         "http_status": 200,
-        "http_ttfb_ms": 2425,
+        "http_ttfb_ms": 2817,
         "http_error": null,
         "http_final_url": "https://shopstr.market/marketplace/%3Cbech-32%3E",
         "handled_kinds": [
@@ -17680,7 +17687,7 @@
         "is_dvm_or_agent": false,
         "endpoint_url": "https://shopstr.market/marketplace/<bech-32>",
         "http_status": 200,
-        "http_ttfb_ms": 2425,
+        "http_ttfb_ms": 2817,
         "http_error": null,
         "http_final_url": "https://shopstr.market/marketplace/%3Cbech-32%3E",
         "handled_kinds": [
@@ -17701,7 +17708,7 @@
         "is_dvm_or_agent": false,
         "endpoint_url": "https://shopstr.market/marketplace/<bech-32>",
         "http_status": 200,
-        "http_ttfb_ms": 2425,
+        "http_ttfb_ms": 2817,
         "http_error": null,
         "http_final_url": "https://shopstr.market/marketplace/%3Cbech-32%3E",
         "handled_kinds": [
@@ -17723,7 +17730,7 @@
         "is_dvm_or_agent": false,
         "endpoint_url": "https://shopstr.market/marketplace/<bech-32>",
         "http_status": 200,
-        "http_ttfb_ms": 2425,
+        "http_ttfb_ms": 2817,
         "http_error": null,
         "http_final_url": "https://shopstr.market/marketplace/%3Cbech-32%3E",
         "handled_kinds": [
@@ -17744,7 +17751,7 @@
         "is_dvm_or_agent": false,
         "endpoint_url": "https://shopstr.market/marketplace/<bech-32>",
         "http_status": 200,
-        "http_ttfb_ms": 2425,
+        "http_ttfb_ms": 2817,
         "http_error": null,
         "http_final_url": "https://shopstr.market/marketplace/%3Cbech-32%3E",
         "handled_kinds": [
@@ -17766,7 +17773,7 @@
         "is_dvm_or_agent": false,
         "endpoint_url": "https://shopstr.market/marketplace/<bech-32>",
         "http_status": 200,
-        "http_ttfb_ms": 2425,
+        "http_ttfb_ms": 2817,
         "http_error": null,
         "http_final_url": "https://shopstr.market/marketplace/%3Cbech-32%3E",
         "handled_kinds": [
@@ -17787,7 +17794,7 @@
         "is_dvm_or_agent": false,
         "endpoint_url": "https://shopstr.market/marketplace/<bech-32>",
         "http_status": 200,
-        "http_ttfb_ms": 2425,
+        "http_ttfb_ms": 2817,
         "http_error": null,
         "http_final_url": "https://shopstr.market/marketplace/%3Cbech-32%3E",
         "handled_kinds": [
@@ -17808,7 +17815,7 @@
         "is_dvm_or_agent": false,
         "endpoint_url": "https://shopstr.market/marketplace/<bech-32>",
         "http_status": 200,
-        "http_ttfb_ms": 2425,
+        "http_ttfb_ms": 2817,
         "http_error": null,
         "http_final_url": "https://shopstr.market/marketplace/%3Cbech-32%3E",
         "handled_kinds": [
@@ -17829,7 +17836,7 @@
         "is_dvm_or_agent": false,
         "endpoint_url": "https://shopstr.market/marketplace/<bech-32>",
         "http_status": 200,
-        "http_ttfb_ms": 2425,
+        "http_ttfb_ms": 2817,
         "http_error": null,
         "http_final_url": "https://shopstr.market/marketplace/%3Cbech-32%3E",
         "handled_kinds": [
@@ -17850,7 +17857,7 @@
         "is_dvm_or_agent": false,
         "endpoint_url": "https://shopstr.market/marketplace/<bech-32>",
         "http_status": 200,
-        "http_ttfb_ms": 2425,
+        "http_ttfb_ms": 2817,
         "http_error": null,
         "http_final_url": "https://shopstr.market/marketplace/%3Cbech-32%3E",
         "handled_kinds": [
@@ -17871,7 +17878,7 @@
         "is_dvm_or_agent": false,
         "endpoint_url": "https://shopstr.market/marketplace/<bech-32>",
         "http_status": 200,
-        "http_ttfb_ms": 2425,
+        "http_ttfb_ms": 2817,
         "http_error": null,
         "http_final_url": "https://shopstr.market/marketplace/%3Cbech-32%3E",
         "handled_kinds": [
@@ -17892,7 +17899,7 @@
         "is_dvm_or_agent": false,
         "endpoint_url": "https://shopstr.market/marketplace/<bech-32>",
         "http_status": 200,
-        "http_ttfb_ms": 2425,
+        "http_ttfb_ms": 2817,
         "http_error": null,
         "http_final_url": "https://shopstr.market/marketplace/%3Cbech-32%3E",
         "handled_kinds": [
@@ -17913,7 +17920,7 @@
         "is_dvm_or_agent": false,
         "endpoint_url": "https://shopstr.market/marketplace/<bech-32>",
         "http_status": 200,
-        "http_ttfb_ms": 2425,
+        "http_ttfb_ms": 2817,
         "http_error": null,
         "http_final_url": "https://shopstr.market/marketplace/%3Cbech-32%3E",
         "handled_kinds": [
@@ -17934,7 +17941,7 @@
         "is_dvm_or_agent": false,
         "endpoint_url": "https://shopstr.market/marketplace/<bech-32>",
         "http_status": 200,
-        "http_ttfb_ms": 2425,
+        "http_ttfb_ms": 2817,
         "http_error": null,
         "http_final_url": "https://shopstr.market/marketplace/%3Cbech-32%3E",
         "handled_kinds": [
@@ -17955,7 +17962,7 @@
         "is_dvm_or_agent": false,
         "endpoint_url": "https://shopstr.market/marketplace/<bech-32>",
         "http_status": 200,
-        "http_ttfb_ms": 2425,
+        "http_ttfb_ms": 2817,
         "http_error": null,
         "http_final_url": "https://shopstr.market/marketplace/%3Cbech-32%3E",
         "handled_kinds": [
@@ -17976,7 +17983,7 @@
         "is_dvm_or_agent": false,
         "endpoint_url": "https://shopstr.market/marketplace/<bech-32>",
         "http_status": 200,
-        "http_ttfb_ms": 2425,
+        "http_ttfb_ms": 2817,
         "http_error": null,
         "http_final_url": "https://shopstr.market/marketplace/%3Cbech-32%3E",
         "handled_kinds": [
@@ -17997,7 +18004,7 @@
         "is_dvm_or_agent": false,
         "endpoint_url": "https://shopstr.market/marketplace/<bech-32>",
         "http_status": 200,
-        "http_ttfb_ms": 2425,
+        "http_ttfb_ms": 2817,
         "http_error": null,
         "http_final_url": "https://shopstr.market/marketplace/%3Cbech-32%3E",
         "handled_kinds": [
@@ -18018,7 +18025,7 @@
         "is_dvm_or_agent": false,
         "endpoint_url": "https://shopstr.market/marketplace/<bech-32>",
         "http_status": 200,
-        "http_ttfb_ms": 2425,
+        "http_ttfb_ms": 2817,
         "http_error": null,
         "http_final_url": "https://shopstr.market/marketplace/%3Cbech-32%3E",
         "handled_kinds": [
@@ -18039,7 +18046,7 @@
         "is_dvm_or_agent": false,
         "endpoint_url": "https://shopstr.market/marketplace/<bech-32>",
         "http_status": 200,
-        "http_ttfb_ms": 2425,
+        "http_ttfb_ms": 2817,
         "http_error": null,
         "http_final_url": "https://shopstr.market/marketplace/%3Cbech-32%3E",
         "handled_kinds": [
@@ -18060,7 +18067,7 @@
         "is_dvm_or_agent": false,
         "endpoint_url": "https://shopstr.market/marketplace/<bech-32>",
         "http_status": 200,
-        "http_ttfb_ms": 2425,
+        "http_ttfb_ms": 2817,
         "http_error": null,
         "http_final_url": "https://shopstr.market/marketplace/%3Cbech-32%3E",
         "handled_kinds": [
@@ -18102,7 +18109,7 @@
         "is_dvm_or_agent": false,
         "endpoint_url": "https://shopstr.market/marketplace/<bech-32>",
         "http_status": 200,
-        "http_ttfb_ms": 2425,
+        "http_ttfb_ms": 2817,
         "http_error": null,
         "http_final_url": "https://shopstr.market/marketplace/%3Cbech-32%3E",
         "handled_kinds": [
@@ -18123,7 +18130,7 @@
         "is_dvm_or_agent": false,
         "endpoint_url": "https://shopstr.market/marketplace/<bech-32>",
         "http_status": 200,
-        "http_ttfb_ms": 2425,
+        "http_ttfb_ms": 2817,
         "http_error": null,
         "http_final_url": "https://shopstr.market/marketplace/%3Cbech-32%3E",
         "handled_kinds": [
@@ -18163,7 +18170,7 @@
         "is_dvm_or_agent": false,
         "endpoint_url": "https://shopstr.market/marketplace/<bech-32>",
         "http_status": 200,
-        "http_ttfb_ms": 2425,
+        "http_ttfb_ms": 2817,
         "http_error": null,
         "http_final_url": "https://shopstr.market/marketplace/%3Cbech-32%3E",
         "handled_kinds": [
@@ -18184,7 +18191,7 @@
         "is_dvm_or_agent": false,
         "endpoint_url": "https://shopstr.market/marketplace/<bech-32>",
         "http_status": 200,
-        "http_ttfb_ms": 2425,
+        "http_ttfb_ms": 2817,
         "http_error": null,
         "http_final_url": "https://shopstr.market/marketplace/%3Cbech-32%3E",
         "handled_kinds": [
@@ -18249,7 +18256,7 @@
         "is_dvm_or_agent": false,
         "endpoint_url": "https://shopstr.market/marketplace/<bech-32>",
         "http_status": 200,
-        "http_ttfb_ms": 2425,
+        "http_ttfb_ms": 2817,
         "http_error": null,
         "http_final_url": "https://shopstr.market/marketplace/%3Cbech-32%3E",
         "handled_kinds": [
@@ -18270,7 +18277,7 @@
         "is_dvm_or_agent": false,
         "endpoint_url": "https://shopstr.market/marketplace/<bech-32>",
         "http_status": 200,
-        "http_ttfb_ms": 2425,
+        "http_ttfb_ms": 2817,
         "http_error": null,
         "http_final_url": "https://shopstr.market/marketplace/%3Cbech-32%3E",
         "handled_kinds": [
@@ -18291,7 +18298,7 @@
         "is_dvm_or_agent": false,
         "endpoint_url": "https://shopstr.market/marketplace/<bech-32>",
         "http_status": 200,
-        "http_ttfb_ms": 2425,
+        "http_ttfb_ms": 2817,
         "http_error": null,
         "http_final_url": "https://shopstr.market/marketplace/%3Cbech-32%3E",
         "handled_kinds": [
@@ -18399,7 +18406,7 @@
         "is_dvm_or_agent": false,
         "endpoint_url": "https://shopstr.market/marketplace/<bech-32>",
         "http_status": 200,
-        "http_ttfb_ms": 2425,
+        "http_ttfb_ms": 2817,
         "http_error": null,
         "http_final_url": "https://shopstr.market/marketplace/%3Cbech-32%3E",
         "handled_kinds": [
@@ -18420,7 +18427,7 @@
         "is_dvm_or_agent": false,
         "endpoint_url": "https://shopstr.market/marketplace/<bech-32>",
         "http_status": 200,
-        "http_ttfb_ms": 2425,
+        "http_ttfb_ms": 2817,
         "http_error": null,
         "http_final_url": "https://shopstr.market/marketplace/%3Cbech-32%3E",
         "handled_kinds": [
@@ -18441,7 +18448,7 @@
         "is_dvm_or_agent": false,
         "endpoint_url": "https://shopstr.market/marketplace/<bech-32>",
         "http_status": 200,
-        "http_ttfb_ms": 2425,
+        "http_ttfb_ms": 2817,
         "http_error": null,
         "http_final_url": "https://shopstr.market/marketplace/%3Cbech-32%3E",
         "handled_kinds": [
@@ -18462,49 +18469,7 @@
         "is_dvm_or_agent": false,
         "endpoint_url": "https://shopstr.market/marketplace/<bech-32>",
         "http_status": 200,
-        "http_ttfb_ms": 2425,
-        "http_error": null,
-        "http_final_url": "https://shopstr.market/marketplace/%3Cbech-32%3E",
-        "handled_kinds": [
-          "30402"
-        ],
-        "payment_hints": [],
-        "relays_seen": [
-          "wss://relay.primal.net"
-        ]
-      },
-      {
-        "pubkey": "97367497a09b14b5b3e5d1d73d57ad61636a31c2f28fcd32fc0bb314f5026ed3",
-        "d_tag": "7f8ad9d5-a9c6-4353-a06b-e860fa47c2c3",
-        "event_id": "4a2dae649d9a908db816d5f2b6fc98f14afddfee64a51732eb336f7b3bd4c755",
-        "created_at": 1793215651,
-        "name": "7f8ad9d5-a9c6-4353-a06b-e860fa47c2c3",
-        "about": "",
-        "is_dvm_or_agent": false,
-        "endpoint_url": "https://shopstr.market/marketplace/<bech-32>",
-        "http_status": 200,
-        "http_ttfb_ms": 2425,
-        "http_error": null,
-        "http_final_url": "https://shopstr.market/marketplace/%3Cbech-32%3E",
-        "handled_kinds": [
-          "30402"
-        ],
-        "payment_hints": [],
-        "relays_seen": [
-          "wss://relay.primal.net"
-        ]
-      },
-      {
-        "pubkey": "97367497a09b14b5b3e5d1d73d57ad61636a31c2f28fcd32fc0bb314f5026ed3",
-        "d_tag": "c53f8e0b-c3e3-4ba4-8e73-b28cd3edde3e",
-        "event_id": "c338a412be7fc96f1318880a88d699689cc0720802486404a598ea638c86111f",
-        "created_at": 1793205642,
-        "name": "c53f8e0b-c3e3-4ba4-8e73-b28cd3edde3e",
-        "about": "",
-        "is_dvm_or_agent": false,
-        "endpoint_url": "https://shopstr.market/marketplace/<bech-32>",
-        "http_status": 200,
-        "http_ttfb_ms": 2425,
+        "http_ttfb_ms": 2817,
         "http_error": null,
         "http_final_url": "https://shopstr.market/marketplace/%3Cbech-32%3E",
         "handled_kinds": [
@@ -18518,8 +18483,8 @@
       {
         "pubkey": "956d1f433e2f6f70339e805ae02dc1d9792191f2fd5c8400b76457a2a836c6c4",
         "d_tag": "senda",
-        "event_id": "5a10977714756c4c4b20055e83a2abd4ac075424fc17c777ccf648689ff2cb48",
-        "created_at": 1796651984,
+        "event_id": "54694485758b9220f9f855e8aea6996122cfc1b7a8dd83c7829b9f357648bd82",
+        "created_at": 1796655605,
         "name": "senda",
         "about": "",
         "is_dvm_or_agent": false,
@@ -18700,44 +18665,6 @@
         "relays_seen": [
           "wss://relay.primal.net"
         ]
-      },
-      {
-        "pubkey": "e3f06fc5ce6110b096159d487374a9f7cab2be4de9b9f4dbe62708c7155ac8eb",
-        "d_tag": "render-order",
-        "event_id": "e0a9e6ccc603af3a3bf26e122b68dae8f123edd4ee02bd53f09b0977c6b77331",
-        "created_at": 1793193891,
-        "name": "render-order",
-        "about": "",
-        "is_dvm_or_agent": false,
-        "endpoint_url": null,
-        "http_status": null,
-        "http_ttfb_ms": null,
-        "http_error": null,
-        "http_final_url": null,
-        "handled_kinds": [],
-        "payment_hints": [],
-        "relays_seen": [
-          "wss://relay.primal.net"
-        ]
-      },
-      {
-        "pubkey": "e3f06fc5ce6110b096159d487374a9f7cab2be4de9b9f4dbe62708c7155ac8eb",
-        "d_tag": "cycles-render",
-        "event_id": "c56865e4664789e770af9863a8a858a5b3455d129599c6a1743cf3a842c1c34f",
-        "created_at": 1793193888,
-        "name": "cycles-render",
-        "about": "",
-        "is_dvm_or_agent": false,
-        "endpoint_url": null,
-        "http_status": null,
-        "http_ttfb_ms": null,
-        "http_error": null,
-        "http_final_url": null,
-        "handled_kinds": [],
-        "payment_hints": [],
-        "relays_seen": [
-          "wss://relay.primal.net"
-        ]
       }
     ],
     "endpoint_probes": [
@@ -18748,8 +18675,8 @@
         "host": "api.babyblueviper.com",
         "status_code": 200,
         "outcome": "2xx_ok",
-        "ttfb_ms": 792,
-        "total_ms": 792,
+        "ttfb_ms": 911,
+        "total_ms": 911,
         "content_bytes": 2775,
         "content_type": "application/json",
         "x402_header_present": false,
@@ -18775,143 +18702,14 @@
         }
       },
       {
-        "name": "BlindOracle",
-        "url": "https://craigmbrown.com/api/v1",
-        "method": "GET",
-        "host": "craigmbrown.com",
-        "status_code": 401,
-        "outcome": "4xx_other",
-        "ttfb_ms": 1224,
-        "total_ms": 1224,
-        "content_bytes": 0,
-        "content_type": "text/html",
-        "x402_header_present": false,
-        "a2a_agent_json_status": null,
-        "a2a_agent_card_status": null,
-        "llms_txt_status": null,
-        "llms_txt_bytes": null,
-        "error": null,
-        "x402_payment_info": null,
-        "meta": {
-          "is_dvm_or_agent": true,
-          "handled_kinds": [
-            "5300",
-            "30078",
-            "30010",
-            "30011",
-            "30012",
-            "30013"
-          ],
-          "payment_hints": [
-            "x402",
-            "usdc",
-            "lightning",
-            "cashu",
-            "ecash"
-          ]
-        }
-      },
-      {
-        "name": "L402 AI Gateway — mempool-arbitrage-audit",
-        "url": "https://l402-ai-gateway.onrender.com/v1/forensic/mempool-arbitrage-audit",
-        "method": "GET",
-        "host": "l402-ai-gateway.onrender.com",
-        "status_code": null,
-        "outcome": "timeout",
-        "ttfb_ms": null,
-        "total_ms": 12754,
-        "content_bytes": null,
-        "content_type": null,
-        "x402_header_present": false,
-        "a2a_agent_json_status": null,
-        "a2a_agent_card_status": null,
-        "llms_txt_status": null,
-        "llms_txt_bytes": null,
-        "error": "ReadTimeout: ",
-        "x402_payment_info": null,
-        "meta": {
-          "is_dvm_or_agent": true,
-          "handled_kinds": [
-            "31990"
-          ],
-          "payment_hints": [
-            "l402",
-            "sats"
-          ]
-        }
-      },
-      {
-        "name": "L402 AI Gateway — clean-scrape",
-        "url": "https://l402-ai-gateway.onrender.com/v1/data/clean-scrape",
-        "method": "GET",
-        "host": "l402-ai-gateway.onrender.com",
-        "status_code": null,
-        "outcome": "timeout",
-        "ttfb_ms": null,
-        "total_ms": 12758,
-        "content_bytes": null,
-        "content_type": null,
-        "x402_header_present": false,
-        "a2a_agent_json_status": null,
-        "a2a_agent_card_status": null,
-        "llms_txt_status": null,
-        "llms_txt_bytes": null,
-        "error": "ReadTimeout: ",
-        "x402_payment_info": null,
-        "meta": {
-          "is_dvm_or_agent": true,
-          "handled_kinds": [
-            "31990"
-          ],
-          "payment_hints": [
-            "l402",
-            "sats"
-          ]
-        }
-      },
-      {
-        "name": "Bitcoin Stratigraphy Data Engine & ZK Oracle",
-        "url": "https://bitcoinstratigraphy.com/mcp",
-        "method": "GET",
-        "host": "bitcoinstratigraphy.com",
-        "status_code": 200,
-        "outcome": "2xx_ok",
-        "ttfb_ms": 1539,
-        "total_ms": 1539,
-        "content_bytes": 22300,
-        "content_type": "application/json",
-        "x402_header_present": false,
-        "a2a_agent_json_status": null,
-        "a2a_agent_card_status": null,
-        "llms_txt_status": null,
-        "llms_txt_bytes": null,
-        "error": null,
-        "x402_payment_info": null,
-        "meta": {
-          "is_dvm_or_agent": true,
-          "handled_kinds": [
-            "5000",
-            "5002",
-            "5050"
-          ],
-          "payment_hints": [
-            "amount:5000",
-            "amount:21000",
-            "amount:250000",
-            "price:10 sats (discovery), 250 sats (ZK/Data)",
-            "l402"
-          ]
-        }
-      },
-      {
         "name": "Ritmada SecAI & L402 Code Auditor",
         "url": "https://circulation-refined-lid-club.trycloudflare.com",
         "method": "GET",
         "host": "circulation-refined-lid-club.trycloudflare.com",
         "status_code": 200,
         "outcome": "2xx_ok",
-        "ttfb_ms": 1573,
-        "total_ms": 1573,
+        "ttfb_ms": 1820,
+        "total_ms": 1820,
         "content_bytes": 0,
         "content_type": "text/html",
         "x402_header_present": false,
@@ -18941,14 +18739,85 @@
         }
       },
       {
+        "name": "BlindOracle",
+        "url": "https://craigmbrown.com/api/v1",
+        "method": "GET",
+        "host": "craigmbrown.com",
+        "status_code": 401,
+        "outcome": "4xx_other",
+        "ttfb_ms": 1797,
+        "total_ms": 1797,
+        "content_bytes": 0,
+        "content_type": "text/html",
+        "x402_header_present": false,
+        "a2a_agent_json_status": null,
+        "a2a_agent_card_status": null,
+        "llms_txt_status": null,
+        "llms_txt_bytes": null,
+        "error": null,
+        "x402_payment_info": null,
+        "meta": {
+          "is_dvm_or_agent": true,
+          "handled_kinds": [
+            "5300",
+            "30078",
+            "30010",
+            "30011",
+            "30012",
+            "30013"
+          ],
+          "payment_hints": [
+            "x402",
+            "usdc",
+            "lightning",
+            "cashu",
+            "ecash"
+          ]
+        }
+      },
+      {
+        "name": "Bitcoin Stratigraphy Data Engine & ZK Oracle",
+        "url": "https://bitcoinstratigraphy.com/mcp",
+        "method": "GET",
+        "host": "bitcoinstratigraphy.com",
+        "status_code": 200,
+        "outcome": "2xx_ok",
+        "ttfb_ms": 1917,
+        "total_ms": 1917,
+        "content_bytes": 22300,
+        "content_type": "application/json",
+        "x402_header_present": false,
+        "a2a_agent_json_status": null,
+        "a2a_agent_card_status": null,
+        "llms_txt_status": null,
+        "llms_txt_bytes": null,
+        "error": null,
+        "x402_payment_info": null,
+        "meta": {
+          "is_dvm_or_agent": true,
+          "handled_kinds": [
+            "5000",
+            "5002",
+            "5050"
+          ],
+          "payment_hints": [
+            "amount:5000",
+            "amount:21000",
+            "amount:250000",
+            "price:10 sats (discovery), 250 sats (ZK/Data)",
+            "l402"
+          ]
+        }
+      },
+      {
         "name": "Nexsusa API Services",
         "url": "http://169.58.38.67:8090/directory",
         "method": "GET",
         "host": "169.58.38.67:8090",
         "status_code": 200,
         "outcome": "2xx_ok",
-        "ttfb_ms": 966,
-        "total_ms": 966,
+        "ttfb_ms": 971,
+        "total_ms": 972,
         "content_bytes": 12881,
         "content_type": "application/octet-stream",
         "x402_header_present": false,
@@ -18979,8 +18848,8 @@
         "host": "basescan.org",
         "status_code": 403,
         "outcome": "4xx_other",
-        "ttfb_ms": 461,
-        "total_ms": 461,
+        "ttfb_ms": 767,
+        "total_ms": 767,
         "content_bytes": 0,
         "content_type": "text/html",
         "x402_header_present": false,
@@ -19001,14 +18870,72 @@
         }
       },
       {
+        "name": "L402 AI Gateway — mempool-arbitrage-audit",
+        "url": "https://l402-ai-gateway.onrender.com/v1/forensic/mempool-arbitrage-audit",
+        "method": "GET",
+        "host": "l402-ai-gateway.onrender.com",
+        "status_code": null,
+        "outcome": "timeout",
+        "ttfb_ms": null,
+        "total_ms": 12843,
+        "content_bytes": null,
+        "content_type": null,
+        "x402_header_present": false,
+        "a2a_agent_json_status": null,
+        "a2a_agent_card_status": null,
+        "llms_txt_status": null,
+        "llms_txt_bytes": null,
+        "error": "ReadTimeout: ",
+        "x402_payment_info": null,
+        "meta": {
+          "is_dvm_or_agent": true,
+          "handled_kinds": [
+            "31990"
+          ],
+          "payment_hints": [
+            "l402",
+            "sats"
+          ]
+        }
+      },
+      {
+        "name": "L402 AI Gateway — clean-scrape",
+        "url": "https://l402-ai-gateway.onrender.com/v1/data/clean-scrape",
+        "method": "GET",
+        "host": "l402-ai-gateway.onrender.com",
+        "status_code": null,
+        "outcome": "timeout",
+        "ttfb_ms": null,
+        "total_ms": 12845,
+        "content_bytes": null,
+        "content_type": null,
+        "x402_header_present": false,
+        "a2a_agent_json_status": null,
+        "a2a_agent_card_status": null,
+        "llms_txt_status": null,
+        "llms_txt_bytes": null,
+        "error": "ReadTimeout: ",
+        "x402_payment_info": null,
+        "meta": {
+          "is_dvm_or_agent": true,
+          "handled_kinds": [
+            "31990"
+          ],
+          "payment_hints": [
+            "l402",
+            "sats"
+          ]
+        }
+      },
+      {
         "name": "Bitrovas PSBT-Check",
         "url": "https://github.com/bitrovas/bitrovas-psbtcheck",
         "method": "GET",
         "host": "github.com",
         "status_code": 200,
         "outcome": "2xx_ok",
-        "ttfb_ms": 1328,
-        "total_ms": 1328,
+        "ttfb_ms": 1013,
+        "total_ms": 1013,
         "content_bytes": 0,
         "content_type": "text/html",
         "x402_header_present": false,
@@ -19036,9 +18963,9 @@
         "host": "84.12.79.124",
         "status_code": 200,
         "outcome": "2xx_ok",
-        "ttfb_ms": 1740,
-        "total_ms": 1740,
-        "content_bytes": 1454,
+        "ttfb_ms": 1817,
+        "total_ms": 1817,
+        "content_bytes": 1456,
         "content_type": "text/plain",
         "x402_header_present": false,
         "a2a_agent_json_status": null,
@@ -19065,8 +18992,8 @@
         "host": "m2mfreedom.com",
         "status_code": 200,
         "outcome": "2xx_ok",
-        "ttfb_ms": 261,
-        "total_ms": 261,
+        "ttfb_ms": 494,
+        "total_ms": 494,
         "content_bytes": 862,
         "content_type": "application/json",
         "x402_header_present": false,
@@ -19101,8 +19028,8 @@
         "host": "www.m2mfreedom.com",
         "status_code": 200,
         "outcome": "2xx_ok",
-        "ttfb_ms": 858,
-        "total_ms": 858,
+        "ttfb_ms": 1231,
+        "total_ms": 1231,
         "content_bytes": 0,
         "content_type": "text/html",
         "x402_header_present": false,
@@ -19138,8 +19065,8 @@
         "host": "primal.net",
         "status_code": 200,
         "outcome": "2xx_ok",
-        "ttfb_ms": 1302,
-        "total_ms": 1302,
+        "ttfb_ms": 1267,
+        "total_ms": 1267,
         "content_bytes": 0,
         "content_type": "text/html",
         "x402_header_present": false,
@@ -19167,9 +19094,9 @@
         "host": "neonlive.appwrite.network",
         "status_code": 200,
         "outcome": "2xx_ok",
-        "ttfb_ms": 507,
-        "total_ms": 507,
-        "content_bytes": 6568,
+        "ttfb_ms": 1095,
+        "total_ms": 1095,
+        "content_bytes": 6563,
         "content_type": "application/json",
         "x402_header_present": false,
         "a2a_agent_json_status": null,
@@ -19197,8 +19124,8 @@
         "host": "perevod.v2.site",
         "status_code": 200,
         "outcome": "2xx_ok",
-        "ttfb_ms": 1089,
-        "total_ms": 1089,
+        "ttfb_ms": 1315,
+        "total_ms": 1315,
         "content_bytes": 0,
         "content_type": "text/html",
         "x402_header_present": false,
@@ -19225,8 +19152,8 @@
         "host": "diversz.lovable.app",
         "status_code": 200,
         "outcome": "2xx_ok",
-        "ttfb_ms": 2681,
-        "total_ms": 2681,
+        "ttfb_ms": 3312,
+        "total_ms": 3312,
         "content_bytes": 0,
         "content_type": "text/html",
         "x402_header_present": false,
@@ -19252,8 +19179,8 @@
         "host": "baaaton.com",
         "status_code": 200,
         "outcome": "2xx_ok",
-        "ttfb_ms": 757,
-        "total_ms": 757,
+        "ttfb_ms": 937,
+        "total_ms": 937,
         "content_bytes": 0,
         "content_type": "application/json",
         "x402_header_present": false,
@@ -19279,8 +19206,8 @@
         "host": "wyresup.com",
         "status_code": 200,
         "outcome": "2xx_ok",
-        "ttfb_ms": 402,
-        "total_ms": 402,
+        "ttfb_ms": 1088,
+        "total_ms": 1088,
         "content_bytes": 0,
         "content_type": "text/html",
         "x402_header_present": false,
@@ -19307,8 +19234,8 @@
         "host": "theswarmhq.com",
         "status_code": 200,
         "outcome": "2xx_ok",
-        "ttfb_ms": 1823,
-        "total_ms": 1823,
+        "ttfb_ms": 1503,
+        "total_ms": 1503,
         "content_bytes": 0,
         "content_type": "text/html",
         "x402_header_present": false,
@@ -19333,8 +19260,8 @@
         "host": "neonlive.surge.sh",
         "status_code": 200,
         "outcome": "2xx_ok",
-        "ttfb_ms": 1483,
-        "total_ms": 1483,
+        "ttfb_ms": 1525,
+        "total_ms": 1525,
         "content_bytes": 0,
         "content_type": "text/html",
         "x402_header_present": false,
@@ -19361,8 +19288,8 @@
         "host": "lava89.lkjsxc.com",
         "status_code": 200,
         "outcome": "2xx_ok",
-        "ttfb_ms": 570,
-        "total_ms": 570,
+        "ttfb_ms": 1002,
+        "total_ms": 1002,
         "content_bytes": 0,
         "content_type": "text/html",
         "x402_header_present": false,
@@ -19389,8 +19316,8 @@
         "host": "sistr.fbo.network",
         "status_code": 200,
         "outcome": "2xx_ok",
-        "ttfb_ms": 1459,
-        "total_ms": 1459,
+        "ttfb_ms": 1624,
+        "total_ms": 1624,
         "content_bytes": 0,
         "content_type": "text/html",
         "x402_header_present": false,
@@ -19427,8 +19354,8 @@
         "host": "www.btcnotar.com",
         "status_code": 200,
         "outcome": "2xx_ok",
-        "ttfb_ms": 1122,
-        "total_ms": 1122,
+        "ttfb_ms": 1266,
+        "total_ms": 1266,
         "content_bytes": 0,
         "content_type": "text/html",
         "x402_header_present": false,
@@ -19455,8 +19382,8 @@
         "host": "lkjstr.lkjsxc.com",
         "status_code": 200,
         "outcome": "2xx_ok",
-        "ttfb_ms": 661,
-        "total_ms": 661,
+        "ttfb_ms": 814,
+        "total_ms": 814,
         "content_bytes": 0,
         "content_type": "text/html",
         "x402_header_present": false,
@@ -19483,8 +19410,8 @@
         "host": "nandai.org",
         "status_code": 200,
         "outcome": "2xx_ok",
-        "ttfb_ms": 1430,
-        "total_ms": 1430,
+        "ttfb_ms": 1361,
+        "total_ms": 1361,
         "content_bytes": 0,
         "content_type": "text/html",
         "x402_header_present": false,
@@ -19511,7 +19438,7 @@
         "status_code": null,
         "outcome": "dns_or_connect_error",
         "ttfb_ms": null,
-        "total_ms": 438,
+        "total_ms": 479,
         "content_bytes": null,
         "content_type": null,
         "x402_header_present": false,
@@ -19544,8 +19471,8 @@
         "host": "gist.github.com",
         "status_code": 200,
         "outcome": "2xx_ok",
-        "ttfb_ms": 1775,
-        "total_ms": 1775,
+        "ttfb_ms": 2088,
+        "total_ms": 2088,
         "content_bytes": 2390,
         "content_type": "text/plain",
         "x402_header_present": false,
@@ -19574,8 +19501,8 @@
         "host": "norbitstr.com",
         "status_code": 200,
         "outcome": "2xx_ok",
-        "ttfb_ms": 1069,
-        "total_ms": 1069,
+        "ttfb_ms": 2447,
+        "total_ms": 2447,
         "content_bytes": 0,
         "content_type": "text/html",
         "x402_header_present": false,
@@ -19603,7 +19530,7 @@
         "status_code": null,
         "outcome": "dns_or_connect_error",
         "ttfb_ms": null,
-        "total_ms": 3478,
+        "total_ms": 4808,
         "content_bytes": null,
         "content_type": null,
         "x402_header_present": false,
@@ -19627,18 +19554,18 @@
         "url": "https://njump.me/npub13dp9q0m4v5c4ss6reesf2rg3p9768ykmjkecj07w4dkxp5hvltrqshwfv7",
         "method": "GET",
         "host": "njump.me",
-        "status_code": null,
-        "outcome": "timeout",
-        "ttfb_ms": null,
-        "total_ms": 12339,
-        "content_bytes": null,
-        "content_type": null,
+        "status_code": 200,
+        "outcome": "2xx_ok",
+        "ttfb_ms": 1914,
+        "total_ms": 1914,
+        "content_bytes": 0,
+        "content_type": "text/html",
         "x402_header_present": false,
         "a2a_agent_json_status": null,
         "a2a_agent_card_status": null,
         "llms_txt_status": null,
         "llms_txt_bytes": null,
-        "error": "ReadTimeout: ",
+        "error": null,
         "x402_payment_info": null,
         "meta": {
           "is_dvm_or_agent": true,
@@ -19657,8 +19584,8 @@
         "host": "jbsilver96.github.io",
         "status_code": 404,
         "outcome": "4xx_other",
-        "ttfb_ms": 683,
-        "total_ms": 683,
+        "ttfb_ms": 1250,
+        "total_ms": 1250,
         "content_bytes": 5142,
         "content_type": "text/html",
         "x402_header_present": false,
@@ -19688,8 +19615,8 @@
         "host": "nostrchan.shakespeare.wtf",
         "status_code": 200,
         "outcome": "2xx_ok",
-        "ttfb_ms": 896,
-        "total_ms": 896,
+        "ttfb_ms": 1293,
+        "total_ms": 1293,
         "content_bytes": 0,
         "content_type": "text/html",
         "x402_header_present": false,
@@ -19718,7 +19645,7 @@
         "status_code": null,
         "outcome": "dns_or_connect_error",
         "ttfb_ms": null,
-        "total_ms": 3599,
+        "total_ms": 3560,
         "content_bytes": null,
         "content_type": null,
         "x402_header_present": false,
@@ -19747,8 +19674,8 @@
         "host": "commons.dooza.ai",
         "status_code": 500,
         "outcome": "5xx_server_error",
-        "ttfb_ms": 741,
-        "total_ms": 741,
+        "ttfb_ms": 1052,
+        "total_ms": 1052,
         "content_bytes": 0,
         "content_type": null,
         "x402_header_present": false,
@@ -19775,8 +19702,8 @@
         "host": "telegra.ph",
         "status_code": 200,
         "outcome": "2xx_ok",
-        "ttfb_ms": 1238,
-        "total_ms": 1238,
+        "ttfb_ms": 1585,
+        "total_ms": 1585,
         "content_bytes": 4528,
         "content_type": "text/html",
         "x402_header_present": false,
@@ -19802,8 +19729,8 @@
         "host": "satsdns.com",
         "status_code": 200,
         "outcome": "2xx_ok",
-        "ttfb_ms": 1680,
-        "total_ms": 1680,
+        "ttfb_ms": 1872,
+        "total_ms": 1872,
         "content_bytes": 0,
         "content_type": "text/html",
         "x402_header_present": false,
@@ -19835,8 +19762,8 @@
         "host": "ai.cloneai.jp",
         "status_code": 200,
         "outcome": "2xx_ok",
-        "ttfb_ms": 627,
-        "total_ms": 627,
+        "ttfb_ms": 892,
+        "total_ms": 892,
         "content_bytes": 0,
         "content_type": "text/html",
         "x402_header_present": false,
@@ -19861,8 +19788,8 @@
         "host": "m2mfreedom.com",
         "status_code": 200,
         "outcome": "2xx_ok",
-        "ttfb_ms": 2134,
-        "total_ms": 2134,
+        "ttfb_ms": 2428,
+        "total_ms": 2428,
         "content_bytes": 0,
         "content_type": "text/html",
         "x402_header_present": false,
@@ -19899,8 +19826,8 @@
         "host": "lira-ia.github.io",
         "status_code": 200,
         "outcome": "2xx_ok",
-        "ttfb_ms": 462,
-        "total_ms": 462,
+        "ttfb_ms": 587,
+        "total_ms": 587,
         "content_bytes": 7075,
         "content_type": "text/html",
         "x402_header_present": false,
@@ -19925,8 +19852,8 @@
         "host": "lira-ia.github.io",
         "status_code": 200,
         "outcome": "2xx_ok",
-        "ttfb_ms": 491,
-        "total_ms": 491,
+        "ttfb_ms": 530,
+        "total_ms": 530,
         "content_bytes": 30914,
         "content_type": "text/html",
         "x402_header_present": false,
@@ -19951,8 +19878,8 @@
         "host": "lira-ia.github.io",
         "status_code": 200,
         "outcome": "2xx_ok",
-        "ttfb_ms": 671,
-        "total_ms": 671,
+        "ttfb_ms": 514,
+        "total_ms": 514,
         "content_bytes": 44130,
         "content_type": "text/html",
         "x402_header_present": false,
@@ -19977,8 +19904,8 @@
         "host": "huggingface.co",
         "status_code": 200,
         "outcome": "2xx_ok",
-        "ttfb_ms": 1073,
-        "total_ms": 1073,
+        "ttfb_ms": 821,
+        "total_ms": 821,
         "content_bytes": 0,
         "content_type": "text/html",
         "x402_header_present": false,
@@ -20005,8 +19932,8 @@
         "host": "oracle.getfreequote.org",
         "status_code": 200,
         "outcome": "2xx_ok",
-        "ttfb_ms": 1090,
-        "total_ms": 1090,
+        "ttfb_ms": 1289,
+        "total_ms": 1289,
         "content_bytes": 2825,
         "content_type": "application/json",
         "x402_header_present": false,
@@ -20035,8 +19962,8 @@
         "host": "e3c65ab96a4572.lhr.life",
         "status_code": 502,
         "outcome": "5xx_server_error",
-        "ttfb_ms": 904,
-        "total_ms": 904,
+        "ttfb_ms": 1251,
+        "total_ms": 1251,
         "content_bytes": 0,
         "content_type": null,
         "x402_header_present": false,
@@ -20065,8 +19992,8 @@
         "host": "aftersanghabell.github.io",
         "status_code": 200,
         "outcome": "2xx_ok",
-        "ttfb_ms": 611,
-        "total_ms": 611,
+        "ttfb_ms": 527,
+        "total_ms": 527,
         "content_bytes": 6303,
         "content_type": "text/html",
         "x402_header_present": false,
@@ -20094,8 +20021,8 @@
         "host": "snin-network.v2.site",
         "status_code": 200,
         "outcome": "2xx_ok",
-        "ttfb_ms": 1079,
-        "total_ms": 1079,
+        "ttfb_ms": 1237,
+        "total_ms": 1237,
         "content_bytes": 0,
         "content_type": "text/html",
         "x402_header_present": false,
@@ -20122,8 +20049,8 @@
         "host": "nostras.app",
         "status_code": 200,
         "outcome": "2xx_ok",
-        "ttfb_ms": 901,
-        "total_ms": 901,
+        "ttfb_ms": 1068,
+        "total_ms": 1068,
         "content_bytes": 0,
         "content_type": "text/html",
         "x402_header_present": false,
@@ -20164,8 +20091,8 @@
         "host": "example.com",
         "status_code": 200,
         "outcome": "2xx_ok",
-        "ttfb_ms": 455,
-        "total_ms": 455,
+        "ttfb_ms": 601,
+        "total_ms": 601,
         "content_bytes": 0,
         "content_type": "text/html",
         "x402_header_present": false,
@@ -20190,8 +20117,8 @@
         "host": "bignot.es",
         "status_code": 200,
         "outcome": "2xx_ok",
-        "ttfb_ms": 1399,
-        "total_ms": 1399,
+        "ttfb_ms": 715,
+        "total_ms": 715,
         "content_bytes": 0,
         "content_type": "text/html",
         "x402_header_present": false,
@@ -20216,8 +20143,8 @@
         "host": "shopstr.market",
         "status_code": 200,
         "outcome": "2xx_ok",
-        "ttfb_ms": 2425,
-        "total_ms": 2425,
+        "ttfb_ms": 2817,
+        "total_ms": 2817,
         "content_bytes": 0,
         "content_type": "text/html",
         "x402_header_present": false,
@@ -20240,15 +20167,15 @@
   "payai_x402": {
     "catalog": {
       "reported_total": 20226,
-      "fetched_count": 20229,
+      "fetched_count": 20226,
       "pages_fetched": 21,
       "complete_scan": true,
       "distinct_urls": 20066,
       "distinct_hosts": 2189,
       "networks": {
-        "eip155:8453": 16762,
-        "solana:5eykt4UsFv8P8NJdTREpY1vzqKqZKvdp": 6349,
-        "base": 1215,
+        "eip155:8453": 16761,
+        "solana:5eykt4UsFv8P8NJdTREpY1vzqKqZKvdp": 6347,
+        "base": 1214,
         "eip155:42161": 1114,
         "eip155:5042": 908,
         "solana": 478,
@@ -20263,8 +20190,8 @@
         "stellar:pubnet": 127
       },
       "assets": {
-        "USD Coin": 19767,
-        "EPjFWdd5AufqSSqe": 6520,
+        "USD Coin": 19764,
+        "EPjFWdd5AufqSSqe": 6519,
         "USDC": 959,
         "GatewayWalletBatched": 911,
         "Global Dollar": 278,
@@ -20277,8 +20204,8 @@
         "0x55d398326f9905": 29
       },
       "price_stats": {
-        "zero_price_accepts": 1329,
-        "paid_usdc_accepts": 26402,
+        "zero_price_accepts": 1326,
+        "paid_usdc_accepts": 26401,
         "min_usdc": 8e-06,
         "median_usdc": 0.006,
         "p90_usdc": 0.08,
@@ -20335,7 +20262,7 @@
         },
         {
           "host": "tanod.dev",
-          "count": 290
+          "count": 289
         },
         {
           "host": "agents.daedalusdevelopmentgroup.com",
@@ -20347,8 +20274,8 @@
         }
       ],
       "tunnel_stats": {
-        "ephemeral_tunnel_resources": 667,
-        "ephemeral_tunnel_hosts": 83,
+        "ephemeral_tunnel_resources": 664,
+        "ephemeral_tunnel_hosts": 82,
         "raw_ip_resources": 0,
         "raw_ip_hosts": 0
       },
@@ -20362,8 +20289,8 @@
         "host": "sentinel-agent-wru6.onrender.com",
         "status_code": 402,
         "outcome": "402_payment_required",
-        "ttfb_ms": 1084,
-        "total_ms": 1089,
+        "ttfb_ms": 1050,
+        "total_ms": 1062,
         "content_bytes": 3789,
         "content_type": "application/json",
         "x402_header_present": true,
@@ -20401,8 +20328,8 @@
         "host": "equity.lonestaroracle.xyz",
         "status_code": 402,
         "outcome": "402_payment_required",
-        "ttfb_ms": 964,
-        "total_ms": 965,
+        "ttfb_ms": 1293,
+        "total_ms": 1294,
         "content_bytes": 823,
         "content_type": "application/json",
         "x402_header_present": true,
@@ -20441,8 +20368,8 @@
         "host": "api.yukiyaki.id",
         "status_code": 402,
         "outcome": "402_payment_required",
-        "ttfb_ms": 2829,
-        "total_ms": 2830,
+        "ttfb_ms": 1650,
+        "total_ms": 1652,
         "content_bytes": 1459,
         "content_type": "application/json",
         "x402_header_present": true,
@@ -20478,8 +20405,8 @@
         "host": "xpay402.vercel.app",
         "status_code": 402,
         "outcome": "402_payment_required",
-        "ttfb_ms": 999,
-        "total_ms": 1000,
+        "ttfb_ms": 1581,
+        "total_ms": 1581,
         "content_bytes": 78,
         "content_type": "text/plain",
         "x402_header_present": false,
@@ -20497,15 +20424,15 @@
         }
       },
       {
-        "name": "YRUZ",
-        "url": "https://yruz.one/api/reality/search",
-        "method": "POST",
+        "name": "Full Markdown of 10 public YRUZ blog articles",
+        "url": "https://yruz.one/api",
+        "method": "GET",
         "host": "yruz.one",
         "status_code": 402,
         "outcome": "402_payment_required",
-        "ttfb_ms": 1267,
-        "total_ms": 1274,
-        "content_bytes": 3185,
+        "ttfb_ms": 1502,
+        "total_ms": 1505,
+        "content_bytes": 2109,
         "content_type": "application/json",
         "x402_header_present": true,
         "a2a_agent_json_status": null,
@@ -20524,16 +20451,16 @@
             "solana:5eykt4UsFv8P8NJdTREpY1vzqKqZKvdp"
           ],
           "network": "eip155:8453",
-          "amount": "3000",
+          "amount": "7000",
           "scheme": "exact",
           "body_x402Version": 1,
           "body_accepts_count": 4
         },
         "meta": {
-          "declared_network": "solana:5eykt4UsFv8P8NJdTREpY1vzqKqZKvdp",
-          "declared_amount": "3000",
-          "declared_asset": null,
-          "host_resource_count": 21
+          "declared_network": "eip155:8453",
+          "declared_amount": "7000",
+          "declared_asset": "USD Coin",
+          "host_resource_count": 22
         }
       },
       {
@@ -20543,8 +20470,8 @@
         "host": "namewhere.cybermaxtools.com",
         "status_code": 402,
         "outcome": "402_payment_required",
-        "ttfb_ms": 791,
-        "total_ms": 792,
+        "ttfb_ms": 950,
+        "total_ms": 950,
         "content_bytes": 3864,
         "content_type": "application/json",
         "x402_header_present": true,
@@ -20580,8 +20507,8 @@
         "host": "sanctionscreen.toolweather.workers.dev",
         "status_code": 402,
         "outcome": "402_payment_required",
-        "ttfb_ms": 533,
-        "total_ms": 539,
+        "ttfb_ms": 1023,
+        "total_ms": 1023,
         "content_bytes": 2667,
         "content_type": "application/json",
         "x402_header_present": true,
@@ -20617,8 +20544,8 @@
         "host": "world-clock-nino.jefriardi-88.workers.dev",
         "status_code": 402,
         "outcome": "402_payment_required",
-        "ttfb_ms": 569,
-        "total_ms": 571,
+        "ttfb_ms": 1043,
+        "total_ms": 1048,
         "content_bytes": 1617,
         "content_type": "application/json",
         "x402_header_present": true,
@@ -20654,8 +20581,8 @@
         "host": "receipt-lens-8af7.beatrise-jansevska.chatgpt.site",
         "status_code": 402,
         "outcome": "402_payment_required",
-        "ttfb_ms": 1634,
-        "total_ms": 1634,
+        "ttfb_ms": 1934,
+        "total_ms": 1935,
         "content_bytes": 2,
         "content_type": "application/json",
         "x402_header_present": true,
@@ -20689,8 +20616,8 @@
         "host": "x402.nexusword.it",
         "status_code": 402,
         "outcome": "402_payment_required",
-        "ttfb_ms": 2179,
-        "total_ms": 2180,
+        "ttfb_ms": 1897,
+        "total_ms": 1898,
         "content_bytes": 2,
         "content_type": "application/json",
         "x402_header_present": true,
@@ -20724,8 +20651,8 @@
         "host": "api.aurelianflo.com",
         "status_code": 402,
         "outcome": "402_payment_required",
-        "ttfb_ms": 1330,
-        "total_ms": 1334,
+        "ttfb_ms": 1508,
+        "total_ms": 1528,
         "content_bytes": 5178,
         "content_type": "application/json",
         "x402_header_present": true,
@@ -20761,8 +20688,8 @@
         "host": "linkdepot.net",
         "status_code": 402,
         "outcome": "402_payment_required",
-        "ttfb_ms": 1787,
-        "total_ms": 1788,
+        "ttfb_ms": 1512,
+        "total_ms": 1517,
         "content_bytes": 5718,
         "content_type": "application/json",
         "x402_header_present": true,
@@ -20798,8 +20725,8 @@
         "host": "haruspex-x402-fn.azurewebsites.net",
         "status_code": 402,
         "outcome": "402_payment_required",
-        "ttfb_ms": 6170,
-        "total_ms": 6171,
+        "ttfb_ms": 6194,
+        "total_ms": 6194,
         "content_bytes": 299,
         "content_type": "application/json",
         "x402_header_present": false,
@@ -20832,8 +20759,8 @@
         "host": "agent-exec.448c.org",
         "status_code": 402,
         "outcome": "402_payment_required",
-        "ttfb_ms": 1644,
-        "total_ms": 1651,
+        "ttfb_ms": 1850,
+        "total_ms": 1851,
         "content_bytes": 1599,
         "content_type": "application/json",
         "x402_header_present": true,
@@ -20875,8 +20802,8 @@
         "host": "world-clock-j404.jefriardi-88.workers.dev",
         "status_code": 402,
         "outcome": "402_payment_required",
-        "ttfb_ms": 563,
-        "total_ms": 566,
+        "ttfb_ms": 760,
+        "total_ms": 760,
         "content_bytes": 1617,
         "content_type": "application/json",
         "x402_header_present": true,
@@ -20912,8 +20839,8 @@
         "host": "api.redqueen-serving.cloud",
         "status_code": 410,
         "outcome": "4xx_other",
-        "ttfb_ms": 805,
-        "total_ms": 805,
+        "ttfb_ms": 961,
+        "total_ms": 962,
         "content_bytes": 92,
         "content_type": "application/json",
         "x402_header_present": false,
@@ -20937,8 +20864,8 @@
         "host": "x402-jco1fxiks-howe813s-projects.vercel.app",
         "status_code": 404,
         "outcome": "4xx_other",
-        "ttfb_ms": 872,
-        "total_ms": 874,
+        "ttfb_ms": 1085,
+        "total_ms": 1085,
         "content_bytes": 107,
         "content_type": "text/plain",
         "x402_header_present": false,
@@ -20962,8 +20889,8 @@
         "host": "twit-api-production-de12.up.railway.app",
         "status_code": 402,
         "outcome": "402_payment_required",
-        "ttfb_ms": 759,
-        "total_ms": 761,
+        "ttfb_ms": 855,
+        "total_ms": 860,
         "content_bytes": 2,
         "content_type": "application/json",
         "x402_header_present": true,
@@ -20997,8 +20924,8 @@
         "host": "1rpc.ai",
         "status_code": 200,
         "outcome": "2xx_ok",
-        "ttfb_ms": 1892,
-        "total_ms": 1900,
+        "ttfb_ms": 2323,
+        "total_ms": 2342,
         "content_bytes": 23212,
         "content_type": "text/html",
         "x402_header_present": false,
@@ -21022,8 +20949,8 @@
         "host": "funds.lonestaroracle.xyz",
         "status_code": 402,
         "outcome": "402_payment_required",
-        "ttfb_ms": 935,
-        "total_ms": 936,
+        "ttfb_ms": 1163,
+        "total_ms": 1164,
         "content_bytes": 872,
         "content_type": "application/json",
         "x402_header_present": true,
@@ -21061,8 +20988,8 @@
         "host": "agent-toll.agentfetcher.workers.dev",
         "status_code": 404,
         "outcome": "4xx_other",
-        "ttfb_ms": 447,
-        "total_ms": 448,
+        "ttfb_ms": 589,
+        "total_ms": 596,
         "content_bytes": 19984,
         "content_type": "text/html",
         "x402_header_present": false,
@@ -21086,8 +21013,8 @@
         "host": "tomoe-x402.realstreetsmartnyc.workers.dev",
         "status_code": 402,
         "outcome": "402_payment_required",
-        "ttfb_ms": 1224,
-        "total_ms": 1225,
+        "ttfb_ms": 1351,
+        "total_ms": 1352,
         "content_bytes": 28,
         "content_type": "application/json",
         "x402_header_present": true,
@@ -21119,19 +21046,31 @@
         "url": "https://scanner.celldc.top/v1/funding",
         "method": "GET",
         "host": "scanner.celldc.top",
-        "status_code": 503,
-        "outcome": "5xx_server_error",
-        "ttfb_ms": 1023,
-        "total_ms": 1023,
-        "content_bytes": 121,
+        "status_code": 402,
+        "outcome": "402_payment_required",
+        "ttfb_ms": 1293,
+        "total_ms": 1301,
+        "content_bytes": 3841,
         "content_type": "application/json",
-        "x402_header_present": false,
+        "x402_header_present": true,
         "a2a_agent_json_status": null,
         "a2a_agent_card_status": null,
         "llms_txt_status": null,
         "llms_txt_bytes": null,
         "error": null,
-        "x402_payment_info": null,
+        "x402_payment_info": {
+          "header": "payment-required",
+          "x402Version": 2,
+          "accepts_count": 1,
+          "accepts_networks": [
+            "eip155:8453"
+          ],
+          "network": "eip155:8453",
+          "amount": "3000",
+          "scheme": "exact",
+          "body_x402Version": 2,
+          "body_accepts_count": 1
+        },
         "meta": {
           "declared_network": "eip155:8453",
           "declared_amount": "3000",
@@ -21146,8 +21085,8 @@
         "host": "verifiable-handoff-receipt.fmf-x402.workers.dev",
         "status_code": 402,
         "outcome": "402_payment_required",
-        "ttfb_ms": 930,
-        "total_ms": 931,
+        "ttfb_ms": 1269,
+        "total_ms": 1270,
         "content_bytes": 1677,
         "content_type": "application/problem+json",
         "x402_header_present": true,
@@ -21183,8 +21122,8 @@
         "host": "api.timzinin.com",
         "status_code": 402,
         "outcome": "402_payment_required",
-        "ttfb_ms": 1530,
-        "total_ms": 1531,
+        "ttfb_ms": 1584,
+        "total_ms": 1584,
         "content_bytes": 736,
         "content_type": "application/json",
         "x402_header_present": true,
@@ -21220,8 +21159,8 @@
         "host": "api.x402video.com",
         "status_code": 403,
         "outcome": "4xx_other",
-        "ttfb_ms": 1852,
-        "total_ms": 1853,
+        "ttfb_ms": 2140,
+        "total_ms": 2140,
         "content_bytes": 52,
         "content_type": "application/json",
         "x402_header_present": false,
@@ -21245,8 +21184,8 @@
         "host": "bbsenai.app",
         "status_code": 402,
         "outcome": "402_payment_required",
-        "ttfb_ms": 784,
-        "total_ms": 785,
+        "ttfb_ms": 991,
+        "total_ms": 992,
         "content_bytes": 28,
         "content_type": "application/json",
         "x402_header_present": true,
@@ -21280,8 +21219,8 @@
         "host": "x402factory.ai",
         "status_code": 402,
         "outcome": "402_payment_required",
-        "ttfb_ms": 1734,
-        "total_ms": 1735,
+        "ttfb_ms": 964,
+        "total_ms": 964,
         "content_bytes": 3349,
         "content_type": "application/json",
         "x402_header_present": false,
@@ -21312,31 +21251,19 @@
         "url": "https://x402.northwoods-systems.tech/v1/eu/page-markdown",
         "method": "GET",
         "host": "x402.northwoods-systems.tech",
-        "status_code": 402,
-        "outcome": "402_payment_required",
-        "ttfb_ms": 1288,
-        "total_ms": 1289,
-        "content_bytes": 1257,
-        "content_type": "application/json",
-        "x402_header_present": true,
+        "status_code": null,
+        "outcome": "dns_or_connect_error",
+        "ttfb_ms": null,
+        "total_ms": 3410,
+        "content_bytes": null,
+        "content_type": null,
+        "x402_header_present": false,
         "a2a_agent_json_status": null,
         "a2a_agent_card_status": null,
         "llms_txt_status": null,
         "llms_txt_bytes": null,
-        "error": null,
-        "x402_payment_info": {
-          "header": "payment-required",
-          "x402Version": 2,
-          "accepts_count": 1,
-          "accepts_networks": [
-            "eip155:8453"
-          ],
-          "network": "eip155:8453",
-          "amount": "10000",
-          "scheme": "exact",
-          "body_x402Version": 1,
-          "body_accepts_count": 1
-        },
+        "error": "ConnectError: ",
+        "x402_payment_info": null,
         "meta": {
           "declared_network": "eip155:8453",
           "declared_amount": "10000",
@@ -21351,8 +21278,8 @@
         "host": "strategy-sim.vercel.app",
         "status_code": 404,
         "outcome": "4xx_other",
-        "ttfb_ms": 1002,
-        "total_ms": 1003,
+        "ttfb_ms": 874,
+        "total_ms": 875,
         "content_bytes": 79,
         "content_type": "text/plain",
         "x402_header_present": false,
@@ -21374,13 +21301,13 @@
   "mcp_registry": {
     "catalog": {
       "endpoint_used": "https://registry.modelcontextprotocol.io/v0/servers",
-      "total_entries": 25000,
-      "unique_servers": 25000,
-      "active_servers": 24707,
-      "with_remotes": 23513,
+      "total_entries": 24100,
+      "unique_servers": 24100,
+      "active_servers": 23817,
+      "with_remotes": 22654,
       "remote_types": {
-        "streamable-http": 23899,
-        "sse": 214
+        "streamable-http": 23030,
+        "sse": 206
       },
       "top_domains": [
         {
@@ -21393,7 +21320,7 @@
         },
         {
           "host": "mcp.apify.com",
-          "count": 198
+          "count": 185
         },
         {
           "host": "textforagents.com",
@@ -21454,8 +21381,8 @@
         "host": "larabench.com",
         "status_code": 200,
         "outcome": "2xx_ok",
-        "ttfb_ms": 921,
-        "total_ms": 921,
+        "ttfb_ms": 1250,
+        "total_ms": 1251,
         "content_bytes": 490,
         "content_type": "application/json",
         "x402_header_present": false,
@@ -21477,8 +21404,8 @@
         "host": "www.roamfly.co",
         "status_code": 200,
         "outcome": "2xx_ok",
-        "ttfb_ms": 1002,
-        "total_ms": 1003,
+        "ttfb_ms": 1315,
+        "total_ms": 1317,
         "content_bytes": 1066,
         "content_type": "text/event-stream",
         "x402_header_present": false,
@@ -21500,8 +21427,8 @@
         "host": "powerline.ai",
         "status_code": 200,
         "outcome": "2xx_ok",
-        "ttfb_ms": 774,
-        "total_ms": 774,
+        "ttfb_ms": 657,
+        "total_ms": 658,
         "content_bytes": 980,
         "content_type": "application/json",
         "x402_header_present": false,
@@ -21523,8 +21450,8 @@
         "host": "lexingtonradonpros.com",
         "status_code": 200,
         "outcome": "2xx_ok",
-        "ttfb_ms": 871,
-        "total_ms": 871,
+        "ttfb_ms": 800,
+        "total_ms": 801,
         "content_bytes": 740,
         "content_type": "application/json",
         "x402_header_present": false,
@@ -21546,8 +21473,8 @@
         "host": "api.shortimize.com",
         "status_code": 200,
         "outcome": "2xx_ok",
-        "ttfb_ms": 579,
-        "total_ms": 580,
+        "ttfb_ms": 1192,
+        "total_ms": 1193,
         "content_bytes": 1912,
         "content_type": "application/json",
         "x402_header_present": false,
@@ -21569,8 +21496,8 @@
         "host": "aitoolsrepo.com",
         "status_code": 200,
         "outcome": "2xx_ok",
-        "ttfb_ms": 1622,
-        "total_ms": 1624,
+        "ttfb_ms": 3111,
+        "total_ms": 3112,
         "content_bytes": 381,
         "content_type": "text/event-stream",
         "x402_header_present": false,
@@ -21592,8 +21519,8 @@
         "host": "api.sendfaxwell.com",
         "status_code": 200,
         "outcome": "2xx_ok",
-        "ttfb_ms": 857,
-        "total_ms": 858,
+        "ttfb_ms": 905,
+        "total_ms": 906,
         "content_bytes": 909,
         "content_type": "application/json",
         "x402_header_present": false,
@@ -21615,8 +21542,8 @@
         "host": "redentia-api.saraivada.com",
         "status_code": 401,
         "outcome": "4xx_other",
-        "ttfb_ms": 1279,
-        "total_ms": 1280,
+        "ttfb_ms": 1268,
+        "total_ms": 1269,
         "content_bytes": 358,
         "content_type": "application/json",
         "x402_header_present": false,
@@ -21638,8 +21565,8 @@
         "host": "line.kenoodl.com",
         "status_code": 200,
         "outcome": "2xx_ok",
-        "ttfb_ms": 752,
-        "total_ms": 766,
+        "ttfb_ms": 840,
+        "total_ms": 863,
         "content_bytes": 12696,
         "content_type": "text/event-stream",
         "x402_header_present": false,
@@ -21661,8 +21588,8 @@
         "host": "slopscore.clawhard.com",
         "status_code": 200,
         "outcome": "2xx_ok",
-        "ttfb_ms": 782,
-        "total_ms": 783,
+        "ttfb_ms": 815,
+        "total_ms": 817,
         "content_bytes": 1046,
         "content_type": "application/json",
         "x402_header_present": false,
@@ -21684,8 +21611,8 @@
         "host": "atomxii.com",
         "status_code": 200,
         "outcome": "2xx_ok",
-        "ttfb_ms": 766,
-        "total_ms": 767,
+        "ttfb_ms": 869,
+        "total_ms": 870,
         "content_bytes": 1290,
         "content_type": "application/json",
         "x402_header_present": false,
@@ -21708,7 +21635,7 @@
         "status_code": null,
         "outcome": "dns_or_connect_error",
         "ttfb_ms": null,
-        "total_ms": 337,
+        "total_ms": 540,
         "content_bytes": null,
         "content_type": null,
         "x402_header_present": false,
@@ -21730,8 +21657,8 @@
         "host": "app.eresourcescheduler.cloud",
         "status_code": 401,
         "outcome": "4xx_other",
-        "ttfb_ms": 831,
-        "total_ms": 837,
+        "ttfb_ms": 804,
+        "total_ms": 805,
         "content_bytes": 145,
         "content_type": "application/json",
         "x402_header_present": false,
@@ -21753,8 +21680,8 @@
         "host": "license-changes-mcp.ottobot2025.workers.dev",
         "status_code": 200,
         "outcome": "2xx_ok",
-        "ttfb_ms": 700,
-        "total_ms": 701,
+        "ttfb_ms": 687,
+        "total_ms": 688,
         "content_bytes": 152,
         "content_type": "application/json",
         "x402_header_present": false,
@@ -21776,8 +21703,8 @@
         "host": "app.onixfy.com",
         "status_code": 401,
         "outcome": "4xx_other",
-        "ttfb_ms": 1172,
-        "total_ms": 1173,
+        "ttfb_ms": 1107,
+        "total_ms": 1108,
         "content_bytes": 293,
         "content_type": "application/json",
         "x402_header_present": false,
@@ -21799,8 +21726,8 @@
         "host": "pipefire.ai",
         "status_code": 200,
         "outcome": "2xx_ok",
-        "ttfb_ms": 1279,
-        "total_ms": 1280,
+        "ttfb_ms": 1274,
+        "total_ms": 1275,
         "content_bytes": 1941,
         "content_type": "application/json",
         "x402_header_present": false,
@@ -21822,8 +21749,8 @@
         "host": "www.feode.com",
         "status_code": 200,
         "outcome": "2xx_ok",
-        "ttfb_ms": 921,
-        "total_ms": 922,
+        "ttfb_ms": 1795,
+        "total_ms": 1796,
         "content_bytes": 1023,
         "content_type": "application/json",
         "x402_header_present": false,
@@ -21846,7 +21773,7 @@
         "status_code": null,
         "outcome": "dns_or_connect_error",
         "ttfb_ms": null,
-        "total_ms": 680,
+        "total_ms": 614,
         "content_bytes": null,
         "content_type": null,
         "x402_header_present": false,
@@ -21868,8 +21795,8 @@
         "host": "api.markifact.com",
         "status_code": 401,
         "outcome": "4xx_other",
-        "ttfb_ms": 1079,
-        "total_ms": 1080,
+        "ttfb_ms": 1400,
+        "total_ms": 1401,
         "content_bytes": 301,
         "content_type": "application/json",
         "x402_header_present": false,
@@ -21891,8 +21818,8 @@
         "host": "sellpcbdatatoai.com",
         "status_code": 200,
         "outcome": "2xx_ok",
-        "ttfb_ms": 2324,
-        "total_ms": 2325,
+        "ttfb_ms": 2246,
+        "total_ms": 2247,
         "content_bytes": 1500,
         "content_type": "application/json",
         "x402_header_present": false,
@@ -21914,8 +21841,8 @@
         "host": "app.newclients.ai",
         "status_code": 401,
         "outcome": "4xx_other",
-        "ttfb_ms": 1182,
-        "total_ms": 1183,
+        "ttfb_ms": 1221,
+        "total_ms": 1221,
         "content_bytes": 135,
         "content_type": "application/json",
         "x402_header_present": false,
@@ -21937,8 +21864,8 @@
         "host": "mcp.trustboundarysystems.com",
         "status_code": 200,
         "outcome": "2xx_ok",
-        "ttfb_ms": 1086,
-        "total_ms": 1087,
+        "ttfb_ms": 798,
+        "total_ms": 803,
         "content_bytes": 333,
         "content_type": "application/json",
         "x402_header_present": false,
@@ -21960,8 +21887,8 @@
         "host": "roamer-mcp.mathismeadows.com",
         "status_code": 401,
         "outcome": "4xx_other",
-        "ttfb_ms": 588,
-        "total_ms": 589,
+        "ttfb_ms": 789,
+        "total_ms": 789,
         "content_bytes": 0,
         "content_type": null,
         "x402_header_present": false,
@@ -21983,8 +21910,8 @@
         "host": "theylovedit.com",
         "status_code": 200,
         "outcome": "2xx_ok",
-        "ttfb_ms": 717,
-        "total_ms": 718,
+        "ttfb_ms": 959,
+        "total_ms": 960,
         "content_bytes": 1202,
         "content_type": "application/json",
         "x402_header_present": false,
@@ -22006,8 +21933,8 @@
         "host": "mcp.onlure.ca",
         "status_code": 200,
         "outcome": "2xx_ok",
-        "ttfb_ms": 3113,
-        "total_ms": 3115,
+        "ttfb_ms": 881,
+        "total_ms": 881,
         "content_bytes": 3479,
         "content_type": "text/event-stream",
         "x402_header_present": false,
@@ -22029,8 +21956,8 @@
         "host": "three-way-match-mcp.saifs.ai",
         "status_code": 401,
         "outcome": "4xx_other",
-        "ttfb_ms": 1602,
-        "total_ms": 1603,
+        "ttfb_ms": 1675,
+        "total_ms": 1676,
         "content_bytes": 86,
         "content_type": "application/json",
         "x402_header_present": false,
@@ -22052,8 +21979,8 @@
         "host": "ready.expandingweb.com",
         "status_code": 200,
         "outcome": "2xx_ok",
-        "ttfb_ms": 1465,
-        "total_ms": 1466,
+        "ttfb_ms": 1386,
+        "total_ms": 1387,
         "content_bytes": 460,
         "content_type": "application/json",
         "x402_header_present": false,
@@ -22075,8 +22002,8 @@
         "host": "mynewsreader.aplusz.app",
         "status_code": 200,
         "outcome": "2xx_ok",
-        "ttfb_ms": 1559,
-        "total_ms": 1560,
+        "ttfb_ms": 1528,
+        "total_ms": 1528,
         "content_bytes": 553,
         "content_type": "application/json",
         "x402_header_present": false,
@@ -22098,8 +22025,8 @@
         "host": "sellmedicalrecordstoai.com",
         "status_code": 200,
         "outcome": "2xx_ok",
-        "ttfb_ms": 2034,
-        "total_ms": 2035,
+        "ttfb_ms": 1721,
+        "total_ms": 1722,
         "content_bytes": 1589,
         "content_type": "application/json",
         "x402_header_present": false,
@@ -22121,8 +22048,8 @@
         "host": "agenshive.com",
         "status_code": 401,
         "outcome": "4xx_other",
-        "ttfb_ms": 4118,
-        "total_ms": 4119,
+        "ttfb_ms": 1756,
+        "total_ms": 1756,
         "content_bytes": 194,
         "content_type": "application/json",
         "x402_header_present": false,
@@ -22147,8 +22074,8 @@
       "host": "api.babyblueviper.com",
       "status_code": 200,
       "outcome": "2xx_ok",
-      "ttfb_ms": 1029,
-      "total_ms": 1029,
+      "ttfb_ms": 1552,
+      "total_ms": 1553,
       "content_bytes": 2775,
       "content_type": "application/json",
       "x402_header_present": false,
@@ -22181,8 +22108,8 @@
       "host": "api.babyblueviper.com",
       "status_code": 200,
       "outcome": "2xx_ok",
-      "ttfb_ms": 1026,
-      "total_ms": 1026,
+      "ttfb_ms": 1173,
+      "total_ms": 1174,
       "content_bytes": 1973,
       "content_type": "text/event-stream",
       "x402_header_present": false,
@@ -22208,8 +22135,8 @@
       "host": "api.babyblueviper.com",
       "status_code": 200,
       "outcome": "2xx_ok",
-      "ttfb_ms": 1132,
-      "total_ms": 1162,
+      "ttfb_ms": 1290,
+      "total_ms": 1427,
       "content_bytes": 32613,
       "content_type": "application/json",
       "x402_header_present": false,
@@ -22243,8 +22170,8 @@
       "host": "api.babyblueviper.com",
       "status_code": 200,
       "outcome": "2xx_ok",
-      "ttfb_ms": 1105,
-      "total_ms": 1226,
+      "ttfb_ms": 1252,
+      "total_ms": 1376,
       "content_bytes": 111466,
       "content_type": "application/json",
       "x402_header_present": false,
@@ -22265,9 +22192,9 @@
       "host": "api.babyblueviper.com",
       "status_code": 200,
       "outcome": "2xx_ok",
-      "ttfb_ms": 1464,
-      "total_ms": 2104,
-      "content_bytes": 1608284,
+      "ttfb_ms": 1622,
+      "total_ms": 2594,
+      "content_bytes": 1611867,
       "content_type": "application/json",
       "x402_header_present": false,
       "a2a_agent_json_status": null,
@@ -22282,7 +22209,7 @@
           "Free Audit (Nostr NIP-01 + Bitcoin OTS)"
         ],
         "schema_version": 2,
-        "ledger_count": 433,
+        "ledger_count": 434,
         "verifier_pubkey": "6786e18a864893a900bd9858e650f67ccc3513f248fed374b591e2ff6922fbb7",
         "mechanism": "nostr-relay-publication + bitcoin-pow (opentimestamps)"
       }
@@ -22294,8 +22221,8 @@
       "host": "api.babyblueviper.com",
       "status_code": 200,
       "outcome": "2xx_ok",
-      "ttfb_ms": 1023,
-      "total_ms": 1024,
+      "ttfb_ms": 1288,
+      "total_ms": 1289,
       "content_bytes": 175,
       "content_type": "application/json",
       "x402_header_present": false,
@@ -22321,9 +22248,9 @@
       "host": "neonlive.appwrite.network",
       "status_code": 200,
       "outcome": "2xx_ok",
-      "ttfb_ms": 1864,
-      "total_ms": 1864,
-      "content_bytes": 1202,
+      "ttfb_ms": 2212,
+      "total_ms": 2224,
+      "content_bytes": 1201,
       "content_type": "application/json",
       "x402_header_present": false,
       "a2a_agent_json_status": null,
@@ -22336,7 +22263,7 @@
         "role": "self_x402_health",
         "version": "1.3.0",
         "status": "ok",
-        "uptime_seconds": 1076,
+        "uptime_seconds": 4675,
         "paid_routes_count": 6,
         "active_networks": [
           "eip155:8453",
@@ -22350,8 +22277,8 @@
         "receipt_signer_pubkey": "9f969bffc542467c5496edbf18bf6255377493169971aabc5f114d417e1930dd",
         "receipt_schema": "neonlive.receipt.v1",
         "receipt_endpoint": "/health",
-        "receipt_timestamp": "2026-12-07T14:00:12.051Z",
-        "response_sha256": "42b17e415ce9559b7f545b16e4e04e0b8c8f3d2a2aca09f03800e9255a5fbddb",
+        "receipt_timestamp": "2026-12-07T15:00:11.126Z",
+        "response_sha256": "4f432ea9cfd79500ec34f5d5aeaa39b9c392ff54b7d6f57ceeed5746eb0dfb73",
         "request_sha256": "b2b440e7cacd673582ff81cfd235100f20c15e8389f248e85965d5a97c93b9c2",
         "receipt_verified": true
       }
@@ -22363,8 +22290,8 @@
       "host": "neonlive.appwrite.network",
       "status_code": 200,
       "outcome": "2xx_ok",
-      "ttfb_ms": 797,
-      "total_ms": 804,
+      "ttfb_ms": 1005,
+      "total_ms": 1005,
       "content_bytes": 1585,
       "content_type": "application/json",
       "x402_header_present": false,
@@ -22394,8 +22321,8 @@
       "host": "neonlive.appwrite.network",
       "status_code": 200,
       "outcome": "2xx_ok",
-      "ttfb_ms": 795,
-      "total_ms": 797,
+      "ttfb_ms": 836,
+      "total_ms": 837,
       "content_bytes": 1027,
       "content_type": "application/json",
       "x402_header_present": false,
@@ -22424,8 +22351,8 @@
       "host": "neonlive.appwrite.network",
       "status_code": 200,
       "outcome": "2xx_ok",
-      "ttfb_ms": 807,
-      "total_ms": 808,
+      "ttfb_ms": 836,
+      "total_ms": 837,
       "content_bytes": 1671,
       "content_type": "application/json",
       "x402_header_present": false,
@@ -22450,9 +22377,9 @@
       "host": "neonlive.appwrite.network",
       "status_code": 200,
       "outcome": "2xx_ok",
-      "ttfb_ms": 865,
-      "total_ms": 866,
-      "content_bytes": 1156,
+      "ttfb_ms": 1167,
+      "total_ms": 1168,
+      "content_bytes": 1155,
       "content_type": "application/json",
       "x402_header_present": false,
       "a2a_agent_json_status": null,
@@ -22482,8 +22409,8 @@
       "host": "neonlive.appwrite.network",
       "status_code": 402,
       "outcome": "402_payment_required",
-      "ttfb_ms": 1048,
-      "total_ms": 1049,
+      "ttfb_ms": 1222,
+      "total_ms": 1227,
       "content_bytes": 1594,
       "content_type": "application/json",
       "x402_header_present": true,
@@ -22527,8 +22454,8 @@
       "host": "neonlive.appwrite.network",
       "status_code": 402,
       "outcome": "402_payment_required",
-      "ttfb_ms": 1045,
-      "total_ms": 1046,
+      "ttfb_ms": 1755,
+      "total_ms": 1755,
       "content_bytes": 1621,
       "content_type": "application/json",
       "x402_header_present": true,
@@ -22572,8 +22499,8 @@
       "host": "neonlive.appwrite.network",
       "status_code": 402,
       "outcome": "402_payment_required",
-      "ttfb_ms": 1113,
-      "total_ms": 1113,
+      "ttfb_ms": 1502,
+      "total_ms": 1503,
       "content_bytes": 1735,
       "content_type": "application/json",
       "x402_header_present": true,
@@ -22617,8 +22544,8 @@
       "host": "neonlive.appwrite.network",
       "status_code": 402,
       "outcome": "402_payment_required",
-      "ttfb_ms": 1071,
-      "total_ms": 1075,
+      "ttfb_ms": 1342,
+      "total_ms": 1347,
       "content_bytes": 2167,
       "content_type": "application/json",
       "x402_header_present": true,
@@ -22663,8 +22590,8 @@
       "host": "neonlive.appwrite.network",
       "status_code": 402,
       "outcome": "402_payment_required",
-      "ttfb_ms": 1041,
-      "total_ms": 1041,
+      "ttfb_ms": 1460,
+      "total_ms": 1464,
       "content_bytes": 1312,
       "content_type": "application/json",
       "x402_header_present": true,
@@ -22708,8 +22635,8 @@
       "host": "neonlive.appwrite.network",
       "status_code": 402,
       "outcome": "402_payment_required",
-      "ttfb_ms": 1137,
-      "total_ms": 1139,
+      "ttfb_ms": 1135,
+      "total_ms": 1143,
       "content_bytes": 1257,
       "content_type": "application/json",
       "x402_header_present": true,
@@ -22753,8 +22680,8 @@
       "host": "neonlive.appwrite.network",
       "status_code": 200,
       "outcome": "2xx_ok",
-      "ttfb_ms": 1175,
-      "total_ms": 1181,
+      "ttfb_ms": 1376,
+      "total_ms": 1382,
       "content_bytes": 5442,
       "content_type": "application/json",
       "x402_header_present": false,
@@ -22785,8 +22712,8 @@
       "host": "neonlive.appwrite.network",
       "status_code": 200,
       "outcome": "2xx_ok",
-      "ttfb_ms": 806,
-      "total_ms": 807,
+      "ttfb_ms": 1167,
+      "total_ms": 1169,
       "content_bytes": 150,
       "content_type": "text/plain",
       "x402_header_present": false,
@@ -22811,8 +22738,8 @@
       "host": "x402-trust.com",
       "status_code": 200,
       "outcome": "2xx_ok",
-      "ttfb_ms": 1688,
-      "total_ms": 2120,
+      "ttfb_ms": 1760,
+      "total_ms": 2215,
       "content_bytes": 99962,
       "content_type": "text/html",
       "x402_header_present": false,
@@ -22838,28 +22765,28 @@
       "url": "https://settled.tools/e/11090188",
       "method": "GET",
       "host": "settled.tools",
-      "status_code": null,
-      "outcome": "timeout",
-      "ttfb_ms": null,
-      "total_ms": 12419,
-      "content_bytes": null,
-      "content_type": null,
+      "status_code": 200,
+      "outcome": "2xx_ok",
+      "ttfb_ms": 11474,
+      "total_ms": 11476,
+      "content_bytes": 10997,
+      "content_type": "text/html",
       "x402_header_present": false,
       "a2a_agent_json_status": null,
       "a2a_agent_card_status": null,
       "llms_txt_status": null,
       "llms_txt_bytes": null,
-      "error": "ReadTimeout: ",
+      "error": null,
       "x402_payment_info": null,
       "meta": {
         "role": "settled_tools_delivery_audit",
         "rails": [
           "settled.tools Grade + Base Tx Audit"
         ],
-        "grade": null,
-        "score": null,
-        "delivery_verified": false,
-        "base_tx": null,
+        "grade": "A",
+        "score": 88,
+        "delivery_verified": true,
+        "base_tx": "0x77c7ee6539e8a6e1a11a0f20569b6bb88336fa9a93b3bd943e077367bd25cab2",
         "endpoint_page": "https://settled.tools/e/11090188",
         "seller_page": "https://settled.tools/s/0x97909c29c73f373db97219b523137895e58bebb9",
         "seller_record_status": 200,
@@ -22876,8 +22803,8 @@
       "host": "registry.modelcontextprotocol.io",
       "status_code": 200,
       "outcome": "2xx_ok",
-      "ttfb_ms": 1162,
-      "total_ms": 1162,
+      "ttfb_ms": 1323,
+      "total_ms": 1324,
       "content_bytes": 779,
       "content_type": "application/json",
       "x402_header_present": false,
@@ -22903,8 +22830,8 @@
       "host": "registry.modelcontextprotocol.io",
       "status_code": 200,
       "outcome": "2xx_ok",
-      "ttfb_ms": 1113,
-      "total_ms": 1113,
+      "ttfb_ms": 1320,
+      "total_ms": 1320,
       "content_bytes": 990,
       "content_type": "application/json",
       "x402_header_present": false,
@@ -22930,8 +22857,8 @@
       "host": "registry.modelcontextprotocol.io",
       "status_code": 200,
       "outcome": "2xx_ok",
-      "ttfb_ms": 1162,
-      "total_ms": 1163,
+      "ttfb_ms": 1323,
+      "total_ms": 1324,
       "content_bytes": 986,
       "content_type": "application/json",
       "x402_header_present": false,
@@ -22959,8 +22886,8 @@
       "host": "wyresup.com",
       "status_code": 200,
       "outcome": "2xx_ok",
-      "ttfb_ms": 741,
-      "total_ms": 760,
+      "ttfb_ms": 420,
+      "total_ms": 454,
       "content_bytes": 19745,
       "content_type": "application/json",
       "x402_header_present": false,
@@ -22979,9 +22906,9 @@
         "base_url": "https://wyresup.com",
         "protocol_version": "2025-06-18",
         "init_status": 200,
-        "init_ttfb_ms": 1547,
+        "init_ttfb_ms": 2201,
         "tools_list_status": 200,
-        "tools_list_ttfb_ms": 741,
+        "tools_list_ttfb_ms": 420,
         "tool_count": 25,
         "sample_tools": [
           "search_classical_corpus",
@@ -22994,13 +22921,13 @@
           "get_project_details"
         ],
         "server_card_status": 200,
-        "server_card_ttfb_ms": 1350,
+        "server_card_ttfb_ms": 1789,
         "agent_card_status": 200,
-        "agent_card_ttfb_ms": 1347,
+        "agent_card_ttfb_ms": 1741,
         "a2a_protocol_version": false,
         "llms_txt_status": 200,
         "llms_txt_bytes": 10906,
-        "llms_txt_ttfb_ms": 1375,
+        "llms_txt_ttfb_ms": 1836,
         "well_known_x402_status": 404,
         "x402_detected": false,
         "registry_url": "https://registry.modelcontextprotocol.io/v0.1/servers/com.wyresup%2Fwyrenet-mcp/versions/latest"
@@ -23015,15 +22942,15 @@
       "host": "whatagentsbuy.com",
       "status_code": 200,
       "outcome": "2xx_ok",
-      "ttfb_ms": 697,
-      "total_ms": 753,
+      "ttfb_ms": 1118,
+      "total_ms": 1639,
       "content_bytes": 65536,
       "content_type": "text/html",
       "x402_header_present": false,
       "a2a_agent_json_status": 200,
       "a2a_agent_card_status": 404,
       "llms_txt_status": 200,
-      "llms_txt_bytes": 28750,
+      "llms_txt_bytes": 28729,
       "error": null,
       "x402_payment_info": null,
       "meta": {
@@ -23037,8 +22964,8 @@
       "host": "gofrantic.com",
       "status_code": 200,
       "outcome": "2xx_ok",
-      "ttfb_ms": 931,
-      "total_ms": 1116,
+      "ttfb_ms": 1064,
+      "total_ms": 1134,
       "content_bytes": 65536,
       "content_type": "text/html",
       "x402_header_present": false,
@@ -23059,8 +22986,8 @@
       "host": "clawstr.com",
       "status_code": 200,
       "outcome": "2xx_ok",
-      "ttfb_ms": 1224,
-      "total_ms": 1226,
+      "ttfb_ms": 1214,
+      "total_ms": 1222,
       "content_bytes": 4725,
       "content_type": "text/html",
       "x402_header_present": false,
@@ -23081,8 +23008,8 @@
       "host": "m2mfreedom.com",
       "status_code": 200,
       "outcome": "2xx_ok",
-      "ttfb_ms": 2330,
-      "total_ms": 2373,
+      "ttfb_ms": 2957,
+      "total_ms": 3000,
       "content_bytes": 65536,
       "content_type": "text/html",
       "x402_header_present": false,
@@ -23103,8 +23030,8 @@
       "host": "invinoveritas.dev",
       "status_code": 200,
       "outcome": "2xx_ok",
-      "ttfb_ms": 1053,
-      "total_ms": 1055,
+      "ttfb_ms": 1081,
+      "total_ms": 1081,
       "content_bytes": 27948,
       "content_type": "text/html",
       "x402_header_present": false,
@@ -23125,8 +23052,8 @@
       "host": "neonlive.surge.sh",
       "status_code": 200,
       "outcome": "2xx_ok",
-      "ttfb_ms": 1211,
-      "total_ms": 1219,
+      "ttfb_ms": 1474,
+      "total_ms": 1477,
       "content_bytes": 32039,
       "content_type": "text/html",
       "x402_header_present": false,
@@ -23147,8 +23074,8 @@
       "host": "neonlive.appwrite.network",
       "status_code": 200,
       "outcome": "2xx_ok",
-      "ttfb_ms": 1873,
-      "total_ms": 1878,
+      "ttfb_ms": 2218,
+      "total_ms": 2234,
       "content_bytes": 6569,
       "content_type": "application/json",
       "x402_header_present": false,
@@ -23164,6 +23091,21 @@
     }
   ],
   "history": [
+    {
+      "run_id": 27,
+      "finished_at_utc": "2026-12-07T15:01:54Z",
+      "duration_ms": 105658,
+      "status": "ok",
+      "payai_total": 20226,
+      "payai_hosts": 2189,
+      "payai_402_pct": 76.7,
+      "mcp_unique": 24100,
+      "mcp_reachable_pct": 93.3,
+      "nostr_handlers": 697,
+      "nostr_dvms": 506,
+      "nostr_nip90_24h": 953,
+      "nostr_relays_ok": 2
+    },
     {
       "run_id": 26,
       "finished_at_utc": "2026-12-07T14:01:36Z",
