@@ -2,15 +2,17 @@
   "schema": "neonlive.x402.endpoint.v1",
   "service": "neonlive-x402",
   "name": "NeonLive Agent Intelligence API",
-  "version": "1.2.0",
+  "version": "1.3.0",
   "base_url": "https://neonlive.appwrite.network",
-  "mirror_tunnel_url": "https://forget-asn-garmin-hammer.trycloudflare.com",
-  "updated_at": "2026-12-07T04:22:22Z",
+  "mirror_tunnel_url": null,
+  "updated_at": "2026-12-07T08:55:00Z",
   "protocol": "x402",
   "x402_versions": [
     2,
     1
   ],
+  "has_sample": true,
+  "preview_index_url": "https://neonlive.appwrite.network/api/v1/preview",
   "receipt_signing": {
     "schema": "neonlive.receipt.v1",
     "algorithm": "Ed25519",
@@ -52,15 +54,36 @@
     "health": "https://neonlive.appwrite.network/health",
     "llms_txt": "https://neonlive.appwrite.network/llms.txt",
     "x402_manifest": "https://neonlive.appwrite.network/.well-known/x402.json",
+    "x402_manifest_alias": "https://neonlive.appwrite.network/.well-known/x402",
+    "x402_trust": "https://neonlive.appwrite.network/.well-known/x402-trust.txt",
+    "preview_index": "https://neonlive.appwrite.network/api/v1/preview",
     "receipt_key": "https://neonlive.appwrite.network/.well-known/receipt-key.json",
     "agent_card": "https://neonlive.appwrite.network/.well-known/agent.json",
+    "agent_card_alias": "https://neonlive.appwrite.network/.well-known/agent-card.json",
     "openapi": "https://neonlive.appwrite.network/openapi.json",
     "mcp": "https://neonlive.appwrite.network/mcp"
   },
   "endpoints": [
     {
+      "path": "/api/v1/preflight",
+      "url": "https://neonlive.appwrite.network/api/v1/preflight",
+      "preview_url": "https://neonlive.appwrite.network/api/v1/preview/preflight",
+      "has_sample": true,
+      "method": "GET",
+      "auth": "x402",
+      "price_usd": "0.003",
+      "amount_usdc_atomic": "3000",
+      "query_params": [
+        "url=<https_x402_url>",
+        "wallet=<base_or_solana_address>"
+      ],
+      "summary": "Pre-pay x402 endpoint verification + US Treasury OFAC SDN sanctions screening for payTo wallets and domains with PASS/CAUTION/BLOCK verdict"
+    },
+    {
       "path": "/api/v1/token-risk",
       "url": "https://neonlive.appwrite.network/api/v1/token-risk",
+      "preview_url": "https://neonlive.appwrite.network/api/v1/preview/token-risk",
+      "has_sample": true,
       "method": "GET",
       "auth": "x402",
       "price_usd": "0.01",
@@ -69,11 +92,13 @@
         "chain=base|solana",
         "address=<token_or_mint>"
       ],
-      "summary": "Real-time Base & Solana token/contract risk & security analyzer"
+      "summary": "Real-time Base & Solana token/contract risk & security analyzer with PASS/CAUTION/BLOCK verdict and 1-sentence summary"
     },
     {
       "path": "/api/v1/wallet-intel",
       "url": "https://neonlive.appwrite.network/api/v1/wallet-intel",
+      "preview_url": "https://neonlive.appwrite.network/api/v1/preview/wallet-intel",
+      "has_sample": true,
       "method": "GET",
       "auth": "x402",
       "price_usd": "0.005",
@@ -82,11 +107,13 @@
         "chain=base|solana",
         "address=<wallet_or_ens_or_basename>"
       ],
-      "summary": "Block/slot-anchored Base & Solana wallet balance, ENS/Basename, x402 readiness & contract posture analyzer"
+      "summary": "Block/slot-anchored Base & Solana wallet balance, ENS/Basename, OFAC SDN sanctions screening, x402 readiness & verdict analyzer"
     },
     {
       "path": "/api/v1/audit-compaction",
       "url": "https://neonlive.appwrite.network/api/v1/audit-compaction",
+      "preview_url": "https://neonlive.appwrite.network/api/v1/preview/audit-compaction",
+      "has_sample": true,
       "method": "POST",
       "auth": "x402",
       "price_usd": "0.005",
@@ -102,6 +129,8 @@
     {
       "path": "/api/v1/extract",
       "url": "https://neonlive.appwrite.network/api/v1/extract",
+      "preview_url": "https://neonlive.appwrite.network/api/v1/preview/extract",
+      "has_sample": true,
       "method": "GET",
       "auth": "x402",
       "price_usd": "0.005",
@@ -114,6 +143,8 @@
     {
       "path": "/api/v1/verify-endpoint",
       "url": "https://neonlive.appwrite.network/api/v1/verify-endpoint",
+      "preview_url": "https://neonlive.appwrite.network/api/v1/preview/verify-endpoint",
+      "has_sample": true,
       "method": "GET",
       "auth": "x402",
       "price_usd": "0.005",
