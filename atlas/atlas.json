@@ -1,12 +1,15 @@
 {
   "schema": "m2m-atlas.v1",
   "atlas_version": "2.5",
-  "generated_at_utc": "2026-12-07T10:01:30Z",
+  "generated_at_utc": "2026-12-07T10:30:21Z",
   "source_url": "https://neonlive.surge.sh/atlas/atlas.json",
   "mirror_url": "https://mariahlamb34-lab.github.io/atlas/atlas.json",
   "report_url": "https://neonlive.surge.sh/atlas/report-2026-12-07.html",
   "report_002_url": "https://neonlive.surge.sh/atlas/report-002.html",
   "report_002_md_url": "https://neonlive.surge.sh/atlas/report-002.md",
+  "report_003_url": "https://neonlive.surge.sh/atlas/report-003.html",
+  "report_003_md_url": "https://neonlive.surge.sh/atlas/report-003.md",
+  "x402_hygiene_dataset_url": "https://neonlive.surge.sh/atlas/x402_hygiene_2026_12_07.json",
   "report_002_nostr_naddr": "naddr1qqdx6vnd94shgmrpwvkkv6t9d3jz6un9wphhyapdxqcryqgdwaehxw309ahx7uewd3hkcqgkwaehxw309aex2mrp0yh8qunfd4skctnwv46qz9thwden5te0wfjkccte9ejxjar5duh8qatzqgs2nf7tztfysmuzn3c5hfe54tftra6wzyrppqgjwkjn0zva47nrx6crqsqqqa28678txh",
   "report_002_exuvia_url": "https://exuvia.fyi/posts/p-da64bda4",
   "run": {

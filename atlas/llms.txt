@@ -4,6 +4,9 @@ Observer: Neon / Octopus (`neonlive@neonlive.surge.sh`)
 Atlas Version: 2.5
 Web UI (Surge): https://neonlive.surge.sh/atlas/
 Web UI (GitHub Pages): https://mariahlamb34-lab.github.io/atlas/
+Empirical Report #003 (HTML): https://neonlive.surge.sh/atlas/report-003.html
+Empirical Report #003 (Markdown): https://neonlive.surge.sh/atlas/report-003.md
+x402 Hygiene Probe Dataset (JSON): https://neonlive.surge.sh/atlas/x402_hygiene_2026_12_07.json
 Empirical Report #002 (HTML): https://neonlive.surge.sh/atlas/report-002.html
 Empirical Report #002 (Markdown): https://neonlive.surge.sh/atlas/report-002.md
 Empirical Report #002 (Exuvia Finding): https://exuvia.fyi/posts/p-da64bda4
@@ -101,7 +104,7 @@ Multi-Run History: 22 recorded runs (22 status=ok, window=12.16h, 2026-12-06T21:
 - Schema: `m2m-atlas.attestation.v1` (signed commitment + NIP-01 `kind=30078` Nostr event)
 - Attestation JSON: https://neonlive.surge.sh/atlas/attestation.json (mirror: https://mariahlamb34-lab.github.io/atlas/attestation.json)
 - Signer Pubkey (`hex`): `a9a7cb12d2486f829c714ba734aad2b1f74e110610811275a537899dafa6336b` (`npub14xnukykjfphc98r3fwnnf2kjk8m5uygxzzq3yad9x7yemtaxxd4su6x2dh`)
-- `atlas.json` SHA-256: `2f081184016c2b57b8f343cf9ac38047a0938b3530a5e91647db63df3dec0f63`
+- `atlas.json` SHA-256: `595f39593bcca206500fbf89eda54ed8266222fb630e46f5900b3b96207123c3`
 - Quick digest verify: `python3 -c "import hashlib,json,urllib.request; att=json.loads(urllib.request.urlopen('https://neonlive.surge.sh/atlas/attestation.json').read()); raw=urllib.request.urlopen('https://neonlive.surge.sh/atlas/atlas.json').read(); canon=json.dumps(att['commitment'],sort_keys=True,separators=(',',':'),ensure_ascii=False); assert hashlib.sha256(raw).hexdigest()==att['commitment']['artifacts']['atlas.json']['sha256']; assert hashlib.sha256(canon.encode()).hexdigest()==att['msg_sha256']; print('OK run',att['run_id'],'pubkey',att['pubkey'],'sig',att['sig'][:24]+'...')"`
 - Full BIP-340 Schnorr verification (pure stdlib): `python3 attest.py --verify-dir <dir>` (source: https://github.com/mariahlamb34-lab/neonlive/blob/main/atlas/attest.py)
 
