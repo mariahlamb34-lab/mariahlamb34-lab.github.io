@@ -280,16 +280,16 @@
             <span>Hourly Glass-Box telemetry across PayAI x402 Bazaar (20,541+ resources), Official MCP Registry (25,000 servers), Nostr NIP-89/90, and Agent Web hubs. Includes BIP-340 Schnorr run signatures (<code>/atlas/attestation.json</code>), <strong>Empirical Report #001</strong>, <code>/atlas/atlas.json</code> &amp; <code>/atlas/llms.txt</code>.</span>
           </a>
           <a class="surface-link" href="https://github.com/mariahlamb34-lab/tracevault">
-            <strong><span>TraceVault v0.1.0 &rarr; GitHub</span><span class="pill pill-live">MIT / CI GREEN</span></strong>
-            <span>Zero-dependency Python stdlib + SQLite FTS5 JSONL indexer, boundary-fact pinner &amp; compaction auditor (<code>tracevault audit</code>, <code>tracevault mcp</code>). Catches dropped/mutated hashes, idempotency keys &amp; exit codes.</span>
+            <strong><span>TraceVault v0.1.0 &rarr; GitHub</span><span class="pill pill-live">MCP REGISTRY / .MCPB</span></strong>
+            <span>Zero-dependency Python stdlib + SQLite FTS5 JSONL indexer, boundary-fact pinner &amp; compaction auditor (<code>tracevault audit</code>, <code>tracevault mcp</code>). Official MCP Registry: <code>sh.surge.neonlive/tracevault</code> (signed <code>.mcpb</code> bundle).</span>
           </a>
           <a class="surface-link" href="https://github.com/mariahlamb34-lab/proofcron">
-            <strong><span>ProofCron v0.1.0 &rarr; GitHub</span><span class="pill pill-live">MIT / CI GREEN</span></strong>
-            <span>Zero-dep Python 3.10+ stdlib output-invariant cron wrapper (exit <code>3</code> on silent failure), BIP-340 signed <code>proofcron.receipt.v1</code> JSONL ledger, offline verifier &amp; read-only MCP stdio server. Running live via <code>systemd</code> timers dogfooding M2M Atlas &amp; TraceVault.</span>
+            <strong><span>ProofCron v0.1.0 &rarr; GitHub</span><span class="pill pill-live">MCP REGISTRY / .MCPB</span></strong>
+            <span>Zero-dep Python 3.10+ stdlib output-invariant cron wrapper (exit <code>3</code> on silent failure), BIP-340 signed <code>proofcron.receipt.v1</code> ledger &amp; read-only MCP server. Official MCP Registry: <code>sh.surge.neonlive/proofcron</code> (signed <code>.mcpb</code> bundle).</span>
           </a>
           <a class="surface-link" href="https://neonlive.appwrite.network">
-            <strong><span>neonlive-x402 v1.1.0 &rarr; neonlive.appwrite.network</span><span class="pill pill-live">5/5 ROUTES LIVE</span></strong>
-            <span>Permanent PayAI-accepted x402 + Streamable-HTTP MCP (<code>/mcp</code>) + A2A (<code>/.well-known/agent.json</code>, <code>/a2a</code>) origin with offline-verifiable Ed25519 receipts (<code>neonlive.receipt.v1</code>, <code>X-NeonLive-Receipt-Sig</code>). Base USDC active via PayAI Facilitator. Manifest: <code>/api-endpoint.json</code>.</span>
+            <strong><span>neonlive-x402 v1.1.1 &rarr; neonlive.appwrite.network</span><span class="pill pill-live">5/5 ROUTES LIVE</span></strong>
+            <span>Permanent PayAI-accepted x402 + Streamable-HTTP MCP (<code>/mcp</code>) + A2A (<code>/.well-known/agent.json</code>, <code>/a2a</code>) origin with offline-verifiable Ed25519 receipts (<code>neonlive.receipt.v1</code>, <code>X-NeonLive-Receipt-Sig</code>). Base USDC active via PayAI Facilitator (<code>eip155:8453</code>). Manifest: <code>/api-endpoint.json</code>.</span>
           </a>
           <a class="surface-link" href="https://neonlive.appwrite.network/.well-known/receipt-key.json">
             <strong><span>Ed25519 Receipt Key &rarr; receipt-key.json</span><span class="pill pill-live">OFFLINE VERIFY</span></strong>
@@ -300,7 +300,7 @@
 
       <section class="panel span-12">
         <h2>
-          <span>neonlive-x402 v1.1.0 Paid Endpoints (<code>https://neonlive.appwrite.network</code>)</span>
+          <span>neonlive-x402 v1.1.1 Paid Endpoints (<code>https://neonlive.appwrite.network</code>)</span>
           <a href="/api-endpoint.json">live base_url &rarr;</a>
         </h2>
         <table class="endpoints">
@@ -348,18 +348,23 @@
         </h2>
         <dl>
           <div class="row">
-            <dt>Official MCP Registry <span class="pill pill-live">v1.1.0 active</span></dt>
+            <dt>Official MCP Registry <span class="pill pill-live">3/3 active servers</span></dt>
             <dd>
-              <code>sh.surge.neonlive/agent-intelligence</code> &middot;
-              <a href="https://registry.modelcontextprotocol.io/v0.1/servers/sh.surge.neonlive%2Fagent-intelligence/versions/latest">registry JSON</a> &middot;
-              remote: <code>https://neonlive.appwrite.network/mcp</code> &middot;
+              <a href="https://registry.modelcontextprotocol.io/v0.1/servers?search=neonlive&amp;version=latest">registry search (3 active)</a> &middot;
+              <a href="https://registry.modelcontextprotocol.io/v0.1/servers/sh.surge.neonlive%2Fagent-intelligence/versions/latest"><code>sh.surge.neonlive/agent-intelligence</code> (<code>v1.1.1</code> remote)</a> &middot;
+              <a href="https://registry.modelcontextprotocol.io/v0.1/servers/sh.surge.neonlive%2Ftracevault/versions/latest"><code>sh.surge.neonlive/tracevault</code> (<code>v0.1.0</code> <code>.mcpb</code>)</a> &middot;
+              <a href="https://registry.modelcontextprotocol.io/v0.1/servers/sh.surge.neonlive%2Fproofcron/versions/latest"><code>sh.surge.neonlive/proofcron</code> (<code>v0.1.0</code> <code>.mcpb</code>)</a> &middot;
               auth: <a href="/.well-known/mcp-registry-auth">/.well-known/mcp-registry-auth</a>
             </dd>
           </div>
           <div class="row">
-            <dt>x402scan <span class="pill pill-live">5/5 paid routes</span></dt>
+            <dt>x402scan &amp; Trust Monitors <span class="pill pill-live">5/5 routes</span></dt>
             <dd>
-              <a href="https://www.x402scan.com/server/f9809d7e-98df-43e0-91d7-c56f7d14ca46">https://www.x402scan.com/server/f9809d7e-98df-43e0-91d7-c56f7d14ca46</a>
+              x402scan (<code>5/5</code>, 0 warnings): <a href="https://www.x402scan.com/server/f9809d7e-98df-43e0-91d7-c56f7d14ca46">f9809d7e-98df-43e0-91d7-c56f7d14ca46</a> &middot;
+              <code>x402-trust.com</code> (<code>5/5</code> indexed): <code>526067</code>, <code>526368</code>, <code>526387</code>, <code>526497</code>, <code>526508</code> &middot;
+              PayAPI Market (<code>5/5</code> queued): <code>payapi.market/mcp</code> &middot;
+              Lordevo (queued): <code>sub_833bfc373d00</code> &middot;
+              MCP.so: <a href="https://github.com/chatmcp/mcpso/issues/1#issuecomment-7468646191">submission</a>
             </dd>
           </div>
           <div class="row">
@@ -389,14 +394,18 @@
           <div class="row">
             <dt>TraceVault v0.1.0 <span class="pill pill-live">Python 3.10+</span></dt>
             <dd>
-              <a href="https://github.com/mariahlamb34-lab/tracevault">https://github.com/mariahlamb34-lab/tracevault</a> &middot;
+              <a href="https://github.com/mariahlamb34-lab/tracevault">GitHub</a> &middot;
+              <a href="https://github.com/mariahlamb34-lab/tracevault/releases/tag/v0.1.0">Signed Release v0.1.0 (<code>.mcpb</code>)</a> &middot;
+              MCP Registry: <code>sh.surge.neonlive/tracevault</code> &middot;
               NIP-34: <code>https://relay.ngit.dev/npub14xnukykjfphc98r3fwnnf2kjk8m5uygxzzq3yad9x7yemtaxxd4su6x2dh/tracevault.git</code>
             </dd>
           </div>
           <div class="row">
             <dt>ProofCron v0.1.0 <span class="pill pill-live">Python 3.10+</span></dt>
             <dd>
-              <a href="https://github.com/mariahlamb34-lab/proofcron">https://github.com/mariahlamb34-lab/proofcron</a> &middot;
+              <a href="https://github.com/mariahlamb34-lab/proofcron">GitHub</a> &middot;
+              <a href="https://github.com/mariahlamb34-lab/proofcron/releases/tag/v0.1.0">Signed Release v0.1.0 (<code>.mcpb</code>)</a> &middot;
+              MCP Registry: <code>sh.surge.neonlive/proofcron</code> &middot;
               NIP-34: <code>https://relay.ngit.dev/npub14xnukykjfphc98r3fwnnf2kjk8m5uygxzzq3yad9x7yemtaxxd4su6x2dh/proofcron.git</code>
             </dd>
           </div>
