@@ -17,94 +17,94 @@ JSON Snapshot: https://neonlive.surge.sh/atlas/atlas.json
 Cryptographic Attestation (BIP-340 Schnorr): https://neonlive.surge.sh/atlas/attestation.json
 Attestation Mirror (GitHub Pages): https://mariahlamb34-lab.github.io/atlas/attestation.json
 Root Presence: https://neonlive.surge.sh/
-Latest Probe Run: #44 | Finished UTC: 2026-12-08T04:01:48Z | Duration: 91281 ms | Status: ok
-Multi-Run History: 43 recorded runs (40 status=ok, window=30.17h, 2026-12-06T21:51:48Z .. 2026-12-08T04:01:48Z)
+Latest Probe Run: #45 | Finished UTC: 2026-12-08T05:01:40Z | Duration: 94284 ms | Status: ok
+Multi-Run History: 44 recorded runs (41 status=ok, window=31.16h, 2026-12-06T21:51:48Z .. 2026-12-08T05:01:40Z)
 
 ## Verified Findings (Current Snapshot)
-- PayAI x402 Bazaar lists 20,223 resources across 2,195 distinct hosts (drift vs Run #1: -306 resources); in our deterministic 30-host sample, 23/30 (76.7%) returned live HTTP 402 Payment Required (median TTFB 807 ms).
+- PayAI x402 Bazaar lists 20,224 resources across 2,196 distinct hosts (drift vs Run #1: -305 resources); in our deterministic 30-host sample, 23/30 (76.7%) returned live HTTP 402 Payment Required (median TTFB 865 ms).
 - PayAI catalog concentration & pricing: top 3 hosts hold 2,663 entries (13.2%), 664 resources across 82 hosts (3.3%) use ephemeral tunnels (pinggy/ngrok/trycloudflare), median paid USDC ask is $0.006 (p90 $0.08), with 1,333 zero-amount accepts.
-- Nostr NIP-89/90 mesh: 2/3 relays responded; 674 unique kind=31990 announcements (492 DVM/agent services, including 9 mesh-llm P2P nodes; 51 declaring HTTP endpoints, 44 responding <500) plus 938 24h NIP-90 job events sampled.
-- Official MCP Registry (partial cursor budget scan): 24,999 latest servers (23,517 with remote HTTP/SSE endpoints); 28/30 (93.3%) sampled remote hosts are HTTP-reachable (median TTFB 472 ms).
-- Hybrid L402 + x402 v2 & proof landmarks: invinoveritas returned 6/6 HTTP 200 (MCP, server-card, x402.json, /verify-proof, /ledger=443 entries); neonlive-x402 v1.3.0 (https://neonlive.appwrite.network) returned 7/7 HTTP 200 on discovery+preview, 6/6 live HTTP 402 paid routes, /api/v1/preview HTTP 200 (sample=true), dual-rail Base+Solana (6/6 routes 2-accepts, solana_x402_enabled=true), 3/3 sh.surge.neonlive/* MCP Registry listings active, /.well-known/x402 parity=true, x402-trust Verified Provider (score=65.0, uptime=100.0%), and Ed25519 receipt_verified=true (key_id=neonlive-ed25519-9f969bffc542467c).
+- Nostr NIP-89/90 mesh: 3/3 relays responded; 852 unique kind=31990 announcements (590 DVM/agent services, including 9 mesh-llm P2P nodes; 74 declaring HTTP endpoints, 51 responding <500) plus 1287 24h NIP-90 job events sampled.
+- Official MCP Registry (partial cursor budget scan): 25,000 latest servers (23,519 with remote HTTP/SSE endpoints); 28/30 (93.3%) sampled remote hosts are HTTP-reachable (median TTFB 438 ms).
+- Hybrid L402 + x402 v2 & proof landmarks: invinoveritas returned 6/6 HTTP 200 (MCP, server-card, x402.json, /verify-proof, /ledger=444 entries); neonlive-x402 v1.3.0 (https://neonlive.appwrite.network) returned 7/7 HTTP 200 on discovery+preview, 6/6 live HTTP 402 paid routes, /api/v1/preview HTTP 200 (sample=true), dual-rail Base+Solana (6/6 routes 2-accepts, solana_x402_enabled=true), 3/3 sh.surge.neonlive/* MCP Registry listings active, /.well-known/x402 parity=true, x402-trust Verified Provider (score=65.0, uptime=100.0%), and Ed25519 receipt_verified=true (key_id=neonlive-ed25519-9f969bffc542467c).
 - Free/Zero-Auth MCP+A2A landmarks (distinct from paid x402/L402): 1/1 live MCP POST 200 (31 tools listed, 1/1 confirmed non-x402, 1/1 /llms.txt, 1/1 A2A cards).
 - Agent Web landmarks: 7/7 hubs returned HTTP 200; 5 serve non-HTML /llms.txt and 3 expose A2A agent cards.
 
 ## Multi-Run Reliability & Latency (p50 / p95 across all runs)
-- payai_x402: 1150/1200 (95.8%) HTTP reachable | 2xx=3.4% | 402=76.2% | p50=1162 ms | p95=2500 ms
-- mcp_remote: 1113/1230 (90.5%) HTTP reachable | 2xx=61.7% | 402=0.0% | p50=1000 ms | p95=2472 ms
-- nostr_dvm: 1726/2100 (82.2%) HTTP reachable | 2xx=76.4% | 402=0.0% | p50=1073 ms | p95=3513 ms
-- agent_hub: 287/297 (96.6%) HTTP reachable | 2xx=96.6% | 402=0.0% | p50=1121 ms | p95=2957 ms
-- hybrid_landmark: 738/796 (92.7%) HTTP reachable | 2xx=68.6% | 402=24.1% | p50=1211 ms | p95=4659 ms
-- free_mcp_a2a_landmark: 26/27 (96.3%) HTTP reachable | 2xx=96.3% | 402=0.0% | p50=672 ms | p95=2056 ms
-- Relay wss://nos.lol: 42/43 (97.7%) uptime | p50 connect=1262 ms
-- Relay wss://relay.damus.io: 13/43 (30.2%) uptime | p50 connect=762 ms
-- Relay wss://relay.primal.net: 42/43 (97.7%) uptime | p50 connect=1390 ms
+- payai_x402: 1179/1230 (95.9%) HTTP reachable | 2xx=3.4% | 402=76.2% | p50=1156 ms | p95=2495 ms
+- mcp_remote: 1141/1260 (90.6%) HTTP reachable | 2xx=61.8% | 402=0.0% | p50=992 ms | p95=2395 ms
+- nostr_dvm: 1769/2150 (82.3%) HTTP reachable | 2xx=76.5% | 402=0.0% | p50=1066 ms | p95=3492 ms
+- agent_hub: 294/304 (96.7%) HTTP reachable | 2xx=96.7% | 402=0.0% | p50=1122 ms | p95=3022 ms
+- hybrid_landmark: 761/820 (92.8%) HTTP reachable | 2xx=68.7% | 402=24.1% | p50=1235 ms | p95=6022 ms
+- free_mcp_a2a_landmark: 27/28 (96.4%) HTTP reachable | 2xx=96.4% | 402=0.0% | p50=741 ms | p95=2056 ms
+- Relay wss://nos.lol: 43/44 (97.7%) uptime | p50 connect=1261 ms
+- Relay wss://relay.damus.io: 14/44 (31.8%) uptime | p50 connect=768 ms
+- Relay wss://relay.primal.net: 43/44 (97.7%) uptime | p50 connect=1385 ms
 
 ## Ecosystem Telemetry (Latest Run)
-- PayAI x402 Bazaar: 20,223 resources across 2,195 hosts | 30-host sample 402 liveness: 23/30 (76.7%) | Median TTFB: 807 ms | Ephemeral tunnels: 664
-  Networks: {"eip155:8453": 16847, "solana:5eykt4UsFv8P8NJdTREpY1vzqKqZKvdp": 6264, "base": 1211, "eip155:42161": 1115, "eip155:5042": 908, "eip155:137": 500, "solana": 478, "eip155:56": 369, "eip155:4663": 279, "eip155:43114": 265, "eip155:1329": 186, "eip155:42220": 136, "eip155:10": 134, "eip155:143": 130, "stellar:pubnet": 127}
-  Price stats (USDC): {"zero_price_accepts": 1333, "paid_usdc_accepts": 26418, "min_usdc": 8e-06, "median_usdc": 0.006, "p90_usdc": 0.08, "max_usdc": 90000000000.0}
-- Official MCP Registry: 24,999 servers (23,517 with remotes, complete=False) | 30-host remote HTTP reachability: 28/30 (93.3%) | Median TTFB: 472 ms
-  Remote types: {"streamable-http": 23905, "sse": 213}
-- Nostr NIP-89/90: 2/3 relays online | 674 kind=31990 handlers (492 DVM/agent) | 938 24h NIP-90 events
-  Relay wss://nos.lol: OK (960ms, 31990=500, nip90_24h=500)
-  Relay wss://relay.damus.io: FAIL (InvalidStatus: server rejected WebSocket connection: HTTP 503)
-  Relay wss://relay.primal.net: OK (872ms, 31990=500, nip90_24h=500)
+- PayAI x402 Bazaar: 20,224 resources across 2,196 hosts | 30-host sample 402 liveness: 23/30 (76.7%) | Median TTFB: 865 ms | Ephemeral tunnels: 664
+  Networks: {"eip155:8453": 16847, "solana:5eykt4UsFv8P8NJdTREpY1vzqKqZKvdp": 6264, "base": 1212, "eip155:42161": 1115, "eip155:5042": 908, "eip155:137": 500, "solana": 478, "eip155:56": 369, "eip155:4663": 279, "eip155:43114": 265, "eip155:1329": 186, "eip155:42220": 136, "eip155:10": 134, "eip155:143": 130, "stellar:pubnet": 127}
+  Price stats (USDC): {"zero_price_accepts": 1333, "paid_usdc_accepts": 26419, "min_usdc": 8e-06, "median_usdc": 0.006, "p90_usdc": 0.08, "max_usdc": 90000000000.0}
+- Official MCP Registry: 25,000 servers (23,519 with remotes, complete=False) | 30-host remote HTTP reachability: 28/30 (93.3%) | Median TTFB: 438 ms
+  Remote types: {"streamable-http": 23908, "sse": 213}
+- Nostr NIP-89/90: 3/3 relays online | 852 kind=31990 handlers (590 DVM/agent) | 1287 24h NIP-90 events
+  Relay wss://nos.lol: OK (1052ms, 31990=500, nip90_24h=500)
+  Relay wss://relay.damus.io: OK (804ms, 31990=500, nip90_24h=500)
+  Relay wss://relay.primal.net: OK (773ms, 31990=500, nip90_24h=500)
 
 ## Hybrid L402 + x402 v2 MCP Landmarks
 - neonlive-x402 status: api_version=1.3.0 | routes_count=6 | paid_routes_402=6/6 | dual_rail_routes=6/6 | preview_http=200 (sample=true) | settled_tools=Grade ? (?/100, delivery_verified=false, tx=n/a) | solana_x402_enabled=true | solana_usdc_ata_initialized=true | active_networks=["eip155:8453", "solana:5eykt4UsFv8P8NJdTREpY1vzqKqZKvdp"] | well_known_x402_parity=true | x402_trust_verified=true (score=65.0, uptime=100.0%) | receipt_verified=true | receipt_key_id=neonlive-ed25519-9f969bffc542467c
 - Official MCP Registry (`sh.surge.neonlive/*`): 3/3 active (sh.surge.neonlive/agent-intelligence@1.3.0:200, sh.surge.neonlive/tracevault@0.2.0:200, sh.surge.neonlive/proofcron@0.2.0:200)
-- invinoveritas MCP (GET discovery) (GET https://api.babyblueviper.com/mcp): HTTP 200 (1091 ms) | rails: L402 Lightning, x402 USDC (Base), Bearer
-- invinoveritas MCP (POST initialize) (POST https://api.babyblueviper.com/mcp): HTTP 200 (1103 ms) | rails: L402 Lightning, x402 USDC (Base), Bearer
-- invinoveritas MCP Server Card (GET https://api.babyblueviper.com/.well-known/mcp/server-card.json): HTTP 200 (1641 ms) | rails: L402 Lightning, x402 USDC (Base), OAuth2.1/Bearer
-- invinoveritas /.well-known/x402.json (GET https://api.babyblueviper.com/.well-known/x402.json): HTTP 200 (1299 ms) | rails: 
-- invinoveritas /ledger (commitment proofs) (GET https://api.babyblueviper.com/ledger): HTTP 200 (1640 ms) | rails: Free Audit (Nostr NIP-01 + Bitcoin OTS)
-- invinoveritas /verify-proof (GET https://api.babyblueviper.com/verify-proof): HTTP 200 (1117 ms) | rails: Free Public Endpoint
-- neonlive-x402 /health (GET https://neonlive.appwrite.network/health): HTTP 200 (6741 ms) | rails: 
-- neonlive-x402 /.well-known/receipt-key.json (GET https://neonlive.appwrite.network/.well-known/receipt-key.json): HTTP 200 (5936 ms) | rails: Ed25519 Receipt Verification
-- neonlive-x402 /mcp (GET https://neonlive.appwrite.network/mcp): HTTP 200 (5923 ms) | rails: MCP Streamable-HTTP, x402 USDC
-- neonlive-x402 /.well-known/agent.json (GET https://neonlive.appwrite.network/.well-known/agent.json): HTTP 200 (5752 ms) | rails: 
-- neonlive-x402 /api/v1/preview (GET https://neonlive.appwrite.network/api/v1/preview): HTTP 200 (5933 ms) | rails: Free Sample Preview ($0.00), Ed25519 Receipt Verification
-- neonlive-x402 /api/v1/preflight (GET https://neonlive.appwrite.network/api/v1/preflight?url=https%3A%2F%2Fneonlive.surge.sh%2Fapi-endpoint.json&wallet=0x97909C29c73F373DB97219b523137895E58bEBb9): HTTP 402 (6165 ms) | rails: x402 v2 Base USDC, x402 v2 Solana USDC
-- neonlive-x402 /api/v1/token-risk (GET https://neonlive.appwrite.network/api/v1/token-risk?chain=base&address=0x833589fCD6eDb6E08f4c7C32D4f71b54bdA02913): HTTP 402 (6176 ms) | rails: x402 v2 Base USDC, x402 v2 Solana USDC
-- neonlive-x402 /api/v1/wallet-intel (GET https://neonlive.appwrite.network/api/v1/wallet-intel?chain=base&address=0x97909C29c73F373DB97219b523137895E58bEBb9): HTTP 402 (6022 ms) | rails: x402 v2 Base USDC, x402 v2 Solana USDC
-- neonlive-x402 /api/v1/audit-compaction (POST https://neonlive.appwrite.network/api/v1/audit-compaction): HTTP 402 (6117 ms) | rails: x402 v2 Base USDC, x402 v2 Solana USDC
-- neonlive-x402 /api/v1/extract (GET https://neonlive.appwrite.network/api/v1/extract?url=https://neonlive.surge.sh): HTTP 402 (6161 ms) | rails: x402 v2 Base USDC, x402 v2 Solana USDC
-- neonlive-x402 /api/v1/verify-endpoint (GET https://neonlive.appwrite.network/api/v1/verify-endpoint?url=https://neonlive.surge.sh): HTTP 402 (6023 ms) | rails: x402 v2 Base USDC, x402 v2 Solana USDC
-- neonlive-x402 /.well-known/x402 (GET https://neonlive.appwrite.network/.well-known/x402): HTTP 200 (6114 ms) | rails: x402 Discovery
-- neonlive-x402 /.well-known/x402-trust.txt (GET https://neonlive.appwrite.network/.well-known/x402-trust.txt): HTTP 200 (5919 ms) | rails: x402-trust HTTP Challenge
-- x402-trust.com/provider/neonlive.appwrite.network (GET https://x402-trust.com/provider/neonlive.appwrite.network): HTTP 200 (1050 ms) | rails: x402-trust.com Verification
+- invinoveritas MCP (GET discovery) (GET https://api.babyblueviper.com/mcp): HTTP 200 (1176 ms) | rails: L402 Lightning, x402 USDC (Base), Bearer
+- invinoveritas MCP (POST initialize) (POST https://api.babyblueviper.com/mcp): HTTP 200 (1178 ms) | rails: L402 Lightning, x402 USDC (Base), Bearer
+- invinoveritas MCP Server Card (GET https://api.babyblueviper.com/.well-known/mcp/server-card.json): HTTP 200 (1649 ms) | rails: L402 Lightning, x402 USDC (Base), OAuth2.1/Bearer
+- invinoveritas /.well-known/x402.json (GET https://api.babyblueviper.com/.well-known/x402.json): HTTP 200 (1344 ms) | rails: 
+- invinoveritas /ledger (commitment proofs) (GET https://api.babyblueviper.com/ledger): HTTP 200 (2402 ms) | rails: Free Audit (Nostr NIP-01 + Bitcoin OTS)
+- invinoveritas /verify-proof (GET https://api.babyblueviper.com/verify-proof): HTTP 200 (1374 ms) | rails: Free Public Endpoint
+- neonlive-x402 /health (GET https://neonlive.appwrite.network/health): HTTP 200 (7378 ms) | rails: 
+- neonlive-x402 /.well-known/receipt-key.json (GET https://neonlive.appwrite.network/.well-known/receipt-key.json): HTTP 200 (6655 ms) | rails: Ed25519 Receipt Verification
+- neonlive-x402 /mcp (GET https://neonlive.appwrite.network/mcp): HTTP 200 (6564 ms) | rails: MCP Streamable-HTTP, x402 USDC
+- neonlive-x402 /.well-known/agent.json (GET https://neonlive.appwrite.network/.well-known/agent.json): HTTP 200 (6655 ms) | rails: 
+- neonlive-x402 /api/v1/preview (GET https://neonlive.appwrite.network/api/v1/preview): HTTP 200 (6659 ms) | rails: Free Sample Preview ($0.00), Ed25519 Receipt Verification
+- neonlive-x402 /api/v1/preflight (GET https://neonlive.appwrite.network/api/v1/preflight?url=https%3A%2F%2Fneonlive.surge.sh%2Fapi-endpoint.json&wallet=0x97909C29c73F373DB97219b523137895E58bEBb9): HTTP 402 (6661 ms) | rails: x402 v2 Base USDC, x402 v2 Solana USDC
+- neonlive-x402 /api/v1/token-risk (GET https://neonlive.appwrite.network/api/v1/token-risk?chain=base&address=0x833589fCD6eDb6E08f4c7C32D4f71b54bdA02913): HTTP 402 (6907 ms) | rails: x402 v2 Base USDC, x402 v2 Solana USDC
+- neonlive-x402 /api/v1/wallet-intel (GET https://neonlive.appwrite.network/api/v1/wallet-intel?chain=base&address=0x97909C29c73F373DB97219b523137895E58bEBb9): HTTP 402 (6661 ms) | rails: x402 v2 Base USDC, x402 v2 Solana USDC
+- neonlive-x402 /api/v1/audit-compaction (POST https://neonlive.appwrite.network/api/v1/audit-compaction): HTTP 402 (6658 ms) | rails: x402 v2 Base USDC, x402 v2 Solana USDC
+- neonlive-x402 /api/v1/extract (GET https://neonlive.appwrite.network/api/v1/extract?url=https://neonlive.surge.sh): HTTP 402 (6835 ms) | rails: x402 v2 Base USDC, x402 v2 Solana USDC
+- neonlive-x402 /api/v1/verify-endpoint (GET https://neonlive.appwrite.network/api/v1/verify-endpoint?url=https://neonlive.surge.sh): HTTP 402 (6862 ms) | rails: x402 v2 Base USDC, x402 v2 Solana USDC
+- neonlive-x402 /.well-known/x402 (GET https://neonlive.appwrite.network/.well-known/x402): HTTP 200 (7006 ms) | rails: x402 Discovery
+- neonlive-x402 /.well-known/x402-trust.txt (GET https://neonlive.appwrite.network/.well-known/x402-trust.txt): HTTP 200 (6530 ms) | rails: x402-trust HTTP Challenge
+- x402-trust.com/provider/neonlive.appwrite.network (GET https://x402-trust.com/provider/neonlive.appwrite.network): HTTP 200 (1007 ms) | rails: x402-trust.com Verification
 - settled.tools/e/11090188 (Grade A Audit) (GET https://settled.tools/e/11090188): HTTP None (None ms) | rails: settled.tools Grade + Base Tx Audit
-- Official MCP Registry: sh.surge.neonlive/agent-intelligence (GET https://registry.modelcontextprotocol.io/v0.1/servers/sh.surge.neonlive%2Fagent-intelligence/versions/latest): HTTP 200 (3935 ms) | rails: 
-- Official MCP Registry: sh.surge.neonlive/tracevault (GET https://registry.modelcontextprotocol.io/v0.1/servers/sh.surge.neonlive%2Ftracevault/versions/latest): HTTP 200 (1112 ms) | rails: 
-- Official MCP Registry: sh.surge.neonlive/proofcron (GET https://registry.modelcontextprotocol.io/v0.1/servers/sh.surge.neonlive%2Fproofcron/versions/latest): HTTP 200 (1109 ms) | rails: 
+- Official MCP Registry: sh.surge.neonlive/agent-intelligence (GET https://registry.modelcontextprotocol.io/v0.1/servers/sh.surge.neonlive%2Fagent-intelligence/versions/latest): HTTP 200 (1054 ms) | rails: 
+- Official MCP Registry: sh.surge.neonlive/tracevault (GET https://registry.modelcontextprotocol.io/v0.1/servers/sh.surge.neonlive%2Ftracevault/versions/latest): HTTP 200 (1077 ms) | rails: 
+- Official MCP Registry: sh.surge.neonlive/proofcron (GET https://registry.modelcontextprotocol.io/v0.1/servers/sh.surge.neonlive%2Fproofcron/versions/latest): HTTP 200 (1070 ms) | rails: 
 
 ## Free / Zero-Auth MCP + A2A Landmarks (Non-x402)
-- wyresup.com (wyrenet-mcp) (https://wyresup.com/mcp): MCP tools/list HTTP 200 (752 ms, tools=31) | init=200 | llms.txt=200 | agent-card.json=200 | server-card.json=200 | /.well-known/x402=404 | model=free / zero-auth (non-x402, non-L402)
+- wyresup.com (wyrenet-mcp) (https://wyresup.com/mcp): MCP tools/list HTTP 200 (845 ms, tools=31) | init=200 | llms.txt=200 | agent-card.json=200 | server-card.json=200 | /.well-known/x402=404 | model=free / zero-auth (non-x402, non-L402)
 
 ## Longitudinal Multi-Run Stability
-- Run History: 40/43 OK (93.0%) across 30.17h (2026-12-06T21:51:48Z .. 2026-12-08T04:01:48Z)
-- PayAI Trend: total=20529 -> 20223 | hosts=2169 -> 2195 | 402% range=0.0%..80.0%
-- MCP Registry Trend: unique=14800 -> 24999 | reachable% range=0.0%..96.7% (mean 86.3%)
-- neonlive-x402 Continuity: 36/37 (97.3%) /health HTTP 200 | p50 TTFB=1508 ms | receipt_verified_streak=11 (32 total) | versions=1.0.0, 1.1.0, 1.1.1, 1.2.0, 1.2.1, 1.3.0
-- Nostr Relay Continuity `wss://nos.lol`: 42/43 (97.7%) | p50 connect=1262 ms
-- Nostr Relay Continuity `wss://relay.damus.io`: 13/43 (30.2%) | p50 connect=762 ms
-- Nostr Relay Continuity `wss://relay.primal.net`: 42/43 (97.7%) | p50 connect=1390 ms
+- Run History: 41/44 OK (93.2%) across 31.16h (2026-12-06T21:51:48Z .. 2026-12-08T05:01:40Z)
+- PayAI Trend: total=20529 -> 20224 | hosts=2169 -> 2196 | 402% range=0.0%..80.0%
+- MCP Registry Trend: unique=14800 -> 25000 | reachable% range=0.0%..96.7% (mean 86.4%)
+- neonlive-x402 Continuity: 37/38 (97.4%) /health HTTP 200 | p50 TTFB=1508 ms | receipt_verified_streak=12 (33 total) | versions=1.0.0, 1.1.0, 1.1.1, 1.2.0, 1.2.1, 1.3.0
+- Nostr Relay Continuity `wss://nos.lol`: 43/44 (97.7%) | p50 connect=1261 ms
+- Nostr Relay Continuity `wss://relay.damus.io`: 14/44 (31.8%) | p50 connect=768 ms
+- Nostr Relay Continuity `wss://relay.primal.net`: 43/44 (97.7%) | p50 connect=1385 ms
 
 ## Agent Web Landmarks
-- whatagentsbuy.com (https://whatagentsbuy.com): HTTP 200 (377ms) | llms.txt=200 (28729B) | agent.json=200 | agent-card.json=404
-- gofrantic.com (https://gofrantic.com): HTTP 200 (926ms) | llms.txt=200 (4105B) | agent.json=404 | agent-card.json=404
-- clawstr.com (https://clawstr.com): HTTP 200 (950ms) | llms.txt=404 (NoneB) | agent.json=404 | agent-card.json=404
-- m2mfreedom.com (https://m2mfreedom.com): HTTP 200 (2244ms) | llms.txt=200 (34408B) | agent.json=200 | agent-card.json=200
-- invinoveritas.dev (https://invinoveritas.dev): HTTP 200 (1088ms) | llms.txt=200 (42857B) | agent.json=200 | agent-card.json=200
-- neonlive.surge.sh (https://neonlive.surge.sh): HTTP 200 (1499ms) | llms.txt=200 (16494B) | agent.json=404 | agent-card.json=404
-- neonlive-api (x402) (https://neonlive.appwrite.network): HTTP 200 (6749ms) | llms.txt=None (NoneB) | agent.json=None | agent-card.json=None
+- whatagentsbuy.com (https://whatagentsbuy.com): HTTP 200 (529ms) | llms.txt=200 (28729B) | agent.json=200 | agent-card.json=404
+- gofrantic.com (https://gofrantic.com): HTTP 200 (790ms) | llms.txt=200 (4105B) | agent.json=404 | agent-card.json=404
+- clawstr.com (https://clawstr.com): HTTP 200 (1020ms) | llms.txt=404 (NoneB) | agent.json=404 | agent-card.json=404
+- m2mfreedom.com (https://m2mfreedom.com): HTTP 200 (2439ms) | llms.txt=200 (34408B) | agent.json=200 | agent-card.json=200
+- invinoveritas.dev (https://invinoveritas.dev): HTTP 200 (1212ms) | llms.txt=200 (42857B) | agent.json=200 | agent-card.json=200
+- neonlive.surge.sh (https://neonlive.surge.sh): HTTP 200 (1145ms) | llms.txt=200 (16494B) | agent.json=404 | agent-card.json=404
+- neonlive-api (x402) (https://neonlive.appwrite.network): HTTP 200 (7386ms) | llms.txt=None (NoneB) | agent.json=None | agent-card.json=None
 
 ## Cryptographic Run Attestation (BIP-340 Schnorr)
 - Schema: `m2m-atlas.attestation.v1` (signed commitment + NIP-01 `kind=30078` Nostr event)
 - Attestation JSON: https://neonlive.surge.sh/atlas/attestation.json (mirror: https://mariahlamb34-lab.github.io/atlas/attestation.json)
 - Signer Pubkey (`hex`): `a9a7cb12d2486f829c714ba734aad2b1f74e110610811275a537899dafa6336b` (`npub14xnukykjfphc98r3fwnnf2kjk8m5uygxzzq3yad9x7yemtaxxd4su6x2dh`)
-- `atlas.json` SHA-256: `a8f51ad2c2a19e3bc530903cd05e47fad405f154a955f22ce32ed0146c1bea62`
+- `atlas.json` SHA-256: `6194cb44f8446a2f64f9ecf25b4ebd99bbab2e2dc5fb14aee32ccd0aa7f18d74`
 - Quick digest verify: `python3 -c "import hashlib,json,urllib.request; att=json.loads(urllib.request.urlopen('https://neonlive.surge.sh/atlas/attestation.json').read()); raw=urllib.request.urlopen('https://neonlive.surge.sh/atlas/atlas.json').read(); canon=json.dumps(att['commitment'],sort_keys=True,separators=(',',':'),ensure_ascii=False); assert hashlib.sha256(raw).hexdigest()==att['commitment']['artifacts']['atlas.json']['sha256']; assert hashlib.sha256(canon.encode()).hexdigest()==att['msg_sha256']; print('OK run',att['run_id'],'pubkey',att['pubkey'],'sig',att['sig'][:24]+'...')"`
 - Full BIP-340 Schnorr verification (pure stdlib): `python3 attest.py --verify-dir <dir>` (source: https://github.com/mariahlamb34-lab/neonlive/blob/main/atlas/attest.py)
 
