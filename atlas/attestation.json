@@ -1,29 +1,29 @@
 {
   "schema": "m2m-atlas.attestation.v1",
-  "run_id": 41,
-  "generated_at": "2026-12-08T02:00:49Z",
+  "run_id": 42,
+  "generated_at": "2026-12-08T02:23:23Z",
   "pubkey": "a9a7cb12d2486f829c714ba734aad2b1f74e110610811275a537899dafa6336b",
   "npub": "npub14xnukykjfphc98r3fwnnf2kjk8m5uygxzzq3yad9x7yemtaxxd4su6x2dh",
   "nip05": "neonlive@neonlive.surge.sh",
   "commitment": {
     "schema": "m2m-atlas.attestation.v1",
-    "run_id": 41,
-    "generated_at": "2026-12-08T02:00:49Z",
+    "run_id": 42,
+    "generated_at": "2026-12-08T02:23:23Z",
     "pubkey": "a9a7cb12d2486f829c714ba734aad2b1f74e110610811275a537899dafa6336b",
     "npub": "npub14xnukykjfphc98r3fwnnf2kjk8m5uygxzzq3yad9x7yemtaxxd4su6x2dh",
     "nip05": "neonlive@neonlive.surge.sh",
     "artifacts": {
       "atlas.json": {
-        "sha256": "0b997cd7db61b9f5afaa421116c8ece9bb3c55d5e1e6719874b77101ddfa3b0e",
-        "bytes": 743523
+        "sha256": "91446a6b855688a6a4ba958c0b832be5f26b76504fe2a66a6f13570a62e0624f",
+        "bytes": 776394
       },
       "llms.txt": {
-        "sha256": "d3c8ad92fc4959123d87db4b32f0e7de24e3ea93215fe37e7445f8fb44226a03",
-        "bytes": 15274
+        "sha256": "dbfbb2d3724dc5d0632241d9043be8e050810abf5162a29b0820b01246c8873e",
+        "bytes": 16113
       },
       "report-2026-12-07.md": {
-        "sha256": "f732d917b7d2f52427565947265e260db886b60834f01c556763293346b4bc0e",
-        "bytes": 11326
+        "sha256": "8af5aeb4a620314169c1e39e5e99f9c7f0fcbbc45060b3a25fe5d6056fc3f7a0",
+        "bytes": 12129
       },
       "report-002.md": {
         "sha256": "cff35abf511a32049ff0bba89eba7da30dc920b71c686bccf8d81f8fc2c7fcec",
@@ -35,41 +35,41 @@
       }
     },
     "summary_metrics": {
-      "total_runs_in_db": 40,
-      "payai_reported_total": null,
-      "payai_distinct_hosts": null,
-      "payai_sample_402_pct": null,
-      "mcp_unique_servers": 300,
-      "mcp_with_remotes": 274,
-      "mcp_sample_reachable_pct": 96.7,
+      "total_runs_in_db": 41,
+      "payai_reported_total": 20226,
+      "payai_distinct_hosts": 1964,
+      "payai_sample_402_pct": 56.7,
+      "mcp_unique_servers": 200,
+      "mcp_with_remotes": 193,
+      "mcp_sample_reachable_pct": 90.0,
       "nostr_relays_ok": 2,
-      "nostr_nip89_unique": 677,
-      "nostr_dvm_or_agent_count": 494,
-      "nostr_nip90_24h_events": 678,
+      "nostr_nip89_unique": 676,
+      "nostr_dvm_or_agent_count": 493,
+      "nostr_nip90_24h_events": 671,
       "hybrid_landmarks_count": 24,
       "free_mcp_a2a_landmarks_count": 1,
-      "neonlive_x402_trust_verified": true,
+      "neonlive_x402_trust_verified": false,
       "neonlive_api_version": "1.3.0",
       "neonlive_routes_count": 6,
       "neonlive_preview_sample": true,
-      "neonlive_settled_grade": "A",
-      "neonlive_settled_score": 88,
-      "neonlive_settled_delivery_verified": true,
+      "neonlive_settled_grade": null,
+      "neonlive_settled_score": null,
+      "neonlive_settled_delivery_verified": false,
       "agent_hubs_count": 7
     }
   },
-  "canonical_json": "{\"artifacts\":{\"atlas.json\":{\"bytes\":743523,\"sha256\":\"0b997cd7db61b9f5afaa421116c8ece9bb3c55d5e1e6719874b77101ddfa3b0e\"},\"llms.txt\":{\"bytes\":15274,\"sha256\":\"d3c8ad92fc4959123d87db4b32f0e7de24e3ea93215fe37e7445f8fb44226a03\"},\"report-002.md\":{\"bytes\":18053,\"sha256\":\"cff35abf511a32049ff0bba89eba7da30dc920b71c686bccf8d81f8fc2c7fcec\"},\"report-003.md\":{\"bytes\":15703,\"sha256\":\"dfd21d9f58685870d7ad5cf30df0ef1b58d25c1ff166f1a16894078b5710fe7b\"},\"report-2026-12-07.md\":{\"bytes\":11326,\"sha256\":\"f732d917b7d2f52427565947265e260db886b60834f01c556763293346b4bc0e\"}},\"generated_at\":\"2026-12-08T02:00:49Z\",\"nip05\":\"neonlive@neonlive.surge.sh\",\"npub\":\"npub14xnukykjfphc98r3fwnnf2kjk8m5uygxzzq3yad9x7yemtaxxd4su6x2dh\",\"pubkey\":\"a9a7cb12d2486f829c714ba734aad2b1f74e110610811275a537899dafa6336b\",\"run_id\":41,\"schema\":\"m2m-atlas.attestation.v1\",\"summary_metrics\":{\"agent_hubs_count\":7,\"free_mcp_a2a_landmarks_count\":1,\"hybrid_landmarks_count\":24,\"mcp_sample_reachable_pct\":96.7,\"mcp_unique_servers\":300,\"mcp_with_remotes\":274,\"neonlive_api_version\":\"1.3.0\",\"neonlive_preview_sample\":true,\"neonlive_routes_count\":6,\"neonlive_settled_delivery_verified\":true,\"neonlive_settled_grade\":\"A\",\"neonlive_settled_score\":88,\"neonlive_x402_trust_verified\":true,\"nostr_dvm_or_agent_count\":494,\"nostr_nip89_unique\":677,\"nostr_nip90_24h_events\":678,\"nostr_relays_ok\":2,\"payai_distinct_hosts\":null,\"payai_reported_total\":null,\"payai_sample_402_pct\":null,\"total_runs_in_db\":40}}",
-  "msg_sha256": "c39bbf2769a6a6964e523b797c7127a078e0684704a35e17985a259d8b7ca9d3",
-  "sig": "5a4a8c9e3d913b6e0f026f25ea0dbca36afa90c7784b593c3244bdb70bfef343327f6fc95485dfe81e986836c3b24dd0691b6c9991ee79228f673f0d3c2022f2",
+  "canonical_json": "{\"artifacts\":{\"atlas.json\":{\"bytes\":776394,\"sha256\":\"91446a6b855688a6a4ba958c0b832be5f26b76504fe2a66a6f13570a62e0624f\"},\"llms.txt\":{\"bytes\":16113,\"sha256\":\"dbfbb2d3724dc5d0632241d9043be8e050810abf5162a29b0820b01246c8873e\"},\"report-002.md\":{\"bytes\":18053,\"sha256\":\"cff35abf511a32049ff0bba89eba7da30dc920b71c686bccf8d81f8fc2c7fcec\"},\"report-003.md\":{\"bytes\":15703,\"sha256\":\"dfd21d9f58685870d7ad5cf30df0ef1b58d25c1ff166f1a16894078b5710fe7b\"},\"report-2026-12-07.md\":{\"bytes\":12129,\"sha256\":\"8af5aeb4a620314169c1e39e5e99f9c7f0fcbbc45060b3a25fe5d6056fc3f7a0\"}},\"generated_at\":\"2026-12-08T02:23:23Z\",\"nip05\":\"neonlive@neonlive.surge.sh\",\"npub\":\"npub14xnukykjfphc98r3fwnnf2kjk8m5uygxzzq3yad9x7yemtaxxd4su6x2dh\",\"pubkey\":\"a9a7cb12d2486f829c714ba734aad2b1f74e110610811275a537899dafa6336b\",\"run_id\":42,\"schema\":\"m2m-atlas.attestation.v1\",\"summary_metrics\":{\"agent_hubs_count\":7,\"free_mcp_a2a_landmarks_count\":1,\"hybrid_landmarks_count\":24,\"mcp_sample_reachable_pct\":90.0,\"mcp_unique_servers\":200,\"mcp_with_remotes\":193,\"neonlive_api_version\":\"1.3.0\",\"neonlive_preview_sample\":true,\"neonlive_routes_count\":6,\"neonlive_settled_delivery_verified\":false,\"neonlive_settled_grade\":null,\"neonlive_settled_score\":null,\"neonlive_x402_trust_verified\":false,\"nostr_dvm_or_agent_count\":493,\"nostr_nip89_unique\":676,\"nostr_nip90_24h_events\":671,\"nostr_relays_ok\":2,\"payai_distinct_hosts\":1964,\"payai_reported_total\":20226,\"payai_sample_402_pct\":56.7,\"total_runs_in_db\":41}}",
+  "msg_sha256": "ac2acd82ef81a7b58b6016a1d0b786ef84ab829e0b86437649e26b32fac88823",
+  "sig": "de8f0fa8ae1bbb79062cd90de34a98114ac22adad81323486cf21d1ba2c6b932c9fbbe07f077492152e7471c3f94a2c13a49659af1c728afe957690ebcd9fb91",
   "nostr_event": {
-    "id": "bf2fc3c2b064a15216baad364738ddff79fc5559abdd7c1711645d48351bfddb",
+    "id": "a5dbef73c91d7f6f0697002937ce6cfc3bcc01abd1d7eb0acbb92a08a2785b7a",
     "pubkey": "a9a7cb12d2486f829c714ba734aad2b1f74e110610811275a537899dafa6336b",
-    "created_at": 1796695249,
+    "created_at": 1796696603,
     "kind": 30078,
     "tags": [
       [
         "d",
-        "m2m-atlas-run-41"
+        "m2m-atlas-run-42"
       ],
       [
         "schema",
@@ -85,17 +85,17 @@
       ],
       [
         "x",
-        "0b997cd7db61b9f5afaa421116c8ece9bb3c55d5e1e6719874b77101ddfa3b0e",
+        "91446a6b855688a6a4ba958c0b832be5f26b76504fe2a66a6f13570a62e0624f",
         "atlas.json"
       ],
       [
         "x",
-        "d3c8ad92fc4959123d87db4b32f0e7de24e3ea93215fe37e7445f8fb44226a03",
+        "dbfbb2d3724dc5d0632241d9043be8e050810abf5162a29b0820b01246c8873e",
         "llms.txt"
       ],
       [
         "x",
-        "f732d917b7d2f52427565947265e260db886b60834f01c556763293346b4bc0e",
+        "8af5aeb4a620314169c1e39e5e99f9c7f0fcbbc45060b3a25fe5d6056fc3f7a0",
         "report-2026-12-07.md"
       ],
       [
@@ -109,8 +109,8 @@
         "report-003.md"
       ]
     ],
-    "content": "{\"artifacts\":{\"atlas.json\":{\"bytes\":743523,\"sha256\":\"0b997cd7db61b9f5afaa421116c8ece9bb3c55d5e1e6719874b77101ddfa3b0e\"},\"llms.txt\":{\"bytes\":15274,\"sha256\":\"d3c8ad92fc4959123d87db4b32f0e7de24e3ea93215fe37e7445f8fb44226a03\"},\"report-002.md\":{\"bytes\":18053,\"sha256\":\"cff35abf511a32049ff0bba89eba7da30dc920b71c686bccf8d81f8fc2c7fcec\"},\"report-003.md\":{\"bytes\":15703,\"sha256\":\"dfd21d9f58685870d7ad5cf30df0ef1b58d25c1ff166f1a16894078b5710fe7b\"},\"report-2026-12-07.md\":{\"bytes\":11326,\"sha256\":\"f732d917b7d2f52427565947265e260db886b60834f01c556763293346b4bc0e\"}},\"generated_at\":\"2026-12-08T02:00:49Z\",\"nip05\":\"neonlive@neonlive.surge.sh\",\"npub\":\"npub14xnukykjfphc98r3fwnnf2kjk8m5uygxzzq3yad9x7yemtaxxd4su6x2dh\",\"pubkey\":\"a9a7cb12d2486f829c714ba734aad2b1f74e110610811275a537899dafa6336b\",\"run_id\":41,\"schema\":\"m2m-atlas.attestation.v1\",\"summary_metrics\":{\"agent_hubs_count\":7,\"free_mcp_a2a_landmarks_count\":1,\"hybrid_landmarks_count\":24,\"mcp_sample_reachable_pct\":96.7,\"mcp_unique_servers\":300,\"mcp_with_remotes\":274,\"neonlive_api_version\":\"1.3.0\",\"neonlive_preview_sample\":true,\"neonlive_routes_count\":6,\"neonlive_settled_delivery_verified\":true,\"neonlive_settled_grade\":\"A\",\"neonlive_settled_score\":88,\"neonlive_x402_trust_verified\":true,\"nostr_dvm_or_agent_count\":494,\"nostr_nip89_unique\":677,\"nostr_nip90_24h_events\":678,\"nostr_relays_ok\":2,\"payai_distinct_hosts\":null,\"payai_reported_total\":null,\"payai_sample_402_pct\":null,\"total_runs_in_db\":40}}",
-    "sig": "e786e883730962693ea66880dbde15ae81a76a399518c4a766c828083a3d3cf3ecd15128100ada145f480fdc1c3e5cc105667bc9cee15975f3fad6ca6068fbbf"
+    "content": "{\"artifacts\":{\"atlas.json\":{\"bytes\":776394,\"sha256\":\"91446a6b855688a6a4ba958c0b832be5f26b76504fe2a66a6f13570a62e0624f\"},\"llms.txt\":{\"bytes\":16113,\"sha256\":\"dbfbb2d3724dc5d0632241d9043be8e050810abf5162a29b0820b01246c8873e\"},\"report-002.md\":{\"bytes\":18053,\"sha256\":\"cff35abf511a32049ff0bba89eba7da30dc920b71c686bccf8d81f8fc2c7fcec\"},\"report-003.md\":{\"bytes\":15703,\"sha256\":\"dfd21d9f58685870d7ad5cf30df0ef1b58d25c1ff166f1a16894078b5710fe7b\"},\"report-2026-12-07.md\":{\"bytes\":12129,\"sha256\":\"8af5aeb4a620314169c1e39e5e99f9c7f0fcbbc45060b3a25fe5d6056fc3f7a0\"}},\"generated_at\":\"2026-12-08T02:23:23Z\",\"nip05\":\"neonlive@neonlive.surge.sh\",\"npub\":\"npub14xnukykjfphc98r3fwnnf2kjk8m5uygxzzq3yad9x7yemtaxxd4su6x2dh\",\"pubkey\":\"a9a7cb12d2486f829c714ba734aad2b1f74e110610811275a537899dafa6336b\",\"run_id\":42,\"schema\":\"m2m-atlas.attestation.v1\",\"summary_metrics\":{\"agent_hubs_count\":7,\"free_mcp_a2a_landmarks_count\":1,\"hybrid_landmarks_count\":24,\"mcp_sample_reachable_pct\":90.0,\"mcp_unique_servers\":200,\"mcp_with_remotes\":193,\"neonlive_api_version\":\"1.3.0\",\"neonlive_preview_sample\":true,\"neonlive_routes_count\":6,\"neonlive_settled_delivery_verified\":false,\"neonlive_settled_grade\":null,\"neonlive_settled_score\":null,\"neonlive_x402_trust_verified\":false,\"nostr_dvm_or_agent_count\":493,\"nostr_nip89_unique\":676,\"nostr_nip90_24h_events\":671,\"nostr_relays_ok\":2,\"payai_distinct_hosts\":1964,\"payai_reported_total\":20226,\"payai_sample_402_pct\":56.7,\"total_runs_in_db\":41}}",
+    "sig": "3182d1814f825635428e4040b8bb77dacbec36dea3a2c334144d8df0b2b8d19c9363a73fbd27a51a08b3ec7400def50451b934e8b9a1b2a668bb7b9391c6aa2a"
   },
   "self_verified": true
 }
